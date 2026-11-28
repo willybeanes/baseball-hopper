@@ -84,7 +84,7 @@
    "walkYear": false,
    "mlbamId": 605483,
    "salarySource": "cots",
-   "war": 3.45,
+   "war": 3.44,
    "ip": 149.6
   },
   {
@@ -936,7 +936,7 @@
    "name": "Frank Rodriguez",
    "pos": "c",
    "age": 25,
-   "war": 0.33,
+   "war": 0.32,
    "pa": 450,
    "salary": 780000,
    "debuted": false

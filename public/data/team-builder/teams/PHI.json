@@ -787,6 +787,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 694851,
+   "name": "Andrew Hoffmann",
+   "pos": "rp",
+   "age": 27,
+   "war": 0.2,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 681006,
    "name": "Josh Simpson",
    "pos": "rp",

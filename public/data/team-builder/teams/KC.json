@@ -325,7 +325,7 @@
    "salaryPrevYear": 781150,
    "mlbamId": 695600,
    "salarySource": "minimum",
-   "war": 3.46,
+   "war": 3.45,
    "pa": 538
   },
   {
@@ -845,20 +845,10 @@
    "name": "Henry Williams",
    "pos": "sp",
    "age": 25,
-   "war": 0.33,
+   "war": 0.32,
    "ip": 200,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 687765,
-   "name": "Mitch Spence",
-   "pos": "rp",
-   "age": 29,
-   "war": 0.32,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 687547,
@@ -899,6 +889,16 @@
    "pa": 450,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 687765,
+   "name": "Mitch Spence",
+   "pos": "rp",
+   "age": 29,
+   "war": 0.14,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 695586,

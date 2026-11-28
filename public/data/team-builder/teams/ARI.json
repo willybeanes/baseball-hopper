@@ -70,7 +70,7 @@
    "walkYear": true,
    "mlbamId": 571448,
    "salarySource": "cots",
-   "war": 1.81,
+   "war": 1.78,
    "pa": 515
   },
   {
@@ -104,7 +104,7 @@
    "walkYear": false,
    "mlbamId": 606466,
    "salarySource": "cots",
-   "war": 3.87,
+   "war": 3.91,
    "pa": 623
   },
   {
@@ -139,8 +139,8 @@
    "cotsEstimate": 7525000,
    "mlbamId": 672515,
    "salarySource": "mlbtr-arb",
-   "war": 4.76,
-   "pa": 542
+   "war": 4.59,
+   "pa": 543
   },
   {
    "name": "Lars Nootbaar",
@@ -192,8 +192,8 @@
    "cotsEstimate": 4000000,
    "mlbamId": 669194,
    "salarySource": "mlbtr-arb",
-   "war": 1.7,
-   "ip": 158
+   "war": 1.64,
+   "ip": 154.9
   },
   {
    "name": "Justin Martinez",
@@ -227,8 +227,8 @@
    "cotsEstimate": 1800000,
    "mlbamId": 670912,
    "salarySource": "mlbtr-arb",
-   "war": 0.86,
-   "ip": 85.2
+   "war": 0.75,
+   "ip": 76.1
   },
   {
    "name": "Drey Jameson",
@@ -291,8 +291,8 @@
    "salaryPrevYear": 600649,
    "mlbamId": 680728,
    "salarySource": "minimum",
-   "war": 0.24,
-   "pa": 223
+   "war": -0.14,
+   "pa": 187
   },
   {
    "name": "Jordan Lawlar",
@@ -307,8 +307,8 @@
    "salaryPrevYear": 783600,
    "mlbamId": 691783,
    "salarySource": "minimum",
-   "war": 1.07,
-   "pa": 436
+   "war": 1.17,
+   "pa": 452
   },
   {
    "name": "Brandyn Garcia",
@@ -323,7 +323,7 @@
    "salaryPrevYear": 650817,
    "mlbamId": 805299,
    "salarySource": "minimum",
-   "war": 0.68,
+   "war": 0.67,
    "ip": 64
   },
   {
@@ -339,8 +339,8 @@
    "salaryPrevYear": 447595,
    "mlbamId": 682988,
    "salarySource": "minimum",
-   "war": 0.19,
-   "pa": 183
+   "war": 0.37,
+   "pa": 324
   },
   {
    "name": "Tommy Troy",
@@ -355,8 +355,8 @@
    "salaryPrevYear": 488516,
    "mlbamId": 694371,
    "salarySource": "minimum",
-   "war": 0.24,
-   "pa": 166
+   "war": 0.25,
+   "pa": 182
   },
   {
    "name": "Ryan Waldschmidt",
@@ -372,7 +372,7 @@
    "mlbamId": 814439,
    "salarySource": "minimum",
    "war": 0.84,
-   "pa": 381
+   "pa": 383
   },
   {
    "name": "Juan Burgos",
@@ -387,8 +387,8 @@
    "salaryPrevYear": 161335,
    "mlbamId": 686228,
    "salarySource": "minimum",
-   "war": 0.06,
-   "ip": 42
+   "war": 0.04,
+   "ip": 30
   },
   {
    "name": "Jose Cabrera",
@@ -403,8 +403,8 @@
    "salaryPrevYear": 182506,
    "mlbamId": 703615,
    "salarySource": "minimum",
-   "war": 0.27,
-   "ip": 46
+   "war": 0.21,
+   "ip": 34
   },
   {
    "name": "Jose Fernandez",
@@ -419,8 +419,8 @@
    "salaryPrevYear": 451745,
    "mlbamId": 699912,
    "salarySource": "minimum",
-   "war": 0.09,
-   "pa": 130
+   "war": 0.1,
+   "pa": 182
   },
   {
    "name": "Kade Strowd",
@@ -451,8 +451,8 @@
    "salaryPrevYear": 235996,
    "mlbamId": 683352,
    "salarySource": "minimum",
-   "war": 0.39,
-   "ip": 51.4
+   "war": 0.29,
+   "ip": 39.6
   },
   {
    "name": "Gerardo Carrillo",
@@ -483,8 +483,8 @@
    "salaryPrevYear": 182907,
    "mlbamId": 694410,
    "salarySource": "minimum",
-   "war": 0.07,
-   "pa": 74
+   "war": 0.11,
+   "pa": 132
   },
   {
    "name": "Kohl Drake",
@@ -499,8 +499,8 @@
    "salaryPrevYear": 144051,
    "mlbamId": 684442,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 37.9
+   "war": 0.04,
+   "ip": 29
   },
   {
    "name": "Dylan Ray",
@@ -516,7 +516,7 @@
    "mlbamId": 691009,
    "salarySource": "minimum",
    "war": 0,
-   "ip": 8
+   "ip": 6
   },
   {
    "name": "Henry Davis",
@@ -528,14 +528,14 @@
    "status": "arb",
    "salary": 1400000,
    "taxValue": 1400000,
-   "salaryPrevYear": 800400,
+   "salaryPrevYear": null,
    "arbYear": 1,
    "cotsEstimate": 1200000,
    "mlbamId": 680779,
    "salarySource": "mlbtr-arb",
    "corrected": "RosterResource: moved from PIT",
-   "war": 1.22,
-   "pa": 248
+   "war": 0.84,
+   "pa": 176
   },
   {
    "name": "Demetrio Crisantes",
@@ -636,8 +636,8 @@
    "mlbamId": 801517,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.05,
-   "ip": 18
+   "war": 0.04,
+   "ip": 14
   }
  ],
  "deadMoney": [
@@ -717,7 +717,7 @@
    "name": "Kohl Franklin",
    "pos": "sp",
    "age": 27,
-   "war": 1.01,
+   "war": 1.02,
    "ip": 200,
    "salary": 780000,
    "debuted": false

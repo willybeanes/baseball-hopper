@@ -136,7 +136,7 @@
    "cotsEstimate": 3250000,
    "mlbamId": 686668,
    "salarySource": "mlbtr-arb",
-   "war": 0.61,
+   "war": 0.6,
    "pa": 253
   },
   {
@@ -822,6 +822,16 @@
    "age": 26,
    "war": 0.55,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 682633,
+   "name": "Eduardo Garcia",
+   "pos": "of",
+   "age": 24,
+   "war": 0.5,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },

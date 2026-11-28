@@ -383,7 +383,7 @@
    "salaryPrevYear": 782000,
    "mlbamId": 691720,
    "salarySource": "minimum",
-   "war": 2.04,
+   "war": 2.03,
    "pa": 466
   },
   {
@@ -543,8 +543,8 @@
    "salaryPrevYear": 370082,
    "mlbamId": 687312,
    "salarySource": "minimum",
-   "war": 0.61,
-   "ip": 62.2
+   "war": 0.64,
+   "ip": 65.2
   },
   {
    "name": "Zac Veen",
@@ -623,24 +623,8 @@
    "salaryPrevYear": 141818,
    "mlbamId": 690279,
    "salarySource": "minimum",
-   "war": 1.16,
-   "ip": 106.5
-  },
-  {
-   "name": "Hayden Harris",
-   "sheetName": "Harris, Hayden",
-   "pos": "lhp",
-   "age": 28,
-   "mls": 0.029,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 15633,
-   "mlbamId": 802686,
-   "salarySource": "minimum",
-   "war": -0.01,
-   "ip": 30
+   "war": 1.18,
+   "ip": 108.5
   },
   {
    "name": "Bryant Betancourt",

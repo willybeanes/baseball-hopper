@@ -118,8 +118,8 @@
    "cotsEstimate": 6775000,
    "mlbamId": 657006,
    "salarySource": "mlbtr-arb",
-   "war": 2.76,
-   "ip": 165.8
+   "war": 2.6,
+   "ip": 156.1
   },
   {
    "name": "Phil Maton",
@@ -135,8 +135,8 @@
    "walkYear": false,
    "mlbamId": 664208,
    "salarySource": "cots",
-   "war": 0.17,
-   "ip": 52
+   "war": 0.18,
+   "ip": 55
   },
   {
    "name": "Edward Cabrera",
@@ -153,7 +153,7 @@
    "cotsEstimate": 4650000,
    "mlbamId": 665795,
    "salarySource": "mlbtr-arb",
-   "war": 1.96,
+   "war": 1.95,
    "ip": 143.8
   },
   {
@@ -207,8 +207,8 @@
    "cotsEstimate": 2800000,
    "mlbamId": 665871,
    "salarySource": "mlbtr-arb",
-   "war": 0.57,
-   "ip": 122.6
+   "war": 0.34,
+   "ip": 91.3
   },
   {
    "name": "Jacob Webb",
@@ -242,8 +242,8 @@
    "cotsEstimate": 1750000,
    "mlbamId": 676962,
    "salarySource": "mlbtr-arb",
-   "war": 1.25,
-   "ip": 80.7
+   "war": 0.91,
+   "ip": 60.8
   },
   {
    "name": "Miguel Amaya",
@@ -278,8 +278,8 @@
    "cotsEstimate": 1530000,
    "mlbamId": 666129,
    "salarySource": "mlbtr-arb",
-   "war": 1.4,
-   "ip": 107.3
+   "war": 1.56,
+   "ip": 125.3
   },
   {
    "name": "Shelby Miller",
@@ -347,8 +347,8 @@
    "salaryPrevYear": 800000,
    "mlbamId": 687863,
    "salarySource": "minimum",
-   "war": 0.12,
-   "ip": 21
+   "war": 0.11,
+   "ip": 20
   },
   {
    "name": "Ryan Zeferjahn",
@@ -363,7 +363,7 @@
    "salaryPrevYear": 229412,
    "mlbamId": 666171,
    "salarySource": "minimum",
-   "war": 0.48,
+   "war": 0.47,
    "ip": 67
   },
   {
@@ -412,7 +412,7 @@
    "mlbamId": 621053,
    "salarySource": "minimum",
    "war": 0,
-   "ip": 27
+   "ip": 22
   },
   {
    "name": "Jordan Wicks",
@@ -427,8 +427,8 @@
    "salaryPrevYear": 410253,
    "mlbamId": 696136,
    "salarySource": "minimum",
-   "war": 0.34,
-   "ip": 54.6
+   "war": 0.14,
+   "ip": 23.8
   },
   {
    "name": "Julian Aguiar",
@@ -443,8 +443,8 @@
    "salaryPrevYear": 2036,
    "mlbamId": 687924,
    "salarySource": "minimum",
-   "war": -0.03,
-   "ip": 12
+   "war": -0.02,
+   "ip": 8
   },
   {
    "name": "Eric Orze",
@@ -459,8 +459,8 @@
    "salaryPrevYear": null,
    "mlbamId": 679358,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 40
+   "war": 0.03,
+   "ip": 30
   },
   {
    "name": "Gavin Hollowell",
@@ -475,8 +475,8 @@
    "salaryPrevYear": 532612,
    "mlbamId": 668970,
    "salarySource": "minimum",
-   "war": -0.09,
-   "ip": 32
+   "war": -0.07,
+   "ip": 25
   },
   {
    "name": "Riley Martin",
@@ -491,8 +491,8 @@
    "salaryPrevYear": 737860,
    "mlbamId": 702303,
    "salarySource": "minimum",
-   "war": 0.29,
-   "ip": 36
+   "war": 0.26,
+   "ip": 32
   },
   {
    "name": "Pedro Ramirez",
@@ -539,7 +539,7 @@
    "salaryPrevYear": 403295,
    "mlbamId": 682634,
    "salarySource": "minimum",
-   "war": 0.22,
+   "war": 0.21,
    "pa": 177
   },
   {
@@ -555,8 +555,8 @@
    "salaryPrevYear": null,
    "mlbamId": 694646,
    "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 8
+   "war": 0,
+   "ip": 1
   },
   {
    "name": "Jayden Murray",
@@ -571,8 +571,8 @@
    "salaryPrevYear": 88237,
    "mlbamId": 681151,
    "salarySource": "minimum",
-   "war": -0.09,
-   "ip": 23
+   "war": -0.05,
+   "ip": 12
   },
   {
    "name": "BJ Murray",
@@ -620,7 +620,7 @@
    "mlbamId": 694820,
    "salarySource": "minimum",
    "war": 0,
-   "ip": 6
+   "ip": 1
   },
   {
    "name": "Jaxon Wiggins",
@@ -636,8 +636,8 @@
    "mlbamId": 694393,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.12,
-   "ip": 27.7
+   "war": 0.04,
+   "ip": 9.2
   },
   {
    "name": "Brody McCullough",
@@ -653,8 +653,8 @@
    "mlbamId": 805664,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.06,
-   "ip": 9.2
+   "war": 0,
+   "ip": 1
   }
  ],
  "deadMoney": [

@@ -372,7 +372,7 @@
    "mlbamId": 682663,
    "salarySource": "minimum",
    "war": 0.1,
-   "pa": 151
+   "pa": 154
   },
   {
    "name": "Adam Mazur",
@@ -1087,7 +1087,7 @@
    "name": "Orlando Ortiz-Mayr",
    "pos": "sp",
    "age": 29,
-   "war": 0.15,
+   "war": 0.14,
    "ip": 200,
    "salary": 780000,
    "debuted": false

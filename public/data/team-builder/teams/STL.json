@@ -34,7 +34,7 @@
    "cotsEstimate": 7000000,
    "mlbamId": 669467,
    "salarySource": "mlbtr-arb",
-   "war": 1.54,
+   "war": 1.53,
    "ip": 128.5
   },
   {
@@ -88,7 +88,7 @@
    "cotsEstimate": 3250000,
    "mlbamId": 671056,
    "salarySource": "mlbtr-arb",
-   "war": 2.12,
+   "war": 2.11,
    "pa": 614
   },
   {
@@ -123,7 +123,7 @@
    "walkYear": false,
    "mlbamId": 802139,
    "salarySource": "cots",
-   "war": 4.65,
+   "war": 4.64,
    "pa": 663
   },
   {
@@ -863,7 +863,7 @@
    "name": "Tai Peete",
    "pos": "of",
    "age": 21,
-   "war": 0.86,
+   "war": 0.85,
    "pa": 600,
    "salary": 780000,
    "debuted": false

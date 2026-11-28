@@ -70,8 +70,25 @@
    "walkYear": false,
    "mlbamId": 665926,
    "salarySource": "cots",
-   "war": 1.96,
-   "pa": 479
+   "war": 1.87,
+   "pa": 450
+  },
+  {
+   "name": "Jazz Chisholm Jr.",
+   "sheetName": "Chisholm Jr., Jazz",
+   "pos": "2b-3b",
+   "age": 29,
+   "mls": 6.075,
+   "contract": "2 y/$34.5M (27-28)",
+   "status": "signed",
+   "salary": 18500000,
+   "taxValue": 17250000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 665862,
+   "salarySource": "cots",
+   "war": 2.44,
+   "pa": 487
   },
   {
    "name": "Kazuma Okamoto",
@@ -87,8 +104,8 @@
    "walkYear": false,
    "mlbamId": 672960,
    "salarySource": "cots",
-   "war": 2.3,
-   "pa": 531
+   "war": 2.15,
+   "pa": 526
   },
   {
    "name": "Kaima Taira",
@@ -102,8 +119,10 @@
    "taxValue": 16000000,
    "salaryPrevYear": null,
    "walkYear": false,
+   "mlbamId": 838343,
    "salarySource": "cots",
-   "war": null
+   "war": 1.54,
+   "ip": 152.5
   },
   {
    "name": "Tyler Rogers",
@@ -136,8 +155,8 @@
    "walkYear": false,
    "mlbamId": 623993,
    "salarySource": "cots",
-   "war": 0.51,
-   "pa": 366
+   "war": 0.42,
+   "pa": 323
   },
   {
    "name": "Alejandro Kirk",
@@ -188,8 +207,8 @@
    "cotsEstimate": 7400000,
    "mlbamId": 676391,
    "salarySource": "mlbtr-arb",
-   "war": 1.47,
-   "pa": 490
+   "war": 1.02,
+   "pa": 369
   },
   {
    "name": "José Soriano",
@@ -224,8 +243,8 @@
    "cotsEstimate": 3875000,
    "mlbamId": 669701,
    "salarySource": "mlbtr-arb",
-   "war": 0.65,
-   "pa": 312
+   "war": 0.46,
+   "pa": 255
   },
   {
    "name": "Louie Varland",
@@ -260,8 +279,8 @@
    "cotsEstimate": 2425000,
    "mlbamId": 664770,
    "salarySource": "mlbtr-arb",
-   "war": 1.45,
-   "pa": 436
+   "war": 1.46,
+   "pa": 438
   },
   {
    "name": "Spencer Arrighetti",
@@ -313,7 +332,7 @@
    "mlbamId": 680718,
    "salarySource": "minimum",
    "war": 0.68,
-   "pa": 282
+   "pa": 278
   },
   {
    "name": "Brendon Little",
@@ -376,8 +395,8 @@
    "salaryPrevYear": 453879,
    "mlbamId": 682729,
    "salarySource": "minimum",
-   "war": 0.24,
-   "pa": 202
+   "war": 0.19,
+   "pa": 167
   },
   {
    "name": "Trey Yesavage",
@@ -456,8 +475,8 @@
    "salaryPrevYear": 350927,
    "mlbamId": 682818,
    "salarySource": "minimum",
-   "war": 0.21,
-   "pa": 128
+   "war": 0.16,
+   "pa": 107
   },
   {
    "name": "Charles McAdoo",
@@ -472,8 +491,8 @@
    "salaryPrevYear": 334985,
    "mlbamId": 807727,
    "salarySource": "minimum",
-   "war": 0.44,
-   "pa": 171
+   "war": 0.29,
+   "pa": 169
   },
   {
    "name": "Sean Keys",
@@ -488,8 +507,8 @@
    "salaryPrevYear": 248257,
    "mlbamId": 815873,
    "salarySource": "minimum",
-   "war": 0.28,
-   "pa": 161
+   "war": 0.18,
+   "pa": 102
   },
   {
    "name": "Brett Bateman",
@@ -569,7 +588,7 @@
    "mlbamId": 686551,
    "salarySource": "minimum",
    "war": 0.06,
-   "pa": 51
+   "pa": 49
   },
   {
    "name": "John Klein",
@@ -633,8 +652,8 @@
    "mlbamId": 702302,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.3,
-   "pa": 132
+   "war": 0.29,
+   "pa": 130
   },
   {
    "name": "Nolan Perry",
@@ -698,8 +717,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 7650000,
-   "taxValue": 7650000,
+   "salary": 6800000,
+   "taxValue": 6800000,
    "note": ""
   },
   {
@@ -714,10 +733,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 247712110,
- "sheetTaxPayroll": 245880916,
- "rowsPayroll": 247712110,
- "rowsTaxPayroll": 245880916,
+ "sheetPayroll": 265362110,
+ "sheetTaxPayroll": 262280916,
+ "rowsPayroll": 265362110,
+ "rowsTaxPayroll": 262280916,
  "minors": [
   {
    "mlbamId": 700795,
@@ -730,22 +749,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 801957,
-   "name": "Dub Gleed",
-   "pos": "ss",
-   "age": 24,
-   "war": 1.62,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 834978,
    "name": "Danny Thompson Jr.",
    "pos": "sp",
    "age": 24,
    "war": 1.61,
    "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 801957,
+   "name": "Dub Gleed",
+   "pos": "ss",
+   "age": 24,
+   "war": 1.55,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -790,11 +809,21 @@
    "debuted": false
   },
   {
+   "mlbamId": 688460,
+   "name": "Josh Kasevich",
+   "pos": "ss",
+   "age": 26,
+   "war": 1.29,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 804948,
    "name": "Gage Stanifer",
    "pos": "sp",
    "age": 23,
-   "war": 1.23,
+   "war": 1.24,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -805,16 +834,6 @@
    "pos": "2b",
    "age": 25,
    "war": 1.18,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 688460,
-   "name": "Josh Kasevich",
-   "pos": "ss",
-   "age": 26,
-   "war": 1.09,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -1008,6 +1027,16 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 689041,
+   "name": "Rhylan Thomas",
+   "pos": "lf",
+   "age": 27,
+   "war": 0.08,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 663671,
