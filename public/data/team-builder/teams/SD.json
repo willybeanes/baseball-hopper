@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 592518,
    "salarySource": "cots",
-   "war": 2.72,
+   "war": 2.71,
    "pa": 602
   },
   {
@@ -49,7 +49,7 @@
    "walkYear": false,
    "mlbamId": 665487,
    "salarySource": "cots",
-   "war": 4.66,
+   "war": 4.65,
    "pa": 642
   },
   {
@@ -100,7 +100,7 @@
    "walkYear": false,
    "mlbamId": 630105,
    "salarySource": "cots",
-   "war": 0.9,
+   "war": 0.89,
    "pa": 474
   },
   {
@@ -174,8 +174,8 @@
    "cotsEstimate": 5500000,
    "mlbamId": 657757,
    "salarySource": "mlbtr-arb",
-   "war": 0.52,
-   "pa": 427
+   "war": 0.53,
+   "pa": 433
   },
   {
    "name": "Wandy Peralta",
@@ -464,7 +464,7 @@
    "salaryPrevYear": 145989,
    "mlbamId": 687957,
    "salarySource": "minimum",
-   "war": 0.51,
+   "war": 0.5,
    "pa": 325
   },
   {
@@ -528,8 +528,8 @@
    "salaryPrevYear": 112620,
    "mlbamId": 806956,
    "salarySource": "minimum",
-   "war": 1.35,
-   "pa": 385
+   "war": 1.37,
+   "pa": 392
   },
   {
    "name": "Luis Gutierrez",
@@ -544,7 +544,7 @@
    "salaryPrevYear": null,
    "mlbamId": 692294,
    "salarySource": "minimum",
-   "war": 0.55,
+   "war": 0.54,
    "ip": 89.1
   },
   {

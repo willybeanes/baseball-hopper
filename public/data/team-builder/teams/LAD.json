@@ -101,7 +101,7 @@
    "walkYear": false,
    "mlbamId": 605141,
    "salarySource": "cots",
-   "war": 4.1,
+   "war": 4.09,
    "pa": 589
   },
   {
@@ -118,7 +118,7 @@
    "walkYear": true,
    "mlbamId": 518692,
    "salarySource": "cots",
-   "war": 2.02,
+   "war": 2.01,
    "pa": 587
   },
   {
@@ -203,7 +203,7 @@
    "walkYear": false,
    "mlbamId": 669242,
    "salarySource": "cots",
-   "war": 1.11,
+   "war": 1.1,
    "pa": 425
   },
   {
@@ -238,8 +238,8 @@
    "cotsEstimate": 5600000,
    "mlbamId": 681624,
    "salarySource": "mlbtr-arb",
-   "war": 3.11,
-   "pa": 547
+   "war": 3.03,
+   "pa": 533
   },
   {
    "name": "Royce Lewis",
@@ -936,7 +936,7 @@
    "name": "Frank Rodriguez",
    "pos": "c",
    "age": 25,
-   "war": 0.32,
+   "war": 0.33,
    "pa": 450,
    "salary": 780000,
    "debuted": false

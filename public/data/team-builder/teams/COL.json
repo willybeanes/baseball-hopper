@@ -100,7 +100,7 @@
    "walkYear": true,
    "mlbamId": 650489,
    "salarySource": "cots",
-   "war": 0.57,
+   "war": 0.56,
    "pa": 271
   },
   {
@@ -117,7 +117,7 @@
    "walkYear": false,
    "mlbamId": 666160,
    "salarySource": "cots",
-   "war": 0.12,
+   "war": 0.11,
    "pa": 452
   },
   {
@@ -171,7 +171,7 @@
    "cotsEstimate": 3825000,
    "mlbamId": 664983,
    "salarySource": "mlbtr-arb",
-   "war": 1.11,
+   "war": 1.1,
    "pa": 537
   },
   {
@@ -239,7 +239,7 @@
    "salaryPrevYear": 220326,
    "mlbamId": 681393,
    "salarySource": "minimum",
-   "war": 0.81,
+   "war": 0.8,
    "pa": 401
   },
   {
@@ -415,7 +415,7 @@
    "salaryPrevYear": 517926,
    "mlbamId": 690924,
    "salarySource": "minimum",
-   "war": 0.02,
+   "war": 0.01,
    "pa": 69
   },
   {
@@ -527,7 +527,7 @@
    "salaryPrevYear": 462995,
    "mlbamId": 694249,
    "salarySource": "minimum",
-   "war": 1.62,
+   "war": 1.61,
    "pa": 492
   },
   {
@@ -740,7 +740,7 @@
    "name": "Edouard Julien",
    "pos": "2b-1b",
    "age": 28,
-   "war": 1.49,
+   "war": 1.48,
    "pa": 600,
    "salary": 780000,
    "debuted": true

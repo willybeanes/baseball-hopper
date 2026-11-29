@@ -141,7 +141,7 @@
    "cotsEstimate": 2000000,
    "mlbamId": 663687,
    "salarySource": "mlbtr-arb",
-   "war": 0.43,
+   "war": 0.42,
    "ip": 68
   },
   {
@@ -159,7 +159,7 @@
    "cotsEstimate": 1275000,
    "mlbamId": 665622,
    "salarySource": "mlbtr-arb",
-   "war": 1.15,
+   "war": 1.14,
    "ip": 122.2
   },
   {
@@ -255,7 +255,7 @@
    "salaryPrevYear": 530754,
    "mlbamId": 687231,
    "salarySource": "minimum",
-   "war": 0.4,
+   "war": 0.39,
    "pa": 158
   },
   {
@@ -319,7 +319,7 @@
    "salaryPrevYear": 721969,
    "mlbamId": 691777,
    "salarySource": "minimum",
-   "war": 0.26,
+   "war": 0.25,
    "pa": 123
   },
   {
@@ -336,7 +336,7 @@
    "mlbamId": 672016,
    "salarySource": "minimum",
    "war": 0.15,
-   "pa": 120
+   "pa": 121
   },
   {
    "name": "Hunter Bigge",

@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 608324,
    "salarySource": "cots",
-   "war": 3.38,
+   "war": 3.37,
    "pa": 606
   },
   {
@@ -507,7 +507,7 @@
    "salaryPrevYear": 557802,
    "mlbamId": 699393,
    "salarySource": "minimum",
-   "war": 0.61,
+   "war": 0.59,
    "pa": 430
   },
   {
@@ -523,7 +523,7 @@
    "salaryPrevYear": 284215,
    "mlbamId": 681909,
    "salarySource": "minimum",
-   "war": -0.06,
+   "war": -0.07,
    "pa": 42
   },
   {

@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 669160,
    "salarySource": "cots",
-   "war": 2.16,
-   "ip": 159.8
+   "war": 2.12,
+   "ip": 156.9
   },
   {
    "name": "Munetaka Murakami",
@@ -32,7 +32,7 @@
    "walkYear": true,
    "mlbamId": 808959,
    "salarySource": "cots",
-   "war": 2.17,
+   "war": 2.16,
    "pa": 550
   },
   {
@@ -49,7 +49,7 @@
    "walkYear": true,
    "mlbamId": 643217,
    "salarySource": "cots",
-   "war": 0.11,
+   "war": 0.1,
    "pa": 382
   },
   {
@@ -118,8 +118,8 @@
    "walkYear": false,
    "mlbamId": 641743,
    "salarySource": "cots",
-   "war": 1.8,
-   "ip": 149.3
+   "war": 1.77,
+   "ip": 146.4
   },
   {
    "name": "Brenton Doyle",
@@ -172,8 +172,8 @@
    "cotsEstimate": 900000,
    "mlbamId": 669684,
    "salarySource": "mlbtr-arb",
-   "war": 0.19,
-   "ip": 33
+   "war": 0.18,
+   "ip": 32
   },
   {
    "name": "Drew Thorpe",
@@ -188,8 +188,8 @@
    "salaryPrevYear": 762532,
    "mlbamId": 689672,
    "salarySource": "minimum",
-   "war": 0.13,
-   "ip": 27.5
+   "war": 0.04,
+   "ip": 9.2
   },
   {
    "name": "Bryan Hudson",
@@ -237,7 +237,7 @@
    "mlbamId": 672860,
    "salarySource": "minimum",
    "war": -0.02,
-   "ip": 24
+   "ip": 20
   },
   {
    "name": "Sean Burke",
@@ -252,8 +252,8 @@
    "salaryPrevYear": 793200,
    "mlbamId": 680732,
    "salarySource": "minimum",
-   "war": 2.11,
-   "ip": 176
+   "war": 2.08,
+   "ip": 172.9
   },
   {
    "name": "Mike Vasil",
@@ -269,7 +269,7 @@
    "mlbamId": 678024,
    "salarySource": "minimum",
    "war": 0.04,
-   "ip": 31
+   "ip": 34
   },
   {
    "name": "Chase Meidroth",
@@ -317,7 +317,7 @@
    "mlbamId": 686563,
    "salarySource": "minimum",
    "war": -0.01,
-   "ip": 42
+   "ip": 38
   },
   {
    "name": "Edgar Quero",
@@ -348,7 +348,7 @@
    "salaryPrevYear": 788050,
    "mlbamId": 691019,
    "salarySource": "minimum",
-   "war": 2.5,
+   "war": 2.49,
    "pa": 431
   },
   {
@@ -396,7 +396,7 @@
    "salaryPrevYear": 798500,
    "mlbamId": 695657,
    "salarySource": "minimum",
-   "war": 2.06,
+   "war": 2.05,
    "pa": 490
   },
   {
@@ -428,8 +428,8 @@
    "salaryPrevYear": 413383,
    "mlbamId": 681343,
    "salarySource": "minimum",
-   "war": 0.77,
-   "ip": 99.2
+   "war": 0.37,
+   "ip": 52.9
   },
   {
    "name": "Tristan Peters",
@@ -476,7 +476,7 @@
    "salaryPrevYear": 692407,
    "mlbamId": 803011,
    "salarySource": "minimum",
-   "war": 2.53,
+   "war": 2.52,
    "pa": 516
   },
   {
@@ -492,8 +492,8 @@
    "salaryPrevYear": 301983,
    "mlbamId": 702273,
    "salarySource": "minimum",
-   "war": 0.76,
-   "ip": 82.6
+   "war": 0.51,
+   "ip": 59.6
   },
   {
    "name": "Braden Montgomery",
@@ -524,8 +524,8 @@
    "salaryPrevYear": null,
    "mlbamId": 807743,
    "salarySource": "minimum",
-   "war": 0.11,
-   "ip": 27
+   "war": 0.04,
+   "ip": 15
   },
   {
    "name": "Tyler Davis",
@@ -541,7 +541,7 @@
    "mlbamId": 699823,
    "salarySource": "minimum",
    "war": -0.08,
-   "ip": 48
+   "ip": 46
   },
   {
    "name": "Tyler Schweitzer",
@@ -557,7 +557,7 @@
    "mlbamId": 805326,
    "salarySource": "minimum",
    "war": -0.05,
-   "ip": 26
+   "ip": 28
   },
   {
    "name": "Hagen Smith",
@@ -572,8 +572,8 @@
    "salaryPrevYear": 212728,
    "mlbamId": 696146,
    "salarySource": "minimum",
-   "war": 0.83,
-   "ip": 90.4
+   "war": 0.76,
+   "ip": 81.3
   },
   {
    "name": "David Sandlin",
@@ -588,8 +588,8 @@
    "salaryPrevYear": 258982,
    "mlbamId": 689818,
    "salarySource": "minimum",
-   "war": 0.51,
-   "ip": 73.7
+   "war": 0.29,
+   "ip": 48.3
   },
   {
    "name": "Rikuu Nishida",
@@ -620,8 +620,8 @@
    "salaryPrevYear": 104679,
    "mlbamId": 701780,
    "salarySource": "minimum",
-   "war": 0.16,
-   "ip": 48.7
+   "war": 0.04,
+   "ip": 23
   },
   {
    "name": "William Bergolla Jr.",
@@ -654,8 +654,8 @@
    "mlbamId": 692243,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.01,
-   "ip": 15
+   "war": 0,
+   "ip": 12
   }
  ],
  "deadMoney": [

@@ -54,7 +54,7 @@
     "buyout": null
    },
    "war": 0.17,
-   "ip": 39.6
+   "ip": 37.6
   },
   {
    "name": "Andrés Giménez",
@@ -87,8 +87,8 @@
    "walkYear": false,
    "mlbamId": 665862,
    "salarySource": "cots",
-   "war": 2.44,
-   "pa": 487
+   "war": 2.49,
+   "pa": 497
   },
   {
    "name": "Kazuma Okamoto",
@@ -104,8 +104,8 @@
    "walkYear": false,
    "mlbamId": 672960,
    "salarySource": "cots",
-   "war": 2.15,
-   "pa": 526
+   "war": 2.17,
+   "pa": 530
   },
   {
    "name": "Kaima Taira",
@@ -139,7 +139,7 @@
    "mlbamId": 643511,
    "salarySource": "cots",
    "war": 0.28,
-   "ip": 71
+   "ip": 72
   },
   {
    "name": "Anthony Santander",
@@ -155,8 +155,8 @@
    "walkYear": false,
    "mlbamId": 623993,
    "salarySource": "cots",
-   "war": 0.42,
-   "pa": 323
+   "war": 0.38,
+   "pa": 318
   },
   {
    "name": "Alejandro Kirk",
@@ -172,7 +172,7 @@
    "walkYear": false,
    "mlbamId": 672386,
    "salarySource": "cots",
-   "war": 3.52,
+   "war": 3.51,
    "pa": 451
   },
   {
@@ -207,8 +207,8 @@
    "cotsEstimate": 7400000,
    "mlbamId": 676391,
    "salarySource": "mlbtr-arb",
-   "war": 1.02,
-   "pa": 369
+   "war": 1,
+   "pa": 374
   },
   {
    "name": "José Soriano",
@@ -243,8 +243,8 @@
    "cotsEstimate": 3875000,
    "mlbamId": 669701,
    "salarySource": "mlbtr-arb",
-   "war": 0.46,
-   "pa": 255
+   "war": 0.44,
+   "pa": 252
   },
   {
    "name": "Louie Varland",
@@ -279,7 +279,7 @@
    "cotsEstimate": 2425000,
    "mlbamId": 664770,
    "salarySource": "mlbtr-arb",
-   "war": 1.46,
+   "war": 1.45,
    "pa": 438
   },
   {
@@ -297,8 +297,8 @@
    "cotsEstimate": 1500000,
    "mlbamId": 681293,
    "salarySource": "mlbtr-arb",
-   "war": 0.19,
-   "ip": 45.2
+   "war": 0.18,
+   "ip": 41.2
   },
   {
    "name": "Bowden Francis",
@@ -316,7 +316,7 @@
    "mlbamId": 670102,
    "salarySource": "mlbtr-arb",
    "war": 0.08,
-   "ip": 27
+   "ip": 25
   },
   {
    "name": "Addison Barger",
@@ -331,8 +331,8 @@
    "salaryPrevYear": 811000,
    "mlbamId": 680718,
    "salarySource": "minimum",
-   "war": 0.68,
-   "pa": 278
+   "war": 0.83,
+   "pa": 323
   },
   {
    "name": "Brendon Little",
@@ -347,8 +347,8 @@
    "salaryPrevYear": 577258,
    "mlbamId": 663893,
    "salarySource": "minimum",
-   "war": 0.36,
-   "ip": 44
+   "war": 0.33,
+   "ip": 40
   },
   {
    "name": "Braydon Fisher",
@@ -364,7 +364,7 @@
    "mlbamId": 680755,
    "salarySource": "minimum",
    "war": 0.02,
-   "ip": 65
+   "ip": 64
   },
   {
    "name": "Mason Fluharty",
@@ -379,8 +379,8 @@
    "salaryPrevYear": 797000,
    "mlbamId": 689254,
    "salarySource": "minimum",
-   "war": 0.17,
-   "ip": 56
+   "war": 0.16,
+   "ip": 53
   },
   {
    "name": "Jonatan Clase",
@@ -395,8 +395,8 @@
    "salaryPrevYear": 453879,
    "mlbamId": 682729,
    "salarySource": "minimum",
-   "war": 0.19,
-   "pa": 167
+   "war": 0.15,
+   "pa": 121
   },
   {
    "name": "Trey Yesavage",
@@ -460,7 +460,7 @@
    "mlbamId": 814005,
    "salarySource": "minimum",
    "war": 0.11,
-   "ip": 49.5
+   "ip": 45.5
   },
   {
    "name": "Yohendrick Pinango",
@@ -475,8 +475,8 @@
    "salaryPrevYear": 350927,
    "mlbamId": 682818,
    "salarySource": "minimum",
-   "war": 0.16,
-   "pa": 107
+   "war": 0.13,
+   "pa": 87
   },
   {
    "name": "Charles McAdoo",
@@ -491,8 +491,8 @@
    "salaryPrevYear": 334985,
    "mlbamId": 807727,
    "salarySource": "minimum",
-   "war": 0.29,
-   "pa": 169
+   "war": 0.26,
+   "pa": 157
   },
   {
    "name": "Sean Keys",
@@ -508,7 +508,7 @@
    "mlbamId": 815873,
    "salarySource": "minimum",
    "war": 0.18,
-   "pa": 102
+   "pa": 105
   },
   {
    "name": "Brett Bateman",
@@ -523,7 +523,7 @@
    "salaryPrevYear": 216899,
    "mlbamId": 703520,
    "salarySource": "minimum",
-   "war": 1.85,
+   "war": 1.84,
    "pa": 489
   },
   {
@@ -539,8 +539,8 @@
    "salaryPrevYear": 274364,
    "mlbamId": 689149,
    "salarySource": "minimum",
-   "war": 0.16,
-   "ip": 28
+   "war": 0.18,
+   "ip": 32
   },
   {
    "name": "Ricky Tiedemann",
@@ -555,8 +555,8 @@
    "salaryPrevYear": 123930,
    "mlbamId": 694357,
    "salarySource": "minimum",
-   "war": 0.26,
-   "ip": 31
+   "war": 0.21,
+   "ip": 25
   },
   {
    "name": "Brendan Cellucci",
@@ -571,8 +571,8 @@
    "salaryPrevYear": 83050,
    "mlbamId": 676454,
    "salarySource": "minimum",
-   "war": 0.08,
-   "ip": 38
+   "war": 0.05,
+   "ip": 23
   },
   {
    "name": "Christian Cairo",
@@ -603,8 +603,8 @@
    "salaryPrevYear": 48114,
    "mlbamId": 804619,
    "salarySource": "minimum",
-   "war": 0.02,
-   "ip": 10
+   "war": 0.01,
+   "ip": 8
   },
   {
    "name": "José Rodríguez",
@@ -619,8 +619,8 @@
    "salaryPrevYear": 24254,
    "mlbamId": 692064,
    "salarySource": "minimum",
-   "war": 0.29,
-   "ip": 35
+   "war": 0.25,
+   "ip": 30
   },
   {
    "name": "Shawn Ross",
@@ -652,8 +652,8 @@
    "mlbamId": 702302,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.29,
-   "pa": 130
+   "war": 0.26,
+   "pa": 116
   },
   {
    "name": "Nolan Perry",
@@ -686,8 +686,8 @@
    "mlbamId": 806413,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": -0.01,
-   "ip": 8
+   "war": 0,
+   "ip": 1
   }
  ],
  "deadMoney": [
@@ -823,7 +823,7 @@
    "name": "Gage Stanifer",
    "pos": "sp",
    "age": 23,
-   "war": 1.24,
+   "war": 1.23,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -863,7 +863,7 @@
    "name": "Ryan Watson",
    "pos": "sp",
    "age": 28,
-   "war": 0.91,
+   "war": 0.9,
    "ip": 200,
    "salary": 780000,
    "debuted": false

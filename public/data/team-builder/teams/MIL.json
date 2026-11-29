@@ -32,8 +32,8 @@
    "walkYear": true,
    "mlbamId": 661388,
    "salarySource": "cots",
-   "war": 4.19,
-   "pa": 565
+   "war": 4.21,
+   "pa": 569
   },
   {
    "name": "Brice Turang",
@@ -172,7 +172,7 @@
    "cotsEstimate": 3000000,
    "mlbamId": 669003,
    "salarySource": "mlbtr-arb",
-   "war": 2.16,
+   "war": 2.15,
    "pa": 487
   },
   {

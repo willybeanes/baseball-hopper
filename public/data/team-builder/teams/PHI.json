@@ -49,7 +49,7 @@
    "walkYear": false,
    "mlbamId": 547180,
    "salarySource": "cots",
-   "war": 2.68,
+   "war": 2.67,
    "pa": 595
   },
   {
@@ -117,7 +117,7 @@
    "walkYear": false,
    "mlbamId": 592663,
    "salarySource": "cots",
-   "war": 1.27,
+   "war": 1.26,
    "pa": 385
   },
   {
@@ -170,7 +170,7 @@
    "cotsEstimate": 8900000,
    "mlbamId": 681082,
    "salarySource": "mlbtr-arb",
-   "war": 2.04,
+   "war": 2.03,
    "pa": 537
   },
   {
@@ -188,7 +188,7 @@
    "cotsEstimate": 7750000,
    "mlbamId": 669016,
    "salarySource": "mlbtr-arb",
-   "war": 1.03,
+   "war": 1.02,
    "pa": 475
   },
   {
@@ -274,7 +274,7 @@
    "cotsEstimate": 1211000,
    "mlbamId": 689147,
    "salarySource": "mlbtr-arb",
-   "war": 0.35,
+   "war": 0.36,
    "ip": 52
   },
   {
@@ -291,7 +291,7 @@
    "walkYear": false,
    "mlbamId": 665561,
    "salarySource": "cots",
-   "war": 0.58,
+   "war": 0.57,
    "pa": 174
   },
   {
@@ -420,7 +420,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 702222,
    "salarySource": "minimum",
-   "war": 1.42,
+   "war": 1.41,
    "pa": 404
   },
   {
@@ -468,7 +468,7 @@
    "salaryPrevYear": 615266,
    "mlbamId": 691725,
    "salarySource": "minimum",
-   "war": 1.64,
+   "war": 1.63,
    "ip": 141.8
   },
   {
@@ -516,7 +516,7 @@
    "salaryPrevYear": 170368,
    "mlbamId": 694025,
    "salarySource": "minimum",
-   "war": 0.11,
+   "war": 0.1,
    "pa": 170
   },
   {
@@ -861,7 +861,7 @@
    "name": "Brian Navarreto",
    "pos": "c",
    "age": 32,
-   "war": 0.08,
+   "war": 0.07,
    "pa": 450,
    "salary": 780000,
    "debuted": true

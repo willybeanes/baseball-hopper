@@ -52,7 +52,7 @@
    "cotsEstimate": 4250000,
    "mlbamId": 691023,
    "salarySource": "mlbtr-arb",
-   "war": 1.68,
+   "war": 1.67,
    "pa": 586
   },
   {
@@ -70,8 +70,8 @@
    "cotsEstimate": 3260000,
    "mlbamId": 669461,
    "salarySource": "mlbtr-arb",
-   "war": 1.47,
-   "ip": 131.1
+   "war": 1.46,
+   "ip": 130.1
   },
   {
    "name": "Iván Herrera",
@@ -256,7 +256,7 @@
    "mlbamId": 681676,
    "salarySource": "minimum",
    "war": 0.05,
-   "ip": 42
+   "ip": 40
   },
   {
    "name": "Hunter Dobbins",
@@ -351,8 +351,8 @@
    "salaryPrevYear": 539228,
    "mlbamId": 694335,
    "salarySource": "minimum",
-   "war": 0.17,
-   "ip": 36
+   "war": 0.16,
+   "ip": 35
   },
   {
    "name": "Nathan Church",
@@ -384,7 +384,7 @@
    "mlbamId": 690916,
    "salarySource": "minimum",
    "war": 0.95,
-   "ip": 112.3
+   "ip": 111.3
   },
   {
    "name": "Bryan Torres",
@@ -495,8 +495,8 @@
    "salaryPrevYear": 232165,
    "mlbamId": 695491,
    "salarySource": "minimum",
-   "war": 1.25,
-   "pa": 431
+   "war": 1.24,
+   "pa": 428
   },
   {
    "name": "Quinn Mathews",
@@ -511,8 +511,8 @@
    "salaryPrevYear": 182571,
    "mlbamId": 687273,
    "salarySource": "minimum",
-   "war": 1.21,
-   "ip": 119.2
+   "war": 1.3,
+   "ip": 128.4
   },
   {
    "name": "Eduardo Rivera",
@@ -527,8 +527,8 @@
    "salaryPrevYear": null,
    "mlbamId": 700842,
    "salarySource": "minimum",
-   "war": 0.61,
-   "ip": 48.5
+   "war": 0.45,
+   "ip": 37.7
   },
   {
    "name": "Brycen Mautz",
@@ -544,7 +544,7 @@
    "mlbamId": 802408,
    "salarySource": "minimum",
    "war": -0.01,
-   "ip": 30
+   "ip": 25
   },
   {
    "name": "Leo Bernal",
@@ -575,8 +575,8 @@
    "salaryPrevYear": 136389,
    "mlbamId": 687309,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 25
+   "war": 0.04,
+   "ip": 22
   },
   {
    "name": "Hancel Rincon",
@@ -591,8 +591,8 @@
    "salaryPrevYear": 46283,
    "mlbamId": 684516,
    "salarySource": "minimum",
-   "war": 0.08,
-   "ip": 33
+   "war": 0.07,
+   "ip": 28
   },
   {
    "name": "Tekoah Roby",
@@ -843,7 +843,7 @@
    "name": "Chen-Wei Lin",
    "pos": "sp",
    "age": 25,
-   "war": 1.02,
+   "war": 1.01,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -959,12 +959,32 @@
    "debuted": false
   },
   {
+   "mlbamId": 701388,
+   "name": "Jurrangelo Cijntje",
+   "pos": "rp",
+   "age": 24,
+   "war": 0.27,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 693832,
    "name": "Tre Richardson III",
    "pos": "2b",
    "age": 25,
    "war": 0.27,
    "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 677337,
+   "name": "Pete Hansen",
+   "pos": "rp",
+   "age": 26,
+   "war": 0.22,
+   "ip": 65,
    "salary": 780000,
    "debuted": false
   },
@@ -1014,16 +1034,6 @@
    "pos": "rp",
    "age": 22,
    "war": 0.07,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 701388,
-   "name": "Jurrangelo Cijntje",
-   "pos": "rp",
-   "age": 24,
-   "war": 0.06,
    "ip": 65,
    "salary": 780000,
    "debuted": false

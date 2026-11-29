@@ -83,7 +83,7 @@
    "walkYear": false,
    "mlbamId": 641343,
    "salarySource": "cots",
-   "war": 1.76,
+   "war": 1.75,
    "pa": 502
   },
   {
@@ -153,8 +153,8 @@
    "cotsEstimate": 10250000,
    "mlbamId": 668939,
    "salarySource": "mlbtr-arb",
-   "war": 3.3,
-   "pa": 451
+   "war": 3.39,
+   "pa": 464
   },
   {
    "name": "Brayan Bello",
@@ -516,8 +516,8 @@
    "salaryPrevYear": 796000,
    "mlbamId": 702332,
    "salarySource": "minimum",
-   "war": 2.5,
-   "pa": 505
+   "war": 2.51,
+   "pa": 509
   },
   {
    "name": "Mickey Gasper",
@@ -972,7 +972,7 @@
    "name": "Juan Valera",
    "pos": "sp",
    "age": 21,
-   "war": 0.23,
+   "war": 0.24,
    "ip": 200,
    "salary": 780000,
    "debuted": false

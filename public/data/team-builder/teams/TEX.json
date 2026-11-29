@@ -173,7 +173,7 @@
    "cotsEstimate": 3750000,
    "mlbamId": 677649,
    "salarySource": "mlbtr-arb",
-   "war": 1.9,
+   "war": 1.89,
    "pa": 534
   },
   {
@@ -343,7 +343,7 @@
    "mlbamId": 679822,
    "salarySource": "minimum",
    "war": 0.55,
-   "pa": 283
+   "pa": 285
   },
   {
    "name": "Alejandro Osuna",
@@ -670,6 +670,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 687152,
+   "name": "Darrien Miller",
+   "pos": "c",
+   "age": 26,
+   "war": 1.56,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 702270,
    "name": "Malcolm Moore",
    "pos": "c",
@@ -880,6 +890,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 686539,
+   "name": "Declan Cronin",
+   "pos": "rp",
+   "age": 29,
+   "war": 0.11,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 678620,
    "name": "Blake Townsend",
    "pos": "sp",
@@ -888,16 +908,6 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 686539,
-   "name": "Declan Cronin",
-   "pos": "rp",
-   "age": 29,
-   "war": 0.1,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 665878,

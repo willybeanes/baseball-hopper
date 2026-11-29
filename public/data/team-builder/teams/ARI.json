@@ -139,7 +139,7 @@
    "cotsEstimate": 7525000,
    "mlbamId": 672515,
    "salarySource": "mlbtr-arb",
-   "war": 4.59,
+   "war": 4.58,
    "pa": 543
   },
   {
@@ -291,8 +291,8 @@
    "salaryPrevYear": 600649,
    "mlbamId": 680728,
    "salarySource": "minimum",
-   "war": -0.14,
-   "pa": 187
+   "war": -0.12,
+   "pa": 163
   },
   {
    "name": "Jordan Lawlar",
@@ -339,7 +339,7 @@
    "salaryPrevYear": 447595,
    "mlbamId": 682988,
    "salarySource": "minimum",
-   "war": 0.37,
+   "war": 0.36,
    "pa": 324
   },
   {
@@ -420,7 +420,7 @@
    "mlbamId": 699912,
    "salarySource": "minimum",
    "war": 0.1,
-   "pa": 182
+   "pa": 185
   },
   {
    "name": "Kade Strowd",
@@ -534,8 +534,8 @@
    "mlbamId": 680779,
    "salarySource": "mlbtr-arb",
    "corrected": "RosterResource: moved from PIT",
-   "war": 0.84,
-   "pa": 176
+   "war": 0.81,
+   "pa": 169
   },
   {
    "name": "Demetrio Crisantes",

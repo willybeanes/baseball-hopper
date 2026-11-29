@@ -2,20 +2,6 @@
  "source": "https://www.fangraphs.com/roster-resource/depth-charts",
  "applied": [
   {
-   "team": "ATL",
-   "name": "Cedric De Grandpre",
-   "mlbamId": 678142,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
-   "team": "ATL",
-   "name": "Davis Polo",
-   "mlbamId": 805175,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
    "team": "ARI",
    "name": "Henry Davis",
    "mlbamId": 680779,
@@ -58,6 +44,20 @@
    "team": "ARI",
    "name": "Spencer Giesting",
    "mlbamId": 801517,
+   "change": "added to the roster at the minimum",
+   "move": "2026-11-17: Contract selected from minors"
+  },
+  {
+   "team": "ATL",
+   "name": "Cedric De Grandpre",
+   "mlbamId": 678142,
+   "change": "added to the roster at the minimum",
+   "move": "2026-11-17: Contract selected from minors"
+  },
+  {
+   "team": "ATL",
+   "name": "Davis Polo",
+   "mlbamId": 805175,
    "change": "added to the roster at the minimum",
    "move": "2026-11-17: Contract selected from minors"
   },
@@ -119,6 +119,37 @@
    "change": "added to the roster at the minimum"
   },
   {
+   "team": "COL",
+   "name": "Bryant Betancourt",
+   "mlbamId": 700164,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "COL",
+   "name": "Jack Mahoney",
+   "mlbamId": 694968,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "COL",
+   "name": "Jackson Cox",
+   "mlbamId": 702484,
+   "change": "added to the roster at the minimum",
+   "move": "2026-11-17: Contract selected from minors"
+  },
+  {
+   "team": "CWS",
+   "name": "William Bergolla Jr.",
+   "mlbamId": 703151,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "CWS",
+   "name": "Jaden Woods",
+   "mlbamId": 692243,
+   "change": "added to the roster at the minimum"
+  },
+  {
    "team": "CLE",
    "name": "Kody Huff",
    "mlbamId": 687627,
@@ -136,38 +167,6 @@
    "team": "CLE",
    "name": "Justin Campbell",
    "mlbamId": 683235,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
-   "team": "CWS",
-   "name": "William Bergolla Jr.",
-   "mlbamId": 703151,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
-   "team": "CWS",
-   "name": "Jaden Woods",
-   "mlbamId": 692243,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "COL",
-   "name": "Bryant Betancourt",
-   "mlbamId": 700164,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "COL",
-   "name": "Jack Mahoney",
-   "mlbamId": 694968,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "COL",
-   "name": "Jackson Cox",
-   "mlbamId": 702484,
    "change": "added to the roster at the minimum",
    "move": "2026-11-17: Contract selected from minors"
   },
@@ -267,27 +266,6 @@
    "move": "2026-11-27: Agreed to one-year contract (2027)"
   },
   {
-   "team": "NYY",
-   "name": "Garrett Martin",
-   "mlbamId": 682003,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
-   "team": "NYY",
-   "name": "Carlos Lagrange",
-   "mlbamId": 801739,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
-   "team": "NYY",
-   "name": "Kyle Carr",
-   "mlbamId": 694805,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
-  },
-  {
    "team": "MIA",
    "name": "Juan Matheus",
    "mlbamId": 801276,
@@ -316,6 +294,39 @@
    "move": "2026-11-17: Contract selected from minors"
   },
   {
+   "team": "NYY",
+   "name": "Garrett Martin",
+   "mlbamId": 682003,
+   "change": "added to the roster at the minimum",
+   "move": "2026-11-17: Contract selected from minors"
+  },
+  {
+   "team": "NYY",
+   "name": "Carlos Lagrange",
+   "mlbamId": 801739,
+   "change": "added to the roster at the minimum",
+   "move": "2026-11-17: Contract selected from minors"
+  },
+  {
+   "team": "NYY",
+   "name": "Kyle Carr",
+   "mlbamId": 694805,
+   "change": "added to the roster at the minimum",
+   "move": "2026-11-17: Contract selected from minors"
+  },
+  {
+   "team": "PHI",
+   "name": "Johan Rojas",
+   "mlbamId": 679032,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "SEA",
+   "name": "Isaac Mattson",
+   "mlbamId": 676755,
+   "change": "added to the roster at the minimum"
+  },
+  {
    "team": "PIT",
    "name": "Tim Tawa",
    "mlbamId": 694374,
@@ -335,12 +346,6 @@
    "mlbamId": 694991,
    "change": "added to the roster at the minimum",
    "move": "2026-11-17: Contract selected from minors"
-  },
-  {
-   "team": "PHI",
-   "name": "Johan Rojas",
-   "mlbamId": 679032,
-   "change": "added to the roster at the minimum"
   },
   {
    "team": "SF",
@@ -364,41 +369,10 @@
    "move": "2026-11-17: Contract selected from minors"
   },
   {
-   "team": "SEA",
-   "name": "Isaac Mattson",
-   "mlbamId": 676755,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "WSH",
-   "name": "Jarlin Susana",
-   "mlbamId": 703186,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "WSH",
-   "name": "Travis Sykora",
-   "mlbamId": 805809,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "WSH",
-   "name": "Alejandro Rosario",
-   "mlbamId": 691730,
-   "change": "added to the roster at the minimum"
-  },
-  {
-   "team": "WSH",
-   "name": "Philip Abner",
-   "mlbamId": 691769,
-   "change": "moved from BAL with his contract"
-  },
-  {
    "team": "TOR",
    "name": "RJ Schreck",
    "mlbamId": 702302,
-   "change": "added to the roster at the minimum",
-   "move": "2026-11-17: Contract selected from minors"
+   "change": "added to the roster at the minimum"
   },
   {
    "team": "TOR",
@@ -429,11 +403,49 @@
    "move": "2026-11-17: Contract selected from minors"
   },
   {
+   "team": "WSH",
+   "name": "Jarlin Susana",
+   "mlbamId": 703186,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "WSH",
+   "name": "Travis Sykora",
+   "mlbamId": 805809,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "WSH",
+   "name": "Alejandro Rosario",
+   "mlbamId": 691730,
+   "change": "added to the roster at the minimum"
+  },
+  {
+   "team": "WSH",
+   "name": "Philip Abner",
+   "mlbamId": 691769,
+   "change": "moved from BAL with his contract"
+  },
+  {
+   "team": "BAL",
+   "name": "Braden Nett",
+   "mlbamId": 804556,
+   "change": "off the 40-man",
+   "move": "2026-11-28: Designated for assignment (pending)"
+  },
+  {
    "team": "COL",
    "name": "Hayden Harris",
    "mlbamId": 802686,
    "change": "off the 40-man",
    "move": "2026-11-27: Designated for assignment (pending)"
+  },
+  {
+   "team": "CLE",
+   "name": "José Tena",
+   "mlbamId": 677588,
+   "change": "off the 40-man",
+   "move": "2026-11-28: Designated for assignment (pending)"
   },
   {
    "team": "KC",
@@ -460,8 +472,7 @@
    "team": "TEX",
    "name": "Michael Helman",
    "mlbamId": 680737,
-   "change": "off the 40-man",
-   "move": "2026-11-02: Outrighted to minors"
+   "change": "off the 40-man"
   },
   {
    "team": "TB",
@@ -473,13 +484,6 @@
  ],
  "reported": [
   {
-   "team": "ATL",
-   "name": "Tyler Mahle",
-   "mlbamId": 641816,
-   "change": "signed as a free agent; contract unknown until Cot's adds it",
-   "move": "2026-11-28: Agreed to two-year contract (2027-28)"
-  },
-  {
    "team": "ARI",
    "name": "Kona Takahashi",
    "mlbamId": 678537,
@@ -487,11 +491,18 @@
    "move": "2026-11-27: Agreed to one-year contract (2027)"
   },
   {
-   "team": "CIN",
-   "name": "Tyler Stephenson",
-   "mlbamId": 663886,
+   "team": "ATL",
+   "name": "Mauricio Dubon",
+   "mlbamId": 643289,
    "change": "signed as a free agent; contract unknown until Cot's adds it",
-   "move": "2026-11-24: Agreed to three-year contract (2027-29)"
+   "move": "2026-11-28: Agreed to three-year contract (2027-29)"
+  },
+  {
+   "team": "ATL",
+   "name": "Tyler Mahle",
+   "mlbamId": 641816,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to two-year contract (2027-28)"
   },
   {
    "team": "CHC",
@@ -506,6 +517,48 @@
    "mlbamId": 642232,
    "change": "signed as a free agent; contract unknown until Cot's adds it",
    "move": "2026-11-27: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "CIN",
+   "name": "Tyler Stephenson",
+   "mlbamId": 663886,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-24: Agreed to three-year contract (2027-29)"
+  },
+  {
+   "team": "CIN",
+   "name": "Frankie Montas",
+   "mlbamId": 593423,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "CIN",
+   "name": "Enyel De Los Santos",
+   "mlbamId": 660853,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-29: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "CIN",
+   "name": "Jimmy Herget",
+   "mlbamId": 623474,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-29: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "CWS",
+   "name": "Nick Martinez",
+   "mlbamId": 607259,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to two-year contract (2027-28)"
+  },
+  {
+   "team": "MIN",
+   "name": "Edmundo Sosa",
+   "mlbamId": 624641,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to two-year contract (2027-28)"
   },
   {
    "team": "NYM",
@@ -523,6 +576,13 @@
   },
   {
    "team": "NYM",
+   "name": "Alex Vesia",
+   "mlbamId": 681911,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to three-year contract (2027-29)"
+  },
+  {
+   "team": "NYM",
    "name": "Darwinzon Hernandez",
    "mlbamId": 650382,
    "change": "signed as a free agent; contract unknown until Cot's adds it"
@@ -533,6 +593,41 @@
    "mlbamId": 668941,
    "change": "signed as a free agent; contract unknown until Cot's adds it",
    "move": "2026-11-25: Agreed to three-year contract (2027-29)"
+  },
+  {
+   "team": "TOR",
+   "name": "Adrian Morejon",
+   "mlbamId": 670970,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to five-year contract (2027-31)"
+  },
+  {
+   "team": "STL",
+   "name": "Griffin Canning",
+   "mlbamId": 656288,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-28: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "TEX",
+   "name": "Luke Raley",
+   "mlbamId": 670042,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-29: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "TEX",
+   "name": "Cedric Mullins",
+   "mlbamId": 656775,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-29: Agreed to one-year contract (2027)"
+  },
+  {
+   "team": "TEX",
+   "name": "Shota Imanaga",
+   "mlbamId": 684007,
+   "change": "signed as a free agent; contract unknown until Cot's adds it",
+   "move": "2026-11-29: Agreed to three-year contract (2027-29)"
   },
   {
    "team": "CLE",

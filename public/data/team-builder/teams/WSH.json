@@ -569,7 +569,7 @@
    "mlbamId": 691002,
    "salarySource": "minimum",
    "war": 0.32,
-   "pa": 333
+   "pa": 336
   },
   {
    "name": "Jack Sinclair",
@@ -938,16 +938,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 807715,
-   "name": "Liam Sullivan",
-   "pos": "sp",
-   "age": 25,
-   "war": 0.01,
-   "ip": 200,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 668470,
    "name": "Hagen Danner",
    "pos": "rp",
@@ -956,6 +946,16 @@
    "ip": 65,
    "salary": 780000,
    "debuted": true
+  },
+  {
+   "mlbamId": 807715,
+   "name": "Liam Sullivan",
+   "pos": "sp",
+   "age": 25,
+   "war": 0,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": false
   }
  ]
 }

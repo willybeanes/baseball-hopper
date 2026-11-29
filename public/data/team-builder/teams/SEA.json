@@ -154,7 +154,7 @@
    "cotsEstimate": 6500000,
    "mlbamId": 680977,
    "salarySource": "mlbtr-arb",
-   "war": 1.64,
+   "war": 1.63,
    "pa": 463
   },
   {
@@ -207,7 +207,7 @@
    "walkYear": false,
    "mlbamId": 806068,
    "salarySource": "cots",
-   "war": 1.35,
+   "war": 1.34,
    "pa": 403
   },
   {
@@ -225,7 +225,7 @@
    "cotsEstimate": 2800000,
    "mlbamId": 686527,
    "salarySource": "mlbtr-arb",
-   "war": 1.77,
+   "war": 1.75,
    "pa": 491
   },
   {
@@ -525,7 +525,7 @@
    "salaryPrevYear": 187701,
    "mlbamId": 801126,
    "salarySource": "minimum",
-   "war": 0.19,
+   "war": 0.18,
    "pa": 65
   },
   {

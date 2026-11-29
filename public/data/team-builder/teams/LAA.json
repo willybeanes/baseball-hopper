@@ -86,7 +86,7 @@
    "cotsEstimate": 3500000,
    "mlbamId": 666139,
    "salarySource": "mlbtr-arb",
-   "war": 0.13,
+   "war": 0.12,
    "pa": 324
   },
   {
@@ -122,7 +122,7 @@
    "cotsEstimate": 2500000,
    "mlbamId": 642350,
    "salarySource": "mlbtr-arb",
-   "war": 0.33,
+   "war": 0.32,
    "pa": 264
   },
   {
@@ -438,7 +438,7 @@
    "salaryPrevYear": 538076,
    "mlbamId": 685133,
    "salarySource": "minimum",
-   "war": 1.26,
+   "war": 1.25,
    "pa": 474
   },
   {

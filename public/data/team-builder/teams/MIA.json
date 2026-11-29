@@ -15,7 +15,7 @@
    "walkYear": true,
    "mlbamId": 645261,
    "salarySource": "cots",
-   "war": 2.67,
+   "war": 2.68,
    "ip": 199
   },
   {
@@ -32,7 +32,7 @@
    "walkYear": true,
    "mlbamId": 596142,
    "salarySource": "cots",
-   "war": 0.54,
+   "war": 0.53,
    "pa": 208
   },
   {
@@ -307,7 +307,7 @@
    "salaryPrevYear": 759190,
    "mlbamId": 681715,
    "salarySource": "minimum",
-   "war": 1.25,
+   "war": 1.24,
    "pa": 485
   },
   {
@@ -403,7 +403,7 @@
    "salaryPrevYear": 786000,
    "mlbamId": 805300,
    "salarySource": "minimum",
-   "war": 2.03,
+   "war": 2.02,
    "pa": 485
   },
   {
@@ -419,7 +419,7 @@
    "salaryPrevYear": 781500,
    "mlbamId": 683357,
    "salarySource": "minimum",
-   "war": 0.51,
+   "war": 0.5,
    "pa": 330
   },
   {
@@ -435,7 +435,7 @@
    "salaryPrevYear": 626760,
    "mlbamId": 691788,
    "salarySource": "minimum",
-   "war": 2.69,
+   "war": 2.68,
    "pa": 406
   },
   {
@@ -827,7 +827,7 @@
    "name": "Alex Williams",
    "pos": "sp",
    "age": 27,
-   "war": 0.8,
+   "war": 0.79,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -1027,7 +1027,7 @@
    "name": "Nate Payne",
    "pos": "sp",
    "age": 21,
-   "war": 0.27,
+   "war": 0.26,
    "ip": 200,
    "salary": 780000,
    "debuted": false

@@ -50,7 +50,7 @@
    "mlbamId": 595879,
    "salarySource": "cots",
    "war": 0.13,
-   "pa": 187
+   "pa": 191
   },
   {
    "name": "Emilio Pagán",
@@ -210,7 +210,7 @@
    "walkYear": false,
    "mlbamId": 690993,
    "salarySource": "cots",
-   "war": 1.52,
+   "war": 1.51,
    "pa": 422
   },
   {
@@ -228,7 +228,7 @@
    "cotsEstimate": 3750000,
    "mlbamId": 681481,
    "salarySource": "mlbtr-arb",
-   "war": 0.86,
+   "war": 0.85,
    "pa": 386
   },
   {
@@ -512,7 +512,7 @@
    "salaryPrevYear": 649746,
    "mlbamId": 701678,
    "salarySource": "minimum",
-   "war": 1.85,
+   "war": 1.84,
    "pa": 422
   },
   {
@@ -576,7 +576,7 @@
    "salaryPrevYear": 246097,
    "mlbamId": 703601,
    "salarySource": "minimum",
-   "war": 2.37,
+   "war": 2.36,
    "pa": 473
   },
   {
@@ -767,7 +767,7 @@
    "name": "Jake Miller",
    "pos": "sp",
    "age": 26,
-   "war": 1.4,
+   "war": 1.42,
    "ip": 200,
    "salary": 780000,
    "debuted": false

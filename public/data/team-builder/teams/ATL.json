@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 519242,
    "salarySource": "cots",
-   "war": 5.14,
-   "ip": 179.7
+   "war": 4.85,
+   "ip": 169.7
   },
   {
    "name": "Matt Olson",
@@ -134,8 +134,8 @@
    "walkYear": true,
    "mlbamId": 595777,
    "salarySource": "cots",
-   "war": 0.81,
-   "pa": 421
+   "war": 0.67,
+   "pa": 380
   },
   {
    "name": "Evan Phillips",
@@ -168,8 +168,8 @@
    "walkYear": false,
    "mlbamId": 573262,
    "salarySource": "cots",
-   "war": 0.49,
-   "pa": 365
+   "war": 0.5,
+   "pa": 363
   },
   {
    "name": "Michael Harris II",
@@ -206,8 +206,8 @@
    "decidedBy": "club",
    "defaultExercised": true,
    "salarySource": "option",
-   "war": 0.78,
-   "ip": 94.3
+   "war": 0.57,
+   "ip": 72.2
   },
   {
    "name": "Ozzie Albies",
@@ -241,8 +241,8 @@
    "cotsEstimate": 4000000,
    "mlbamId": 669276,
    "salarySource": "mlbtr-arb",
-   "war": 0.57,
-   "ip": 66
+   "war": 0.56,
+   "ip": 65
   },
   {
    "name": "Bryce Elder",
@@ -259,8 +259,8 @@
    "cotsEstimate": 3250000,
    "mlbamId": 693821,
    "salarySource": "mlbtr-arb",
-   "war": 1.44,
-   "ip": 140.1
+   "war": 1.27,
+   "ip": 125.4
   },
   {
    "name": "Mitchell Parker",
@@ -295,8 +295,8 @@
    "cotsEstimate": 900000,
    "mlbamId": 666214,
    "salarySource": "mlbtr-arb",
-   "war": 0.11,
-   "ip": 44
+   "war": 0.1,
+   "ip": 42
   },
   {
    "name": "Spencer Schwellenbach",
@@ -329,8 +329,8 @@
    "salaryPrevYear": 800000,
    "mlbamId": 656550,
    "salarySource": "minimum",
-   "war": 1.16,
-   "ip": 144.5
+   "war": 1.14,
+   "ip": 142
   },
   {
    "name": "AJ Smith-Shawver",
@@ -345,8 +345,8 @@
    "salaryPrevYear": 752893,
    "mlbamId": 700363,
    "salarySource": "minimum",
-   "war": 0.51,
-   "ip": 55.5
+   "war": 0.48,
+   "ip": 50.6
   },
   {
    "name": "Drake Baldwin",
@@ -361,7 +361,7 @@
    "salaryPrevYear": 800000,
    "mlbamId": 686948,
    "salarySource": "minimum",
-   "war": 2.98,
+   "war": 2.97,
    "pa": 602
   },
   {
@@ -377,8 +377,8 @@
    "salaryPrevYear": null,
    "mlbamId": 664849,
    "salarySource": "minimum",
-   "war": 0.16,
-   "ip": 30
+   "war": 0.11,
+   "ip": 20
   },
   {
    "name": "Hurston Waldrep",
@@ -409,8 +409,8 @@
    "salaryPrevYear": 183957,
    "mlbamId": 678061,
    "salarySource": "minimum",
-   "war": 0.47,
-   "ip": 48
+   "war": 0.43,
+   "ip": 44
   },
   {
    "name": "Dylan Dodd",
@@ -425,8 +425,8 @@
    "salaryPrevYear": 703106,
    "mlbamId": 689266,
    "salarySource": "minimum",
-   "war": 0.48,
-   "ip": 58
+   "war": 0.46,
+   "ip": 56
   },
   {
    "name": "Brett Wisely",
@@ -441,8 +441,8 @@
    "salaryPrevYear": null,
    "mlbamId": 689172,
    "salarySource": "minimum",
-   "war": 0.17,
-   "pa": 154
+   "war": 0.11,
+   "pa": 97
   },
   {
    "name": "Victor Mederos",
@@ -458,7 +458,7 @@
    "mlbamId": 682989,
    "salarySource": "minimum",
    "war": 0.01,
-   "ip": 52
+   "ip": 40
   },
   {
    "name": "Didier Fuentes",
@@ -473,8 +473,8 @@
    "salaryPrevYear": 690742,
    "mlbamId": 800311,
    "salarySource": "minimum",
-   "war": 1.86,
-   "ip": 135.4
+   "war": 1.09,
+   "ip": 85.9
   },
   {
    "name": "Brewer Hicklen",
@@ -505,8 +505,8 @@
    "salaryPrevYear": 333401,
    "mlbamId": 702275,
    "salarySource": "minimum",
-   "war": 0.56,
-   "ip": 65.9
+   "war": 0.63,
+   "ip": 74.9
   },
   {
    "name": "Jim Jarvis",
@@ -521,8 +521,8 @@
    "salaryPrevYear": 289630,
    "mlbamId": 805347,
    "salarySource": "minimum",
-   "war": 1.17,
-   "pa": 377
+   "war": 0.33,
+   "pa": 115
   },
   {
    "name": "Rolddy Muñoz",
@@ -553,8 +553,8 @@
    "salaryPrevYear": 119939,
    "mlbamId": 702566,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 9.1
+   "war": 0,
+   "ip": 1
   },
   {
    "name": "Cameron Foster",
@@ -569,8 +569,8 @@
    "salaryPrevYear": null,
    "mlbamId": 671382,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 18
+   "war": 0.04,
+   "ip": 14
   },
   {
    "name": "Tyler Uberstine",
@@ -618,8 +618,8 @@
    "mlbamId": 678142,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.03,
-   "ip": 6
+   "war": 0,
+   "ip": 1
   },
   {
    "name": "Davis Polo",
@@ -689,11 +689,21 @@
    "debuted": false
   },
   {
+   "mlbamId": 802117,
+   "name": "Patrick Clohisy",
+   "pos": "cf",
+   "age": 25,
+   "war": 1.41,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 820827,
    "name": "Luke Sinnard",
    "pos": "sp",
    "age": 24,
-   "war": 1.41,
+   "war": 1.4,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -719,16 +729,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 671289,
-   "name": "Tyler Freeman",
-   "pos": "rf-2b",
-   "age": 28,
-   "war": 1.13,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 802357,
    "name": "Drue Hackenberg",
    "pos": "sp",
@@ -747,6 +747,16 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 671289,
+   "name": "Tyler Freeman",
+   "pos": "rf-2b",
+   "age": 28,
+   "war": 0.92,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 822676,
@@ -789,6 +799,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 660644,
+   "name": "Vidal Bruján",
+   "pos": "ss-3b",
+   "age": 29,
+   "war": 0.6,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 803349,
    "name": "Herick Hernandez",
    "pos": "sp",
@@ -797,26 +817,6 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 802117,
-   "name": "Patrick Clohisy",
-   "pos": "cf",
-   "age": 25,
-   "war": 0.39,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 660644,
-   "name": "Vidal Bruján",
-   "pos": "ss-3b",
-   "age": 29,
-   "war": 0.32,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 677954,
@@ -889,16 +889,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 656786,
-   "name": "Parker Mushinski",
-   "pos": "rp",
-   "age": 31,
-   "war": 0.11,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 681256,
    "name": "Ian Mejia",
    "pos": "sp",
@@ -907,6 +897,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 656786,
+   "name": "Parker Mushinski",
+   "pos": "rp",
+   "age": 31,
+   "war": 0.1,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 827637,

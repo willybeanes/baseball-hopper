@@ -152,8 +152,8 @@
    "walkYear": false,
    "mlbamId": 605170,
    "salarySource": "cots",
-   "war": 1.08,
-   "pa": 291
+   "war": 1.12,
+   "pa": 322
   },
   {
    "name": "Taj Bradley",
@@ -188,8 +188,8 @@
    "cotsEstimate": 3750000,
    "mlbamId": 665019,
    "salarySource": "mlbtr-arb",
-   "war": 1.3,
-   "pa": 505
+   "war": 1.27,
+   "pa": 512
   },
   {
    "name": "Cole Sands",
@@ -302,8 +302,8 @@
    "salaryPrevYear": 790650,
    "mlbamId": 668885,
    "salarySource": "minimum",
-   "war": 0.62,
-   "pa": 259
+   "war": 0.71,
+   "pa": 309
   },
   {
    "name": "Luke Keaschall",
@@ -318,7 +318,7 @@
    "salaryPrevYear": 788200,
    "mlbamId": 807712,
    "salarySource": "minimum",
-   "war": 3.32,
+   "war": 3.31,
    "pa": 558
   },
   {
@@ -334,8 +334,8 @@
    "salaryPrevYear": 678277,
    "mlbamId": 668952,
    "salarySource": "minimum",
-   "war": 0.72,
-   "pa": 334
+   "war": 0.42,
+   "pa": 221
   },
   {
    "name": "Zebby Matthews",
@@ -414,8 +414,8 @@
    "salaryPrevYear": 343570,
    "mlbamId": 702176,
    "salarySource": "minimum",
-   "war": 0.75,
-   "pa": 284
+   "war": 0.61,
+   "pa": 238
   },
   {
    "name": "Andrew Morris",
@@ -463,7 +463,7 @@
    "mlbamId": 670183,
    "salarySource": "minimum",
    "war": -0.02,
-   "ip": 14
+   "ip": 12
   },
   {
    "name": "Mike Paredes",
@@ -510,8 +510,8 @@
    "salaryPrevYear": 216899,
    "mlbamId": 701785,
    "salarySource": "minimum",
-   "war": 2.6,
-   "pa": 485
+   "war": 2.63,
+   "pa": 490
   },
   {
    "name": "Marco Raya",
@@ -526,8 +526,8 @@
    "salaryPrevYear": 235335,
    "mlbamId": 694397,
    "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 12
+   "war": 0.02,
+   "ip": 10
   },
   {
    "name": "Walker Jenkins",
@@ -542,8 +542,8 @@
    "salaryPrevYear": 129305,
    "mlbamId": 805805,
    "salarySource": "minimum",
-   "war": 1.82,
-   "pa": 393
+   "war": 1.79,
+   "pa": 391
   },
   {
    "name": "Ben Ross",
@@ -558,8 +558,8 @@
    "salaryPrevYear": 98655,
    "mlbamId": 805346,
    "salarySource": "minimum",
-   "war": 0.23,
-   "pa": 133
+   "war": 0.19,
+   "pa": 116
   },
   {
    "name": "Gabriel Gonzalez",
@@ -574,8 +574,8 @@
    "salaryPrevYear": 117234,
    "mlbamId": 694224,
    "salarySource": "minimum",
-   "war": 0.08,
-   "pa": 82
+   "war": 0.09,
+   "pa": 95
   },
   {
    "name": "Emmanuel Rodriguez",
@@ -590,8 +590,8 @@
    "salaryPrevYear": 241121,
    "mlbamId": 691181,
    "salarySource": "minimum",
-   "war": 0.92,
-   "pa": 278
+   "war": 0.76,
+   "pa": 235
   },
   {
    "name": "Hendry Mendez",
@@ -606,14 +606,14 @@
    "salaryPrevYear": 63600,
    "mlbamId": 694230,
    "salarySource": "minimum",
-   "war": 0.05,
-   "pa": 52
+   "war": 0.06,
+   "pa": 34
   },
   {
    "name": "Ryan Fitzgerald",
    "sheetName": "",
-   "pos": "inf-of",
-   "age": 32,
+   "pos": "3b-lf-1b",
+   "age": 33,
    "mls": 0.065,
    "contract": "Added to the 40-man",
    "status": "prearb",
@@ -623,8 +623,8 @@
    "mlbamId": 680837,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.13,
-   "pa": 132
+   "war": 0.09,
+   "pa": 82
   }
  ],
  "deadMoney": [
@@ -691,6 +691,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 701339,
+   "name": "Marek Houston",
+   "pos": "ss",
+   "age": 23,
+   "war": 1.86,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 804981,
    "name": "Riley Quick",
    "pos": "sp",
@@ -701,21 +711,11 @@
    "debuted": false
   },
   {
-   "mlbamId": 701339,
-   "name": "Marek Houston",
-   "pos": "ss",
-   "age": 23,
-   "war": 1.47,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 801796,
    "name": "Eli Jones",
    "pos": "sp",
    "age": 24,
-   "war": 1.43,
+   "war": 1.42,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -795,7 +795,7 @@
    "name": "Jay Thomason",
    "pos": "3b",
    "age": 25,
-   "war": 0.4,
+   "war": 0.41,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -805,7 +805,7 @@
    "name": "Tanner Schobel",
    "pos": "2b",
    "age": 26,
-   "war": 0.37,
+   "war": 0.36,
    "pa": 600,
    "salary": 780000,
    "debuted": false

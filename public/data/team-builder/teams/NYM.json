@@ -87,7 +87,7 @@
    "walkYear": true,
    "mlbamId": 593871,
    "salarySource": "cots",
-   "war": 0.1,
+   "war": 0.09,
    "pa": 259
   },
   {
@@ -104,8 +104,8 @@
    "walkYear": true,
    "mlbamId": 640455,
    "salarySource": "cots",
-   "war": 1.1,
-   "ip": 115.3
+   "war": 1.07,
+   "ip": 112.3
   },
   {
    "name": "Kodai Senga",
@@ -122,7 +122,7 @@
    "mlbamId": 673540,
    "salarySource": "cots",
    "war": 1.09,
-   "ip": 110.2
+   "ip": 109.2
   },
   {
    "name": "Devin Williams",
@@ -155,7 +155,7 @@
    "walkYear": false,
    "mlbamId": 620443,
    "salarySource": "cots",
-   "war": 1.81,
+   "war": 1.8,
    "pa": 292
   },
   {
@@ -209,8 +209,8 @@
    "cotsEstimate": 2250000,
    "mlbamId": 683146,
    "salarySource": "mlbtr-arb",
-   "war": 0.96,
-   "pa": 389
+   "war": 0.93,
+   "pa": 372
   },
   {
    "name": "Cionel Pérez",
@@ -227,7 +227,7 @@
    "mlbamId": 672335,
    "salarySource": "cots",
    "war": 0.22,
-   "ip": 42
+   "ip": 43
   },
   {
    "name": "Mark Vientos",
@@ -262,8 +262,8 @@
    "cotsEstimate": 1300000,
    "mlbamId": 657585,
    "salarySource": "mlbtr-arb",
-   "war": 0.38,
-   "ip": 44
+   "war": 0.35,
+   "ip": 40
   },
   {
    "name": "Austin Warren",
@@ -279,8 +279,8 @@
    "walkYear": false,
    "mlbamId": 681810,
    "salarySource": "cots",
-   "war": 0.13,
-   "ip": 40
+   "war": 0.08,
+   "ip": 24
   },
   {
    "name": "Dedniel Núñez",
@@ -297,8 +297,8 @@
    "cotsEstimate": 950000,
    "mlbamId": 673380,
    "salarySource": "mlbtr-arb",
-   "war": 0.45,
-   "ip": 63
+   "war": 0.44,
+   "ip": 61
   },
   {
    "name": "Daniel Duarte",
@@ -314,7 +314,7 @@
    "mlbamId": 650960,
    "salarySource": "minimum",
    "war": 0.15,
-   "ip": 36
+   "ip": 35
   },
   {
    "name": "Ronny Mauricio",
@@ -377,8 +377,8 @@
    "salaryPrevYear": 536358,
    "mlbamId": 668964,
    "salarySource": "minimum",
-   "war": 0.26,
-   "ip": 56
+   "war": 0.25,
+   "ip": 53
   },
   {
    "name": "Jared Young",
@@ -409,8 +409,8 @@
    "salaryPrevYear": null,
    "mlbamId": 681402,
    "salarySource": "minimum",
-   "war": 0.01,
-   "ip": 10
+   "war": 0,
+   "ip": 1
   },
   {
    "name": "Pierson Ohl",
@@ -441,8 +441,8 @@
    "salaryPrevYear": 229412,
    "mlbamId": 681320,
    "salarySource": "minimum",
-   "war": 0.75,
-   "ip": 60
+   "war": 0.74,
+   "ip": 59
   },
   {
    "name": "Nolan McLean",
@@ -473,8 +473,8 @@
    "salaryPrevYear": 780416,
    "mlbamId": 663795,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 14
+   "war": 0.03,
+   "ip": 8
   },
   {
    "name": "Carson Benge",
@@ -489,7 +489,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 701807,
    "salarySource": "minimum",
-   "war": 2.73,
+   "war": 2.72,
    "pa": 583
   },
   {
@@ -505,7 +505,7 @@
    "salaryPrevYear": 579787,
    "mlbamId": 805999,
    "salarySource": "minimum",
-   "war": 2.47,
+   "war": 2.46,
    "pa": 527
   },
   {
@@ -553,8 +553,8 @@
    "salaryPrevYear": 528617,
    "mlbamId": 702752,
    "salarySource": "minimum",
-   "war": 0.11,
-   "ip": 27
+   "war": 0.07,
+   "ip": 18
   },
   {
    "name": "Jefry Yan",
@@ -569,8 +569,8 @@
    "salaryPrevYear": 213436,
    "mlbamId": 642376,
    "salarySource": "minimum",
-   "war": 0.15,
-   "ip": 22
+   "war": 0.11,
+   "ip": 15
   },
   {
    "name": "Nick Morabito",
@@ -585,8 +585,8 @@
    "salaryPrevYear": 193855,
    "mlbamId": 703492,
    "salarySource": "minimum",
-   "war": 0.14,
-   "pa": 153
+   "war": 0.12,
+   "pa": 136
   },
   {
    "name": "Jack Weisenburger",
