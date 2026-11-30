@@ -70,7 +70,7 @@
    "walkYear": true,
    "mlbamId": 571448,
    "salarySource": "cots",
-   "war": 1.78,
+   "war": 1.77,
    "pa": 515
   },
   {
@@ -87,8 +87,8 @@
    "walkYear": false,
    "mlbamId": 682998,
    "salarySource": "cots",
-   "war": 3.68,
-   "pa": 618
+   "war": 3.64,
+   "pa": 612
   },
   {
    "name": "Ketel Marte",
@@ -104,7 +104,7 @@
    "walkYear": false,
    "mlbamId": 606466,
    "salarySource": "cots",
-   "war": 3.91,
+   "war": 3.9,
    "pa": 623
   },
   {
@@ -121,7 +121,7 @@
    "walkYear": false,
    "mlbamId": 672695,
    "salarySource": "cots",
-   "war": 4.41,
+   "war": 4.4,
    "pa": 620
   },
   {
@@ -157,8 +157,8 @@
    "cotsEstimate": 6400000,
    "mlbamId": 663457,
    "salarySource": "mlbtr-arb",
-   "war": 1.37,
-   "pa": 473
+   "war": 1.38,
+   "pa": 479
   },
   {
    "name": "Brandon Pfaadt",
@@ -213,6 +213,22 @@
    "ip": 61
   },
   {
+   "name": "Kona Takahashi",
+   "sheetName": "Takahashi, Kona",
+   "pos": "rhp-s",
+   "age": 30,
+   "mls": 0,
+   "contract": "1 y/$3M (27)",
+   "status": "signed",
+   "salary": 3000000,
+   "taxValue": 3000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 678537,
+   "salarySource": "cots",
+   "war": null
+  },
+  {
    "name": "Johan Oviedo",
    "sheetName": "Oviedo, Johan",
    "pos": "rhp-s",
@@ -229,6 +245,24 @@
    "salarySource": "mlbtr-arb",
    "war": 0.75,
    "ip": 76.1
+  },
+  {
+   "name": "Henry Davis",
+   "sheetName": "Davis, Henry",
+   "pos": "c",
+   "age": 27,
+   "mls": 3.039,
+   "contract": "A1",
+   "status": "arb",
+   "salary": 1400000,
+   "taxValue": 1400000,
+   "salaryPrevYear": null,
+   "arbYear": 1,
+   "cotsEstimate": 1200000,
+   "mlbamId": 680779,
+   "salarySource": "mlbtr-arb",
+   "war": 0.81,
+   "pa": 169
   },
   {
    "name": "Drey Jameson",
@@ -307,7 +341,7 @@
    "salaryPrevYear": 783600,
    "mlbamId": 691783,
    "salarySource": "minimum",
-   "war": 1.17,
+   "war": 1.16,
    "pa": 452
   },
   {
@@ -419,7 +453,7 @@
    "salaryPrevYear": 451745,
    "mlbamId": 699912,
    "salarySource": "minimum",
-   "war": 0.1,
+   "war": 0.09,
    "pa": 185
   },
   {
@@ -517,25 +551,6 @@
    "salarySource": "minimum",
    "war": 0,
    "ip": 6
-  },
-  {
-   "name": "Henry Davis",
-   "sheetName": "Davis, Henry",
-   "pos": "c",
-   "age": 27,
-   "mls": 3.039,
-   "contract": "A1",
-   "status": "arb",
-   "salary": 1400000,
-   "taxValue": 1400000,
-   "salaryPrevYear": null,
-   "arbYear": 1,
-   "cotsEstimate": 1200000,
-   "mlbamId": 680779,
-   "salarySource": "mlbtr-arb",
-   "corrected": "RosterResource: moved from PIT",
-   "war": 0.81,
-   "pa": 169
   },
   {
    "name": "Demetrio Crisantes",
@@ -661,8 +676,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 11050000,
-   "taxValue": 11050000,
+   "salary": 10200000,
+   "taxValue": 10200000,
    "note": ""
   },
   {
@@ -677,10 +692,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 159479905,
- "sheetTaxPayroll": 186018377,
- "rowsPayroll": 159479905,
- "rowsTaxPayroll": 186018377,
+ "sheetPayroll": 162829905,
+ "sheetTaxPayroll": 189368377,
+ "rowsPayroll": 162829905,
+ "rowsTaxPayroll": 189368377,
  "minors": [
   {
    "mlbamId": 696277,

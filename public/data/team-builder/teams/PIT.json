@@ -119,7 +119,7 @@
    "walkYear": false,
    "mlbamId": 804606,
    "salarySource": "cots",
-   "war": 3.18,
+   "war": 3.17,
    "pa": 552
   },
   {
@@ -245,7 +245,7 @@
    "cotsEstimate": 1275000,
    "mlbamId": 682848,
    "salarySource": "mlbtr-arb",
-   "war": 0.76,
+   "war": 0.75,
    "pa": 203
   },
   {
@@ -346,6 +346,22 @@
    "ip": 172.5
   },
   {
+   "name": "Tim Tawa",
+   "sheetName": "Tawa, Tim",
+   "pos": "2b-1b-lf-cf-3b",
+   "age": 28,
+   "mls": 1.098,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 694374,
+   "salarySource": "minimum",
+   "war": 0.07,
+   "pa": 295
+  },
+  {
    "name": "Tyler Callihan",
    "sheetName": "Callihan, Tyler",
    "pos": "2b-lf-rf",
@@ -390,7 +406,7 @@
    "salaryPrevYear": 587971,
    "mlbamId": 681895,
    "salarySource": "minimum",
-   "war": 0.28,
+   "war": 0.27,
    "ip": 32
   },
   {
@@ -423,7 +439,7 @@
    "mlbamId": 682927,
    "salarySource": "minimum",
    "war": 0.06,
-   "pa": 73
+   "pa": 74
   },
   {
    "name": "Jacob Gonzalez",
@@ -602,21 +618,40 @@
    "pa": 30
   },
   {
-   "name": "Tim Tawa",
-   "sheetName": "Tawa, Tim",
-   "pos": "2b-1b-lf-cf-3b",
-   "age": 28,
-   "mls": 1.098,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
+   "name": "Connor Wong",
+   "sheetName": "",
+   "pos": "c",
+   "age": 31,
+   "mls": 4.079,
+   "contract": "Added to the 40-man",
+   "status": "arb",
+   "arbYear": 2,
+   "salary": 2000000,
+   "taxValue": 2000000,
    "salaryPrevYear": null,
-   "mlbamId": 694374,
-   "salarySource": "minimum",
-   "corrected": "RosterResource: moved from ARI",
-   "war": 0.07,
-   "pa": 295
+   "mlbamId": 657136,
+   "salarySource": "mlbtr-arb",
+   "corrected": "Added from RosterResource",
+   "war": 0.16,
+   "pa": 162
+  },
+  {
+   "name": "JP Sears",
+   "sheetName": "",
+   "pos": "lhp",
+   "age": 31,
+   "mls": 3.108,
+   "contract": "Added to the 40-man",
+   "status": "arb",
+   "arbYear": 1,
+   "salary": 2800000,
+   "taxValue": 2800000,
+   "salaryPrevYear": null,
+   "mlbamId": 676664,
+   "salarySource": "mlbtr-arb",
+   "corrected": "Added from RosterResource",
+   "war": 0.41,
+   "ip": 70.9
   },
   {
    "name": "Axiel Plaz",
@@ -668,8 +703,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 8500000,
-   "taxValue": 8500000,
+   "salary": 9350000,
+   "taxValue": 9350000,
    "note": ""
   },
   {
@@ -684,10 +719,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 100458433,
- "sheetTaxPayroll": 124747761,
- "rowsPayroll": 100458433,
- "rowsTaxPayroll": 124747761,
+ "sheetPayroll": 100108433,
+ "sheetTaxPayroll": 124397761,
+ "rowsPayroll": 100108433,
+ "rowsTaxPayroll": 124397761,
  "minors": [
   {
    "mlbamId": 809092,

@@ -32,7 +32,7 @@
    "walkYear": false,
    "mlbamId": 646240,
    "salarySource": "cots",
-   "war": 2.58,
+   "war": 2.57,
    "pa": 644
   },
   {
@@ -49,7 +49,7 @@
    "walkYear": false,
    "mlbamId": 656305,
    "salarySource": "cots",
-   "war": 2.06,
+   "war": 2.05,
    "pa": 464
   },
   {
@@ -66,7 +66,7 @@
    "walkYear": false,
    "mlbamId": 808982,
    "salarySource": "cots",
-   "war": 1.39,
+   "war": 1.38,
    "pa": 515
   },
   {
@@ -121,6 +121,23 @@
    "ip": 162.6
   },
   {
+   "name": "Kenley Jansen",
+   "sheetName": "Jansen, Kenley",
+   "pos": "rhp-c",
+   "age": 39,
+   "mls": 16.073,
+   "contract": "1 y/$9M (27)",
+   "status": "signed",
+   "salary": 9000000,
+   "taxValue": 9000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 445276,
+   "salarySource": "cots",
+   "war": 0.21,
+   "ip": 55
+  },
+  {
    "name": "Camilo Doval",
    "sheetName": "Doval, Camilo",
    "pos": "rhp",
@@ -152,7 +169,7 @@
    "cotsEstimate": 2410000,
    "mlbamId": 669477,
    "salarySource": "mlbtr-arb",
-   "war": 1.24,
+   "war": 1.23,
    "pa": 484
   },
   {
@@ -188,8 +205,8 @@
    "cotsEstimate": 800000,
    "mlbamId": 678495,
    "salarySource": "mlbtr-arb",
-   "war": 0.54,
-   "ip": 60
+   "war": 0.53,
+   "ip": 59
   },
   {
    "name": "Keaton Winn",
@@ -204,8 +221,8 @@
    "salaryPrevYear": 800000,
    "mlbamId": 676775,
    "salarySource": "minimum",
-   "war": 0.19,
-   "ip": 40
+   "war": 0.21,
+   "ip": 44
   },
   {
    "name": "Landen Roupp",
@@ -252,7 +269,7 @@
    "salaryPrevYear": 230441,
    "mlbamId": 691785,
    "salarySource": "minimum",
-   "war": 1.1,
+   "war": 1.09,
    "pa": 361
   },
   {
@@ -268,8 +285,8 @@
    "salaryPrevYear": 177915,
    "mlbamId": 683627,
    "salarySource": "minimum",
-   "war": 1.15,
-   "ip": 118.6
+   "war": 1.14,
+   "ip": 116.6
   },
   {
    "name": "Drew Gilbert",
@@ -284,7 +301,7 @@
    "salaryPrevYear": 706681,
    "mlbamId": 687551,
    "salarySource": "minimum",
-   "war": 1.32,
+   "war": 1.31,
    "pa": 399
   },
   {
@@ -300,8 +317,8 @@
    "salaryPrevYear": 785000,
    "mlbamId": 666711,
    "salarySource": "minimum",
-   "war": 0.07,
-   "ip": 48
+   "war": 0.05,
+   "ip": 36
   },
   {
    "name": "Daniel Susac",
@@ -364,8 +381,8 @@
    "salaryPrevYear": 374370,
    "mlbamId": 693313,
    "salarySource": "minimum",
-   "war": 0.3,
-   "ip": 61.7
+   "war": 0.29,
+   "ip": 58.7
   },
   {
    "name": "Dylan Smith",
@@ -381,7 +398,7 @@
    "mlbamId": 681916,
    "salarySource": "minimum",
    "war": 0.24,
-   "ip": 54
+   "ip": 52
   },
   {
    "name": "Carson Whisenhunt",
@@ -412,7 +429,7 @@
    "salaryPrevYear": 465621,
    "mlbamId": 813841,
    "salarySource": "minimum",
-   "war": 0.69,
+   "war": 0.68,
    "pa": 263
   },
   {
@@ -444,7 +461,7 @@
    "salaryPrevYear": 392086,
    "mlbamId": 701852,
    "salarySource": "minimum",
-   "war": 0.23,
+   "war": 0.22,
    "pa": 211
   },
   {
@@ -476,8 +493,8 @@
    "salaryPrevYear": 216899,
    "mlbamId": 805345,
    "salarySource": "minimum",
-   "war": 0.34,
-   "ip": 65
+   "war": 0.33,
+   "ip": 62
   },
   {
    "name": "Turner Hill",
@@ -508,8 +525,8 @@
    "salaryPrevYear": 145896,
    "mlbamId": 683363,
    "salarySource": "minimum",
-   "war": 1.01,
-   "ip": 113.9
+   "war": 1,
+   "ip": 111.9
   },
   {
    "name": "Yunior Marte",
@@ -524,8 +541,8 @@
    "salaryPrevYear": 118151,
    "mlbamId": 805074,
    "salarySource": "minimum",
-   "war": 0.25,
-   "ip": 63.6
+   "war": 0.24,
+   "ip": 61.6
   },
   {
    "name": "Cesar Perdomo",
@@ -541,7 +558,7 @@
    "mlbamId": 702885,
    "salarySource": "minimum",
    "war": 0.28,
-   "ip": 80.9
+   "ip": 78.9
   },
   {
    "name": "Scott Bandura",
@@ -588,8 +605,8 @@
    "salaryPrevYear": 18706,
    "mlbamId": 700280,
    "salarySource": "minimum",
-   "war": -0.01,
-   "ip": 6
+   "war": 0,
+   "ip": 1
   },
   {
    "name": "Henry Lalane",
@@ -640,7 +657,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": -0.03,
-   "ip": 12
+   "ip": 10
   }
  ],
  "deadMoney": [
@@ -658,8 +675,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 12750000,
-   "taxValue": 12750000,
+   "salary": 11900000,
+   "taxValue": 11900000,
    "note": ""
   },
   {
@@ -674,10 +691,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 170732144,
- "sheetTaxPayroll": 172630466,
- "rowsPayroll": 170732144,
- "rowsTaxPayroll": 172630466,
+ "sheetPayroll": 178882144,
+ "sheetTaxPayroll": 180780466,
+ "rowsPayroll": 178882144,
+ "rowsTaxPayroll": 180780466,
  "minors": [
   {
    "mlbamId": 701906,
@@ -794,7 +811,7 @@
    "name": "Victor Bericoto",
    "pos": "lf-rf",
    "age": 25,
-   "war": 0.77,
+   "war": 0.76,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -910,16 +927,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 802126,
-   "name": "Joe Whitman",
-   "pos": "rp",
-   "age": 25,
-   "war": 0.03,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 676130,
    "name": "José Buttó",
    "pos": "rp",
@@ -935,6 +942,16 @@
    "pos": "rp",
    "age": 26,
    "war": 0.02,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 802126,
+   "name": "Joe Whitman",
+   "pos": "rp",
+   "age": 25,
+   "war": 0.01,
    "ip": 65,
    "salary": 780000,
    "debuted": false

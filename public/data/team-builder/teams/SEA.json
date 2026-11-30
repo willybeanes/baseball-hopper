@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 677594,
    "salarySource": "cots",
-   "war": 4.74,
+   "war": 4.73,
    "pa": 628
   },
   {
@@ -67,7 +67,7 @@
    "walkYear": false,
    "mlbamId": 663728,
    "salarySource": "cots",
-   "war": 3.91,
+   "war": 3.9,
    "pa": 501
   },
   {
@@ -136,7 +136,7 @@
    "walkYear": false,
    "mlbamId": 672580,
    "salarySource": "cots",
-   "war": 2.96,
+   "war": 2.95,
    "pa": 529
   },
   {
@@ -225,7 +225,7 @@
    "cotsEstimate": 2800000,
    "mlbamId": 686527,
    "salarySource": "mlbtr-arb",
-   "war": 1.75,
+   "war": 1.74,
    "pa": 491
   },
   {
@@ -573,7 +573,7 @@
    "salaryPrevYear": 112620,
    "mlbamId": 703155,
    "salarySource": "minimum",
-   "war": 1.24,
+   "war": 1.23,
    "pa": 401
   },
   {
@@ -589,7 +589,7 @@
    "salaryPrevYear": 91765,
    "mlbamId": 703197,
    "salarySource": "minimum",
-   "war": 0.8,
+   "war": 0.79,
    "pa": 302
   },
   {
@@ -607,6 +607,23 @@
    "salarySource": "minimum",
    "war": -0.08,
    "ip": 22
+  },
+  {
+   "name": "Jack T. Anderson",
+   "sheetName": "",
+   "pos": "sp-rp",
+   "age": 27,
+   "mls": 0.022,
+   "contract": "Added to the 40-man",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 681252,
+   "salarySource": "minimum",
+   "corrected": "Added from RosterResource",
+   "war": 0,
+   "ip": 1
   },
   {
    "name": "Isaac Mattson",
@@ -899,6 +916,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 641540,
+   "name": "Dane Dunning",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.09,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 686638,
    "name": "Hunter Fitz-Gerald",
    "pos": "1b",
@@ -917,16 +944,6 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 641540,
-   "name": "Dane Dunning",
-   "pos": "rp",
-   "age": 32,
-   "war": 0.08,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
   }
  ]
 }

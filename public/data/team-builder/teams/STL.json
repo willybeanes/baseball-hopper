@@ -7,16 +7,15 @@
    "pos": "1b-lf-rf",
    "age": 28,
    "mls": 4.029,
-   "contract": "A2",
-   "status": "arb",
-   "salary": 8300000,
-   "taxValue": 8300000,
+   "contract": "4 y/$55M (27-30)+31 cl opt",
+   "status": "signed",
+   "salary": 6500000,
+   "taxValue": 13750000,
    "salaryPrevYear": 3300000,
-   "arbYear": 2,
-   "cotsEstimate": 7750000,
+   "walkYear": false,
    "mlbamId": 676475,
-   "salarySource": "mlbtr-arb",
-   "war": 2.06,
+   "salarySource": "cots",
+   "war": 2.05,
    "pa": 570
   },
   {
@@ -74,6 +73,23 @@
    "ip": 130.1
   },
   {
+   "name": "Griffin Canning",
+   "sheetName": "Canning, Griffin",
+   "pos": "rhp",
+   "age": 31,
+   "mls": 7.075,
+   "contract": "1 y/$3.25M (27)",
+   "status": "signed",
+   "salary": 3250000,
+   "taxValue": 3250000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 656288,
+   "salarySource": "cots",
+   "war": 0.46,
+   "ip": 70.1
+  },
+  {
    "name": "Iván Herrera",
    "sheetName": "Herrera, Iván",
    "pos": "c-dh",
@@ -106,7 +122,7 @@
    "cotsEstimate": 3000000,
    "mlbamId": 691026,
    "salarySource": "mlbtr-arb",
-   "war": 2.69,
+   "war": 2.68,
    "pa": 511
   },
   {
@@ -123,7 +139,7 @@
    "walkYear": false,
    "mlbamId": 802139,
    "salarySource": "cots",
-   "war": 4.64,
+   "war": 4.63,
    "pa": 663
   },
   {
@@ -141,7 +157,7 @@
    "cotsEstimate": 2500000,
    "mlbamId": 681517,
    "salarySource": "mlbtr-arb",
-   "war": 2.05,
+   "war": 2.04,
    "ip": 153.7
   },
   {
@@ -159,7 +175,7 @@
    "cotsEstimate": 1200000,
    "mlbamId": 686780,
    "salarySource": "mlbtr-arb",
-   "war": 0.54,
+   "war": 0.53,
    "pa": 162
   },
   {
@@ -223,7 +239,7 @@
    "salaryPrevYear": 792350,
    "mlbamId": 665877,
    "salarySource": "minimum",
-   "war": 0.76,
+   "war": 0.75,
    "pa": 241
   },
   {
@@ -239,8 +255,8 @@
    "salaryPrevYear": 606080,
    "mlbamId": 687363,
    "salarySource": "minimum",
-   "war": 0.18,
-   "pa": 186
+   "war": 0.17,
+   "pa": 187
   },
   {
    "name": "Ryan Fernandez",
@@ -319,7 +335,7 @@
    "salaryPrevYear": 217816,
    "mlbamId": 677592,
    "salarySource": "minimum",
-   "war": 0.18,
+   "war": 0.17,
    "pa": 176
   },
   {
@@ -335,7 +351,7 @@
    "salaryPrevYear": 553293,
    "mlbamId": 695336,
    "salarySource": "minimum",
-   "war": 1.19,
+   "war": 1.18,
    "pa": 346
   },
   {
@@ -367,7 +383,7 @@
    "salaryPrevYear": 782150,
    "mlbamId": 701675,
    "salarySource": "minimum",
-   "war": 0.84,
+   "war": 0.83,
    "pa": 355
   },
   {
@@ -431,7 +447,7 @@
    "salaryPrevYear": 450482,
    "mlbamId": 691458,
    "salarySource": "minimum",
-   "war": 0.74,
+   "war": 0.73,
    "pa": 223
   },
   {
@@ -559,7 +575,7 @@
    "salaryPrevYear": 167038,
    "mlbamId": 699024,
    "salarySource": "minimum",
-   "war": 1.95,
+   "war": 1.94,
    "pa": 398
   },
   {
@@ -672,8 +688,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 14450000,
-   "taxValue": 14450000,
+   "salary": 13600000,
+   "taxValue": 13600000,
    "note": ""
   },
   {
@@ -693,10 +709,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 68710000,
- "sheetTaxPayroll": 92737780,
- "rowsPayroll": 68710000,
- "rowsTaxPayroll": 92737780,
+ "sheetPayroll": 69860000,
+ "sheetTaxPayroll": 101137780,
+ "rowsPayroll": 69860000,
+ "rowsTaxPayroll": 101137780,
  "minors": [
   {
    "mlbamId": 823787,

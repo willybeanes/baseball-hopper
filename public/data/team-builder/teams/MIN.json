@@ -121,6 +121,23 @@
    "ip": 62
   },
   {
+   "name": "Edmundo Sosa",
+   "sheetName": "Sosa, Edmundo",
+   "pos": "ss-3b-2b-lf",
+   "age": 31,
+   "mls": 6.14,
+   "contract": "2 y/$17.5M (27-28)",
+   "status": "signed",
+   "salary": 8750000,
+   "taxValue": 8750000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 624641,
+   "salarySource": "cots",
+   "war": 1.29,
+   "pa": 376
+  },
+  {
    "name": "Dean Kremer",
    "sheetName": "Kremer, Dean",
    "pos": "rhp-s",
@@ -152,8 +169,8 @@
    "walkYear": false,
    "mlbamId": 605170,
    "salarySource": "cots",
-   "war": 1.12,
-   "pa": 322
+   "war": 1.07,
+   "pa": 302
   },
   {
    "name": "Taj Bradley",
@@ -226,6 +243,22 @@
    "ip": 50
   },
   {
+   "name": "Ryan Fitzgerald",
+   "sheetName": "Fitzgerald, Ryan",
+   "pos": "3b",
+   "age": 32,
+   "mls": 0.065,
+   "contract": "1 y (27)",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 680837,
+   "salarySource": "minimum",
+   "war": 0.09,
+   "pa": 82
+  },
+  {
    "name": "Bobby Miller",
    "sheetName": "Miller, Bobby",
    "pos": "rhp",
@@ -270,7 +303,7 @@
    "salaryPrevYear": 793050,
    "mlbamId": 686797,
    "salarySource": "minimum",
-   "war": 2.6,
+   "war": 2.59,
    "pa": 570
   },
   {
@@ -302,8 +335,8 @@
    "salaryPrevYear": 790650,
    "mlbamId": 668885,
    "salarySource": "minimum",
-   "war": 0.71,
-   "pa": 309
+   "war": 0.73,
+   "pa": 313
   },
   {
    "name": "Luke Keaschall",
@@ -414,8 +447,8 @@
    "salaryPrevYear": 343570,
    "mlbamId": 702176,
    "salarySource": "minimum",
-   "war": 0.61,
-   "pa": 238
+   "war": 0.6,
+   "pa": 236
   },
   {
    "name": "Andrew Morris",
@@ -448,22 +481,6 @@
    "salarySource": "minimum",
    "war": 1.58,
    "ip": 110.1
-  },
-  {
-   "name": "Garrett Acton",
-   "sheetName": "Acton, Garrett",
-   "pos": "rhp",
-   "age": 29,
-   "mls": 0.157,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 560040,
-   "mlbamId": 670183,
-   "salarySource": "minimum",
-   "war": -0.02,
-   "ip": 12
   },
   {
    "name": "Mike Paredes",
@@ -510,7 +527,7 @@
    "salaryPrevYear": 216899,
    "mlbamId": 701785,
    "salarySource": "minimum",
-   "war": 2.63,
+   "war": 2.62,
    "pa": 490
   },
   {
@@ -542,8 +559,8 @@
    "salaryPrevYear": 129305,
    "mlbamId": 805805,
    "salarySource": "minimum",
-   "war": 1.79,
-   "pa": 391
+   "war": 1.8,
+   "pa": 398
   },
   {
    "name": "Ben Ross",
@@ -558,8 +575,8 @@
    "salaryPrevYear": 98655,
    "mlbamId": 805346,
    "salarySource": "minimum",
-   "war": 0.19,
-   "pa": 116
+   "war": 0.21,
+   "pa": 125
   },
   {
    "name": "Gabriel Gonzalez",
@@ -590,8 +607,8 @@
    "salaryPrevYear": 241121,
    "mlbamId": 691181,
    "salarySource": "minimum",
-   "war": 0.76,
-   "pa": 235
+   "war": 0.73,
+   "pa": 231
   },
   {
    "name": "Hendry Mendez",
@@ -606,25 +623,8 @@
    "salaryPrevYear": 63600,
    "mlbamId": 694230,
    "salarySource": "minimum",
-   "war": 0.06,
-   "pa": 34
-  },
-  {
-   "name": "Ryan Fitzgerald",
-   "sheetName": "",
-   "pos": "3b-lf-1b",
-   "age": 33,
-   "mls": 0.065,
-   "contract": "Added to the 40-man",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 680837,
-   "salarySource": "minimum",
-   "corrected": "Added from RosterResource",
-   "war": 0.09,
-   "pa": 82
+   "war": 0.07,
+   "pa": 42
   }
  ],
  "deadMoney": [
@@ -654,8 +654,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 11050000,
-   "taxValue": 11050000,
+   "salary": 9350000,
+   "taxValue": 9350000,
    "note": ""
   },
   {
@@ -663,6 +663,12 @@
    "salary": 2800000,
    "taxValue": 2800000,
    "note": ""
+  },
+  {
+   "name": "Blake Walston",
+   "salary": 900000,
+   "taxValue": 900000,
+   "note": "off the 40-man (RosterResource)"
   }
  ],
  "benefits": 18500000,
@@ -675,10 +681,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 156601190,
- "sheetTaxPayroll": 181543359,
- "rowsPayroll": 156601190,
- "rowsTaxPayroll": 181543359,
+ "sheetPayroll": 164551190,
+ "sheetTaxPayroll": 189493359,
+ "rowsPayroll": 164551190,
+ "rowsTaxPayroll": 189493359,
  "minors": [
   {
    "mlbamId": 813715,
@@ -735,7 +741,7 @@
    "name": "Caden Kendle",
    "pos": "of",
    "age": 25,
-   "war": 1.01,
+   "war": 1.02,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -795,7 +801,7 @@
    "name": "Jay Thomason",
    "pos": "3b",
    "age": 25,
-   "war": 0.41,
+   "war": 0.4,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -879,16 +885,6 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 681252,
-   "name": "Jack Anderson",
-   "pos": "rp",
-   "age": 27,
-   "war": 0.2,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 675375,

@@ -70,6 +70,23 @@
    "ip": 125.5
   },
   {
+   "name": "Tyler Mahle",
+   "sheetName": "Mahle, Tyler",
+   "pos": "rhp-s",
+   "age": 32,
+   "mls": 9.018,
+   "contract": "2 y/$40M (27-28)",
+   "status": "signed",
+   "salary": 20000000,
+   "taxValue": 20000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 641816,
+   "salarySource": "cots",
+   "war": 2.14,
+   "ip": 159.8
+  },
+  {
    "name": "Ronald Acuña Jr.",
    "sheetName": "Acuña Jr., Ronald",
    "pos": "rf",
@@ -83,8 +100,8 @@
    "walkYear": false,
    "mlbamId": 660670,
    "salarySource": "cots",
-   "war": 2.87,
-   "pa": 566
+   "war": 2.89,
+   "pa": 570
   },
   {
    "name": "Robert Suarez",
@@ -155,6 +172,23 @@
    "ip": 61
   },
   {
+   "name": "Mauricio Dubón",
+   "sheetName": "Dubón, Mauricio",
+   "pos": "2b-lf-ss-cf-3b",
+   "age": 32,
+   "mls": 6.162,
+   "contract": "3 y/$30M (27-29)",
+   "status": "signed",
+   "salary": 10000000,
+   "taxValue": 10000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 643289,
+   "salarySource": "cots",
+   "war": 1.25,
+   "pa": 532
+  },
+  {
    "name": "Mike Yastrzemski",
    "sheetName": "Yastrzemski, Mike",
    "pos": "rf-lf-cf",
@@ -185,7 +219,7 @@
    "walkYear": false,
    "mlbamId": 671739,
    "salarySource": "cots",
-   "war": 3.99,
+   "war": 3.98,
    "pa": 605
   },
   {
@@ -206,7 +240,7 @@
    "decidedBy": "club",
    "defaultExercised": true,
    "salarySource": "option",
-   "war": 0.57,
+   "war": 0.56,
    "ip": 72.2
   },
   {
@@ -521,24 +555,8 @@
    "salaryPrevYear": 289630,
    "mlbamId": 805347,
    "salarySource": "minimum",
-   "war": 0.33,
-   "pa": 115
-  },
-  {
-   "name": "Rolddy Muñoz",
-   "sheetName": "Muñoz, Rolddy",
-   "pos": "rhp",
-   "age": 27,
-   "mls": 0.029,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 130591,
-   "mlbamId": 691548,
-   "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 8
+   "war": 0.34,
+   "pa": 120
   },
   {
    "name": "Owen Murphy",
@@ -605,6 +623,23 @@
    "ip": 10
   },
   {
+   "name": "Jose Tena",
+   "sheetName": "",
+   "pos": "inf-of",
+   "age": 26,
+   "mls": 2.031,
+   "contract": "Added to the 40-man",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 677588,
+   "salarySource": "minimum",
+   "corrected": "Added from RosterResource",
+   "war": 0.22,
+   "pa": 73
+  },
+  {
    "name": "Cedric De Grandpre",
    "sheetName": "",
    "pos": "rhp-s",
@@ -642,8 +677,8 @@
  "deadMoney": [
   {
    "name": "0- to 3-year players",
-   "salary": 6800000,
-   "taxValue": 6800000,
+   "salary": 5100000,
+   "taxValue": 5100000,
    "note": ""
   },
   {
@@ -663,10 +698,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 220560000,
- "sheetTaxPayroll": 228760001,
- "rowsPayroll": 220560000,
- "rowsTaxPayroll": 228760001,
+ "sheetPayroll": 248860000,
+ "sheetTaxPayroll": 257060001,
+ "rowsPayroll": 248860000,
+ "rowsTaxPayroll": 257060001,
  "minors": [
   {
    "mlbamId": 822412,
@@ -683,7 +718,7 @@
    "name": "Garrett Baumann",
    "pos": "sp",
    "age": 22,
-   "war": 1.6,
+   "war": 1.59,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -693,7 +728,7 @@
    "name": "Patrick Clohisy",
    "pos": "cf",
    "age": 25,
-   "war": 1.41,
+   "war": 1.42,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -753,7 +788,7 @@
    "name": "Tyler Freeman",
    "pos": "rf-2b",
    "age": 28,
-   "war": 0.92,
+   "war": 0.91,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -829,6 +864,16 @@
    "debuted": true
   },
   {
+   "mlbamId": 691548,
+   "name": "Rolddy Muñoz",
+   "pos": "rp",
+   "age": 27,
+   "war": 0.25,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 680672,
    "name": "Luke Waddell",
    "pos": "ss",
@@ -877,6 +922,16 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 656212,
+   "name": "Charlie Barnes",
+   "pos": "rp",
+   "age": 31,
+   "war": 0.14,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 805942,

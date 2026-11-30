@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 663656,
    "salarySource": "cots",
-   "war": 2.45,
+   "war": 2.44,
    "pa": 588
   },
   {
@@ -66,7 +66,7 @@
    "walkYear": false,
    "mlbamId": 660271,
    "salarySource": "cots",
-   "war": 6.48,
+   "war": 6.47,
    "pa": 659,
    "ip": 89.5
   },
@@ -220,7 +220,7 @@
    "walkYear": false,
    "mlbamId": 571970,
    "salarySource": "cots",
-   "war": 2.01,
+   "war": 2,
    "pa": 404
   },
   {
@@ -238,8 +238,8 @@
    "cotsEstimate": 5600000,
    "mlbamId": 681624,
    "salarySource": "mlbtr-arb",
-   "war": 3.03,
-   "pa": 533
+   "war": 3.09,
+   "pa": 545
   },
   {
    "name": "Royce Lewis",
@@ -568,8 +568,8 @@
    "salaryPrevYear": 221519,
    "mlbamId": 672613,
    "salarySource": "minimum",
-   "war": 0.04,
-   "pa": 13
+   "war": 0.03,
+   "pa": 10
   },
   {
    "name": "Josue De Paula",
@@ -842,6 +842,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 623520,
+   "name": "David Bote",
+   "pos": "3b",
+   "age": 34,
+   "war": 0.77,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 826538,
    "name": "Aidan Foeller",
    "pos": "sp",
@@ -862,21 +872,11 @@
    "debuted": false
   },
   {
-   "mlbamId": 623520,
-   "name": "David Bote",
-   "pos": "3b",
-   "age": 34,
-   "war": 0.71,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 693819,
    "name": "Kyle Nevin",
    "pos": "3b",
    "age": 25,
-   "war": 0.69,
+   "war": 0.7,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -936,7 +936,7 @@
    "name": "Frank Rodriguez",
    "pos": "c",
    "age": 25,
-   "war": 0.33,
+   "war": 0.32,
    "pa": 450,
    "salary": 780000,
    "debuted": false

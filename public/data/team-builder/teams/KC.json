@@ -66,8 +66,8 @@
    "walkYear": true,
    "mlbamId": 521692,
    "salarySource": "cots",
-   "war": 0.58,
-   "pa": 475
+   "war": 0.59,
+   "pa": 484
   },
   {
    "name": "Alec Bohm",
@@ -83,7 +83,7 @@
    "walkYear": false,
    "mlbamId": 664761,
    "salarySource": "cots",
-   "war": 2.24,
+   "war": 2.23,
    "pa": 551
   },
   {
@@ -117,7 +117,7 @@
    "walkYear": false,
    "mlbamId": 686469,
    "salarySource": "cots",
-   "war": 1.71,
+   "war": 1.7,
    "pa": 544
   },
   {
@@ -389,7 +389,7 @@
    "salaryPrevYear": 453819,
    "mlbamId": 670231,
    "salarySource": "minimum",
-   "war": 0.35,
+   "war": 0.34,
    "pa": 335
   },
   {

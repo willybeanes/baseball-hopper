@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 545361,
    "salarySource": "cots",
-   "war": 2.46,
+   "war": 2.45,
    "pa": 546
   },
   {
@@ -176,7 +176,7 @@
    "mlbamId": 672724,
    "salarySource": "mlbtr-arb",
    "war": 0.22,
-   "pa": 287
+   "pa": 291
   },
   {
    "name": "Tayler Saucedo",
@@ -262,7 +262,7 @@
    "salaryPrevYear": 800000,
    "mlbamId": 687093,
    "salarySource": "minimum",
-   "war": 1.3,
+   "war": 1.29,
    "pa": 405
   },
   {
@@ -616,22 +616,6 @@
    "salarySource": "minimum",
    "war": -0.11,
    "ip": 40
-  },
-  {
-   "name": "Brett Kerry",
-   "sheetName": "Kerry, Brett",
-   "pos": "rhp",
-   "age": 28,
-   "mls": 0.012,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 109772,
-   "mlbamId": 695049,
-   "salarySource": "minimum",
-   "war": -0.02,
-   "ip": 29.2
   },
   {
    "name": "Nicolò Pinazzi",

@@ -15,7 +15,7 @@
    "walkYear": true,
    "mlbamId": 645261,
    "salarySource": "cots",
-   "war": 2.68,
+   "war": 2.67,
    "ip": 199
   },
   {
@@ -50,7 +50,7 @@
    "cotsEstimate": 5675000,
    "mlbamId": 672640,
    "salarySource": "mlbtr-arb",
-   "war": 3.19,
+   "war": 3.18,
    "pa": 610
   },
   {
@@ -88,6 +88,23 @@
    "salarySource": "mlbtr-arb",
    "war": 2.34,
    "pa": 533
+  },
+  {
+   "name": "Ildemaro Vargas",
+   "sheetName": "Vargas, Ildemaro",
+   "pos": "2b-1b-3b",
+   "age": 35,
+   "mls": 6.129,
+   "contract": "1 y/$3M (27)",
+   "status": "signed",
+   "salary": 3000000,
+   "taxValue": 3000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 545121,
+   "salarySource": "cots",
+   "war": 0.42,
+   "pa": 359
   },
   {
    "name": "Max Meyer",
@@ -158,8 +175,25 @@
    "cotsEstimate": 2404200,
    "mlbamId": 669065,
    "salarySource": "mlbtr-arb",
-   "war": 1,
+   "war": 0.99,
    "pa": 503
+  },
+  {
+   "name": "Javier Sanoja",
+   "sheetName": "Sanoja, Javier",
+   "pos": "3b-of-2b-ss",
+   "age": 24,
+   "mls": 2.023,
+   "contract": "7 y/$65M (27-33)",
+   "status": "signed",
+   "salary": 1714286,
+   "taxValue": 7285714,
+   "salaryPrevYear": 791500,
+   "walkYear": false,
+   "mlbamId": 691594,
+   "salarySource": "cots",
+   "war": 1.98,
+   "pa": 460
   },
   {
    "name": "Victor Vodnik",
@@ -180,23 +214,6 @@
    "ip": 58
   },
   {
-   "name": "Andrew Nardi",
-   "sheetName": "Nardi, Andrew",
-   "pos": "lhp",
-   "age": 28,
-   "mls": 4.053,
-   "contract": "1 y (27)",
-   "status": "signed",
-   "salary": 1000000,
-   "taxValue": 1000000,
-   "salaryPrevYear": 800000,
-   "walkYear": false,
-   "mlbamId": 677053,
-   "salarySource": "cots",
-   "war": 0.01,
-   "ip": 1
-  },
-  {
    "name": "Esteury Ruiz",
    "sheetName": "Ruiz, Esteury",
    "pos": "cf-rf-lf",
@@ -213,6 +230,23 @@
    "salarySource": "mlbtr-arb",
    "war": 0.16,
    "pa": 235
+  },
+  {
+   "name": "Andrew Nardi",
+   "sheetName": "Nardi, Andrew",
+   "pos": "lhp",
+   "age": 28,
+   "mls": 4.053,
+   "contract": "1 y/$900,000 (27) (min+$100,000)",
+   "status": "signed",
+   "salary": 900000,
+   "taxValue": 900000,
+   "salaryPrevYear": 800000,
+   "walkYear": false,
+   "mlbamId": 677053,
+   "salarySource": "cots",
+   "war": 0.01,
+   "ip": 1
   },
   {
    "name": "Ronny Henriquez",
@@ -275,24 +309,8 @@
    "salaryPrevYear": 786000,
    "mlbamId": 665052,
    "salarySource": "minimum",
-   "war": 1.06,
+   "war": 1.05,
    "pa": 467
-  },
-  {
-   "name": "Javier Sanoja",
-   "sheetName": "Sanoja, Javier",
-   "pos": "ss-cf-3b-2b-lf-rf",
-   "age": 24,
-   "mls": 2.023,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 791500,
-   "mlbamId": 691594,
-   "salarySource": "minimum",
-   "war": 1.99,
-   "pa": 460
   },
   {
    "name": "Heriberto Hernandez",
@@ -676,8 +694,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 11900000,
-   "taxValue": 11900000,
+   "salary": 10200000,
+   "taxValue": 10200000,
    "note": ""
   },
   {
@@ -697,10 +715,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 78189200,
- "sheetTaxPayroll": 91355867,
- "rowsPayroll": 78189200,
- "rowsTaxPayroll": 91355867,
+ "sheetPayroll": 81103486,
+ "sheetTaxPayroll": 99841581,
+ "rowsPayroll": 81103486,
+ "rowsTaxPayroll": 99841581,
  "minors": [
   {
    "mlbamId": 703448,

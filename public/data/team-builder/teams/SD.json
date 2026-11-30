@@ -15,8 +15,29 @@
    "walkYear": false,
    "mlbamId": 592518,
    "salarySource": "cots",
-   "war": 2.71,
-   "pa": 602
+   "war": 2.74,
+   "pa": 599
+  },
+  {
+   "name": "Michael King",
+   "sheetName": "King, Michael",
+   "pos": "rhp-s",
+   "age": 32,
+   "mls": 7.004,
+   "contract": "4 y/$108M (27-30)",
+   "status": "signed",
+   "salary": 27000000,
+   "taxValue": 27000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 650633,
+   "salarySource": "cots",
+   "playerOption": {
+    "type": "opt-out",
+    "buyout": 5000000
+   },
+   "war": 2.55,
+   "ip": 182.6
   },
   {
    "name": "Xander Bogaerts",
@@ -32,8 +53,25 @@
    "walkYear": false,
    "mlbamId": 593428,
    "salarySource": "cots",
-   "war": 2.54,
-   "pa": 535
+   "war": 2.46,
+   "pa": 511
+  },
+  {
+   "name": "Seiya Suzuki",
+   "sheetName": "Suzuki, Seiya",
+   "pos": "rf-dh-lf",
+   "age": 32,
+   "mls": 5,
+   "contract": "5 y/$110M (27-31)",
+   "status": "signed",
+   "salary": 22000000,
+   "taxValue": 22000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 673548,
+   "salarySource": "cots",
+   "war": 2.58,
+   "pa": 621
   },
   {
    "name": "Fernando Tatis Jr.",
@@ -49,7 +87,7 @@
    "walkYear": false,
    "mlbamId": 665487,
    "salarySource": "cots",
-   "war": 4.65,
+   "war": 4.61,
    "pa": 642
   },
   {
@@ -66,8 +104,24 @@
    "walkYear": true,
    "mlbamId": 605397,
    "salarySource": "cots",
-   "war": 2.2,
-   "ip": 155.8
+   "war": 2.13,
+   "ip": 151.1
+  },
+  {
+   "name": "Shane Bieber",
+   "sheetName": "Bieber, Shane",
+   "pos": "rhp-s",
+   "age": 32,
+   "mls": 8.097,
+   "contract": "2027 -",
+   "status": "fa",
+   "salary": null,
+   "taxValue": null,
+   "salaryPrevYear": null,
+   "mlbamId": 669456,
+   "salarySource": "none",
+   "war": 1.82,
+   "ip": 144.6
   },
   {
    "name": "Yu Darvish",
@@ -83,8 +137,41 @@
    "walkYear": false,
    "mlbamId": 506433,
    "salarySource": "cots",
-   "war": 0.94,
+   "war": 0.93,
    "ip": 89.5
+  },
+  {
+   "name": "Ty France",
+   "sheetName": "France, Ty",
+   "pos": "1b",
+   "age": 32,
+   "mls": 7.089,
+   "contract": "2027 -",
+   "status": "fa",
+   "salary": null,
+   "taxValue": null,
+   "salaryPrevYear": null,
+   "mlbamId": 664034,
+   "salarySource": "none",
+   "war": 1.09,
+   "pa": 496
+  },
+  {
+   "name": "Bryan Abreu",
+   "sheetName": "Abreu, Bryan",
+   "pos": "rhp-c",
+   "age": 30,
+   "mls": 6.022,
+   "contract": "3 y/$37.5M (27-29)",
+   "status": "signed",
+   "salary": 12500000,
+   "taxValue": 12500000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 650556,
+   "salarySource": "cots",
+   "war": 0.54,
+   "ip": 66
   },
   {
    "name": "Jake Cronenworth",
@@ -100,8 +187,8 @@
    "walkYear": false,
    "mlbamId": 630105,
    "salarySource": "cots",
-   "war": 0.89,
-   "pa": 474
+   "war": 1.11,
+   "pa": 469
   },
   {
    "name": "Mason Miller",
@@ -135,8 +222,25 @@
    "walkYear": false,
    "mlbamId": 701538,
    "salarySource": "cots",
-   "war": 4.48,
-   "pa": 633
+   "war": 4.45,
+   "pa": 631
+  },
+  {
+   "name": "JoJo Romero",
+   "sheetName": "Romero, JoJo",
+   "pos": "lhp",
+   "age": 30,
+   "mls": 6.045,
+   "contract": "3 y/$21M (27-29)",
+   "status": "signed",
+   "salary": 7000000,
+   "taxValue": 7000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 668941,
+   "salarySource": "cots",
+   "war": 0.36,
+   "ip": 58
   },
   {
    "name": "Yuki Matsui",
@@ -156,26 +260,8 @@
     "type": "opt-out",
     "buyout": null
    },
-   "war": 0.13,
-   "ip": 62
-  },
-  {
-   "name": "Gavin Sheets",
-   "sheetName": "Sheets, Gavin",
-   "pos": "1b-lf",
-   "age": 31,
-   "mls": 5.076,
-   "contract": "A3",
-   "status": "arb",
-   "salary": 6500000,
-   "taxValue": 6500000,
-   "salaryPrevYear": 4500000,
-   "arbYear": 3,
-   "cotsEstimate": 5500000,
-   "mlbamId": 657757,
-   "salarySource": "mlbtr-arb",
-   "war": 0.53,
-   "pa": 433
+   "war": 0.12,
+   "ip": 56
   },
   {
    "name": "Wandy Peralta",
@@ -195,8 +281,8 @@
     "type": "player",
     "buyout": null
    },
-   "war": 0.22,
-   "ip": 50
+   "war": 0.19,
+   "ip": 42
   },
   {
    "name": "Sung Mun Song",
@@ -212,8 +298,25 @@
    "walkYear": false,
    "mlbamId": 823550,
    "salarySource": "cots",
-   "war": 0.42,
-   "pa": 212
+   "war": 0.29,
+   "pa": 147
+  },
+  {
+   "name": "Gavin Sheets",
+   "sheetName": "Sheets, Gavin",
+   "pos": "1b-lf",
+   "age": 31,
+   "mls": 5.076,
+   "contract": "3 y/$11M (27-29)",
+   "status": "signed",
+   "salary": 3000000,
+   "taxValue": 3666667,
+   "salaryPrevYear": 4500000,
+   "walkYear": false,
+   "mlbamId": 657757,
+   "salarySource": "cots",
+   "war": 0.17,
+   "pa": 323
   },
   {
    "name": "Freddy Fermin",
@@ -230,8 +333,8 @@
    "cotsEstimate": 2800000,
    "mlbamId": 666023,
    "salarySource": "mlbtr-arb",
-   "war": 0.59,
-   "pa": 137
+   "war": 0.36,
+   "pa": 85
   },
   {
    "name": "Kyle Hart",
@@ -247,8 +350,8 @@
    "walkYear": false,
    "mlbamId": 606996,
    "salarySource": "cots",
-   "war": 0.58,
-   "ip": 92.2
+   "war": 0.34,
+   "ip": 57.8
   },
   {
    "name": "Ryan Weiss",
@@ -264,8 +367,8 @@
    "walkYear": false,
    "mlbamId": 680802,
    "salarySource": "cots",
-   "war": 1.26,
-   "ip": 126.9
+   "war": 0.54,
+   "ip": 54.4
   },
   {
    "name": "Luis Campusano",
@@ -282,8 +385,8 @@
    "cotsEstimate": 1500000,
    "mlbamId": 669134,
    "salarySource": "mlbtr-arb",
-   "war": 0.99,
-   "pa": 368
+   "war": 1.13,
+   "pa": 296
   },
   {
    "name": "Jeremiah Estrada",
@@ -300,26 +403,8 @@
    "cotsEstimate": 950000,
    "mlbamId": 669093,
    "salarySource": "mlbtr-arb",
-   "war": 0.49,
-   "ip": 56
-  },
-  {
-   "name": "Bryan Hoeing",
-   "sheetName": "Hoeing, Bryan",
-   "pos": "rhp",
-   "age": 30,
-   "mls": 3.133,
-   "contract": "A1",
-   "status": "arb",
-   "salary": 800000,
-   "taxValue": 800000,
-   "salaryPrevYear": 807000,
-   "arbYear": 1,
-   "cotsEstimate": 815000,
-   "mlbamId": 663773,
-   "salarySource": "mlbtr-arb",
-   "war": -0.02,
-   "ip": 35
+   "war": 0.45,
+   "ip": 52
   },
   {
    "name": "Jhony Brito",
@@ -327,17 +412,33 @@
    "pos": "rhp",
    "age": 29,
    "mls": 2.138,
-   "contract": "A1",
-   "status": "arb",
-   "salary": 800000,
-   "taxValue": 800000,
+   "contract": "1 y/$810,000 (27)",
+   "status": "signed",
+   "salary": 810000,
+   "taxValue": 810000,
    "salaryPrevYear": 571811,
-   "arbYear": 1,
-   "cotsEstimate": 801500,
+   "walkYear": false,
    "mlbamId": 666745,
-   "salarySource": "mlbtr-arb",
-   "war": 0.66,
-   "ip": 141.8
+   "salarySource": "cots",
+   "war": 0.4,
+   "ip": 95.1
+  },
+  {
+   "name": "Bryan Hoeing",
+   "sheetName": "Hoeing, Bryan",
+   "pos": "rhp",
+   "age": 30,
+   "mls": 3.133,
+   "contract": "1 y/$807,000 (27)",
+   "status": "signed",
+   "salary": 807000,
+   "taxValue": 807000,
+   "salaryPrevYear": 807000,
+   "walkYear": false,
+   "mlbamId": 663773,
+   "salarySource": "cots",
+   "war": -0.02,
+   "ip": 25
   },
   {
    "name": "Randy Vásquez",
@@ -352,8 +453,8 @@
    "salaryPrevYear": 808800,
    "mlbamId": 681190,
    "salarySource": "minimum",
-   "war": 0.7,
-   "ip": 164.9
+   "war": 0.69,
+   "ip": 162
   },
   {
    "name": "David Morgan",
@@ -368,8 +469,8 @@
    "salaryPrevYear": 652920,
    "mlbamId": 688158,
    "salarySource": "minimum",
-   "war": 0.26,
-   "ip": 52
+   "war": 0.19,
+   "ip": 38
   },
   {
    "name": "Hunter Stratton",
@@ -385,7 +486,7 @@
    "mlbamId": 676702,
    "salarySource": "minimum",
    "war": 0.03,
-   "ip": 38
+   "ip": 30
   },
   {
    "name": "Will Wagner",
@@ -401,7 +502,7 @@
    "mlbamId": 695238,
    "salarySource": "minimum",
    "war": -0.03,
-   "pa": 87
+   "pa": 29
   },
   {
    "name": "Samad Taylor",
@@ -416,8 +517,8 @@
    "salaryPrevYear": 488022,
    "mlbamId": 669392,
    "salarySource": "minimum",
-   "war": 0.08,
-   "pa": 304
+   "war": 0.02,
+   "pa": 205
   },
   {
    "name": "Bradgley Rodriguez",
@@ -449,7 +550,7 @@
    "mlbamId": 669200,
    "salarySource": "minimum",
    "war": -0.05,
-   "pa": 58
+   "pa": 63
   },
   {
    "name": "Dustin Harris",
@@ -464,8 +565,8 @@
    "salaryPrevYear": 145989,
    "mlbamId": 687957,
    "salarySource": "minimum",
-   "war": 0.5,
-   "pa": 325
+   "war": 0.24,
+   "pa": 179
   },
   {
    "name": "Jase Bowen",
@@ -480,8 +581,8 @@
    "salaryPrevYear": 492193,
    "mlbamId": 687749,
    "salarySource": "minimum",
-   "war": -0.14,
-   "pa": 149
+   "war": -0.05,
+   "pa": 58
   },
   {
    "name": "Rodolfo Durán",
@@ -513,7 +614,7 @@
    "mlbamId": 669398,
    "salarySource": "minimum",
    "war": 0.07,
-   "pa": 73
+   "pa": 46
   },
   {
    "name": "Ethan Salas",
@@ -528,8 +629,8 @@
    "salaryPrevYear": 112620,
    "mlbamId": 806956,
    "salarySource": "minimum",
-   "war": 1.37,
-   "pa": 392
+   "war": 1.3,
+   "pa": 321
   },
   {
    "name": "Luis Gutierrez",
@@ -544,8 +645,8 @@
    "salaryPrevYear": null,
    "mlbamId": 692294,
    "salarySource": "minimum",
-   "war": 0.54,
-   "ip": 89.1
+   "war": 0.12,
+   "ip": 22.5
   },
   {
    "name": "Ian Koenig",
@@ -561,8 +662,8 @@
    "mlbamId": 701617,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.1,
-   "ip": 92.3
+   "war": 0.01,
+   "ip": 9.2
   },
   {
    "name": "Tucker Musgrove",
@@ -579,7 +680,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.06,
-   "ip": 22
+   "ip": 20
   }
  ],
  "deadMoney": [
@@ -621,8 +722,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 5100000,
-   "taxValue": 5100000,
+   "salary": 2550000,
+   "taxValue": 2550000,
    "note": ""
   },
   {
@@ -637,11 +738,21 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 203156398,
- "sheetTaxPayroll": 211295180,
- "rowsPayroll": 203156398,
- "rowsTaxPayroll": 211295180,
+ "sheetPayroll": 263706898,
+ "sheetTaxPayroll": 272512347,
+ "rowsPayroll": 263706898,
+ "rowsTaxPayroll": 272512347,
  "minors": [
+  {
+   "mlbamId": 685716,
+   "name": "Nelson Quiroz",
+   "pos": "c",
+   "age": 25,
+   "war": 1.49,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
   {
    "mlbamId": 699546,
    "name": "Jamie Hitt",
@@ -649,6 +760,16 @@
    "age": 24,
    "war": 1.05,
    "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 676203,
+   "name": "Marcos Castañon",
+   "pos": "2b",
+   "age": 28,
+   "war": 0.75,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -667,7 +788,7 @@
    "name": "Justin DeCriscio",
    "pos": "ss",
    "age": 24,
-   "war": 0.69,
+   "war": 0.7,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -677,10 +798,30 @@
    "name": "Eric Yost",
    "pos": "sp",
    "age": 24,
-   "war": 0.59,
+   "war": 0.68,
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 693850,
+   "name": "Kala'i Rosario",
+   "pos": "rf",
+   "age": 24,
+   "war": 0.64,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 670276,
+   "name": "Cal Stevenson",
+   "pos": "of",
+   "age": 30,
+   "war": 0.63,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 800215,
@@ -693,21 +834,11 @@
    "debuted": false
   },
   {
-   "mlbamId": 670276,
-   "name": "Cal Stevenson",
-   "pos": "of",
-   "age": 30,
-   "war": 0.38,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
-   "mlbamId": 676203,
-   "name": "Marcos Castañon",
-   "pos": "2b",
-   "age": 28,
-   "war": 0.16,
+   "mlbamId": 691410,
+   "name": "Jose Devers",
+   "pos": "ss",
+   "age": 24,
+   "war": 0.2,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -747,8 +878,18 @@
    "name": "Carson Montgomery",
    "pos": "sp",
    "age": 24,
-   "war": 0.08,
+   "war": 0.07,
    "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 808024,
+   "name": "Carlos Virahonda",
+   "pos": "c",
+   "age": 21,
+   "war": 0,
+   "pa": 450,
    "salary": 780000,
    "debuted": false
   }

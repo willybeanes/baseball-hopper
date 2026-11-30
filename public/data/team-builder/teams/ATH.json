@@ -71,7 +71,7 @@
    "walkYear": false,
    "mlbamId": 691016,
    "salarySource": "cots",
-   "war": 2.34,
+   "war": 2.33,
    "pa": 499
   },
   {
@@ -92,6 +92,22 @@
    "pa": 507
   },
   {
+   "name": "Isiah Kiner-Falefa",
+   "sheetName": "Kiner-Falefa, Isiah",
+   "pos": "2b-ss-3b",
+   "age": 32,
+   "mls": 9,
+   "contract": "1 y (27)",
+   "status": "fa",
+   "salary": null,
+   "taxValue": null,
+   "salaryPrevYear": null,
+   "mlbamId": 643396,
+   "salarySource": "none",
+   "war": 0.5,
+   "pa": 259
+  },
+  {
    "name": "Zack Gelof",
    "sheetName": "Gelof, Zack",
    "pos": "2b-3b-lf-cf",
@@ -106,7 +122,7 @@
    "cotsEstimate": 3050000,
    "mlbamId": 680869,
    "salarySource": "mlbtr-arb",
-   "war": 2.04,
+   "war": 2.03,
    "pa": 478
   },
   {
@@ -123,7 +139,7 @@
    "walkYear": false,
    "mlbamId": 805779,
    "salarySource": "cots",
-   "war": 2.75,
+   "war": 2.74,
    "pa": 495
   },
   {
@@ -175,7 +191,7 @@
    "salaryPrevYear": 785000,
    "mlbamId": 669372,
    "salarySource": "minimum",
-   "war": 1.73,
+   "war": 1.72,
    "ip": 136.3
   },
   {
@@ -207,7 +223,7 @@
    "salaryPrevYear": 785000,
    "mlbamId": 701762,
    "salarySource": "minimum",
-   "war": 4.5,
+   "war": 4.49,
    "pa": 652
   },
   {
@@ -432,7 +448,7 @@
    "mlbamId": 666126,
    "salarySource": "minimum",
    "war": 0.1,
-   "pa": 155
+   "pa": 156
   },
   {
    "name": "Chris Roycroft",
@@ -579,22 +595,6 @@
    "pa": 145
   },
   {
-   "name": "Joe Rock",
-   "sheetName": "Rock, Joe",
-   "pos": "lhp",
-   "age": 26,
-   "mls": 0.064,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 39021,
-   "mlbamId": 697812,
-   "salarySource": "minimum",
-   "war": 0.02,
-   "ip": 8
-  },
-  {
    "name": "Raymond Burgos",
    "sheetName": "Burgos, Raymond",
    "pos": "lhp",
@@ -627,6 +627,20 @@
    "ip": 39.2
   },
   {
+   "name": "Braden Nett",
+   "sheetName": "Nett, Braden",
+   "pos": "rhp",
+   "age": 25,
+   "mls": 0,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "salarySource": "minimum",
+   "war": null
+  },
+  {
    "name": "Cole Conn",
    "sheetName": "Conn, Cole",
    "pos": "c",
@@ -657,6 +671,23 @@
    "salarySource": "minimum",
    "war": 0.06,
    "ip": 28
+  },
+  {
+   "name": "Robert Stock",
+   "sheetName": "Stock, Robert",
+   "pos": "rhp",
+   "age": 37,
+   "mls": 2.096,
+   "contract": "1 y (27)",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": 243851,
+   "mlbamId": 476594,
+   "salarySource": "minimum",
+   "war": 0.28,
+   "ip": 28.9,
+   "corrected": "RosterResource: moved from NYM"
   }
  ],
  "deadMoney": [
@@ -874,7 +905,7 @@
    "name": "Brian Serven",
    "pos": "c",
    "age": 32,
-   "war": 0.36,
+   "war": 0.35,
    "pa": 450,
    "salary": 780000,
    "debuted": true
@@ -898,6 +929,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 697812,
+   "name": "Joe Rock",
+   "pos": "rp",
+   "age": 26,
+   "war": 0.13,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 641386,

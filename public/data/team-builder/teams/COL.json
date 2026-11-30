@@ -83,7 +83,7 @@
    "walkYear": false,
    "mlbamId": 678662,
    "salarySource": "cots",
-   "war": 1.41,
+   "war": 1.4,
    "pa": 456
   },
   {
@@ -135,7 +135,7 @@
    "cotsEstimate": 4510000,
    "mlbamId": 696100,
    "salarySource": "mlbtr-arb",
-   "war": 1.9,
+   "war": 1.89,
    "pa": 536
   },
   {
@@ -153,8 +153,8 @@
    "cotsEstimate": 4250000,
    "mlbamId": 663372,
    "salarySource": "mlbtr-arb",
-   "war": 0.85,
-   "ip": 122.2
+   "war": 0.87,
+   "ip": 124.2
   },
   {
    "name": "Jake McCarthy",
@@ -207,7 +207,7 @@
    "cotsEstimate": 1000000,
    "mlbamId": 687597,
    "salarySource": "mlbtr-arb",
-   "war": -0.12,
+   "war": -0.13,
    "pa": 184
   },
   {
@@ -223,7 +223,7 @@
    "salaryPrevYear": null,
    "mlbamId": 663436,
    "salarySource": "minimum",
-   "war": 1.61,
+   "war": 1.6,
    "ip": 154.2
   },
   {
@@ -272,7 +272,7 @@
    "mlbamId": 685299,
    "salarySource": "minimum",
    "war": 0.17,
-   "ip": 41.4
+   "ip": 43.4
   },
   {
    "name": "Juan Mejia",
@@ -289,22 +289,6 @@
    "salarySource": "minimum",
    "war": 0.25,
    "ip": 67
-  },
-  {
-   "name": "Jeff Criswell",
-   "sheetName": "Criswell, Jeff",
-   "pos": "rhp",
-   "age": 28,
-   "mls": 1.142,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 597043,
-   "mlbamId": 676105,
-   "salarySource": "minimum",
-   "war": 0.13,
-   "ip": 34
   },
   {
    "name": "Chase Dollander",
@@ -431,7 +415,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 681198,
    "salarySource": "minimum",
-   "war": 1.1,
+   "war": 1.09,
    "pa": 537
   },
   {
@@ -495,8 +479,8 @@
    "salaryPrevYear": null,
    "mlbamId": 695445,
    "salarySource": "minimum",
-   "war": -0.03,
-   "ip": 28
+   "war": -0.04,
+   "ip": 32
   },
   {
    "name": "Blas Castaño",
@@ -543,8 +527,8 @@
    "salaryPrevYear": 370082,
    "mlbamId": 687312,
    "salarySource": "minimum",
-   "war": 0.64,
-   "ip": 65.2
+   "war": 0.66,
+   "ip": 68.2
   },
   {
    "name": "Zac Veen",
@@ -780,7 +764,7 @@
    "name": "Jake Brooks",
    "pos": "sp",
    "age": 25,
-   "war": 0.79,
+   "war": 0.78,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -844,6 +828,16 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 676105,
+   "name": "Jeff Criswell",
+   "pos": "rp",
+   "age": 28,
+   "war": 0.26,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 687616,

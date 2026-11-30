@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 641355,
    "salarySource": "cots",
-   "war": 2.84,
-   "pa": 565
+   "war": 2.94,
+   "pa": 581
   },
   {
    "name": "Aaron Judge",
@@ -32,7 +32,7 @@
    "walkYear": false,
    "mlbamId": 592450,
    "salarySource": "cots",
-   "war": 4.96,
+   "war": 5.02,
    "pa": 550
   },
   {
@@ -66,8 +66,8 @@
    "walkYear": false,
    "mlbamId": 519317,
    "salarySource": "cots",
-   "war": 0.1,
-   "pa": 119
+   "war": 0.09,
+   "pa": 111
   },
   {
    "name": "Carlos Rodón",
@@ -117,8 +117,25 @@
    "walkYear": true,
    "mlbamId": 641857,
    "salarySource": "cots",
-   "war": 0.97,
-   "pa": 307
+   "war": 0.83,
+   "pa": 262
+  },
+  {
+   "name": "Luis Arraez",
+   "sheetName": "Arraez, Luis",
+   "pos": "2b-1b",
+   "age": 30,
+   "mls": 7.121,
+   "contract": "3 y/$45M (27-29)",
+   "status": "signed",
+   "salary": 15000000,
+   "taxValue": 15000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 650333,
+   "salarySource": "cots",
+   "war": 2.93,
+   "pa": 612
   },
   {
    "name": "Max Fried",
@@ -152,7 +169,7 @@
    "cotsEstimate": 10250000,
    "mlbamId": 671277,
    "salarySource": "mlbtr-arb",
-   "war": 1.95,
+   "war": 1.86,
    "pa": 415
   },
   {
@@ -169,7 +186,7 @@
    "walkYear": false,
    "mlbamId": 642528,
    "salarySource": "cots",
-   "war": 0.46,
+   "war": 0.47,
    "ip": 64
   },
   {
@@ -205,8 +222,8 @@
    "cotsEstimate": 5000000,
    "mlbamId": 683011,
    "salarySource": "mlbtr-arb",
-   "war": 1.99,
-   "pa": 450
+   "war": 0.74,
+   "pa": 156
   },
   {
    "name": "Jose Caballero",
@@ -223,8 +240,8 @@
    "cotsEstimate": 4250000,
    "mlbamId": 676609,
    "salarySource": "mlbtr-arb",
-   "war": 0.98,
-   "pa": 326
+   "war": 1.01,
+   "pa": 334
   },
   {
    "name": "Brent Suter",
@@ -277,7 +294,7 @@
    "mlbamId": 669224,
    "salarySource": "mlbtr-arb",
    "war": 2.8,
-   "pa": 404
+   "pa": 402
   },
   {
    "name": "Tim Hill",
@@ -311,8 +328,8 @@
    "cotsEstimate": 2250000,
    "mlbamId": 671218,
    "salarySource": "mlbtr-arb",
-   "war": 1.13,
-   "pa": 415
+   "war": 1.16,
+   "pa": 427
   },
   {
    "name": "Max Schuemann",
@@ -327,8 +344,8 @@
    "salaryPrevYear": 602768,
    "mlbamId": 680474,
    "salarySource": "minimum",
-   "war": 0.13,
-   "pa": 61
+   "war": 0.11,
+   "pa": 44
   },
   {
    "name": "Ben Rice",
@@ -343,7 +360,7 @@
    "salaryPrevYear": 845800,
    "mlbamId": 700250,
    "salarySource": "minimum",
-   "war": 3.5,
+   "war": 3.45,
    "pa": 645
   },
   {
@@ -359,8 +376,8 @@
    "salaryPrevYear": 613328,
    "mlbamId": 691176,
    "salarySource": "minimum",
-   "war": 0.4,
-   "pa": 117
+   "war": 0.28,
+   "pa": 79
   },
   {
    "name": "Will Warren",
@@ -503,8 +520,8 @@
    "salaryPrevYear": 477350,
    "mlbamId": 682987,
    "salarySource": "minimum",
-   "war": 1.6,
-   "pa": 429
+   "war": 1.46,
+   "pa": 392
   },
   {
    "name": "Marco Luciano",
@@ -519,8 +536,8 @@
    "salaryPrevYear": null,
    "mlbamId": 682617,
    "salarySource": "minimum",
-   "war": 0.23,
-   "pa": 70
+   "war": 0.11,
+   "pa": 57
   },
   {
    "name": "George Lombard Jr.",
@@ -536,7 +553,7 @@
    "mlbamId": 806146,
    "salarySource": "minimum",
    "war": 2.29,
-   "pa": 491
+   "pa": 482
   },
   {
    "name": "Bradley Hanner",
@@ -587,22 +604,6 @@
    "ip": 27.1
   },
   {
-   "name": "Chase Hampton",
-   "sheetName": "Hampton, Chase",
-   "pos": "rhp",
-   "age": 25,
-   "mls": 0,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 694633,
-   "salarySource": "minimum",
-   "war": -0.04,
-   "ip": 6
-  },
-  {
    "name": "Garrett Martin",
    "sheetName": "",
    "pos": "rf-cf-lf",
@@ -616,8 +617,8 @@
    "mlbamId": 682003,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.06,
-   "pa": 49
+   "war": 0.05,
+   "pa": 40
   },
   {
    "name": "Carlos Lagrange",
@@ -652,6 +653,23 @@
    "corrected": "Added from RosterResource",
    "war": 0.02,
    "ip": 10
+  },
+  {
+   "name": "Philip Abner",
+   "sheetName": "Abner, Philip",
+   "pos": "lhp",
+   "age": 25,
+   "mls": 0.064,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 691769,
+   "salarySource": "minimum",
+   "corrected": "RosterResource: moved from BAL",
+   "war": -0.03,
+   "ip": 18
   }
  ],
  "deadMoney": [
@@ -663,8 +681,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 6800000,
-   "taxValue": 6800000,
+   "salary": 5950000,
+   "taxValue": 5950000,
    "note": ""
   },
   {
@@ -684,10 +702,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 276658333,
- "sheetTaxPayroll": 313896701,
- "rowsPayroll": 276658333,
- "rowsTaxPayroll": 313896701,
+ "sheetPayroll": 290808333,
+ "sheetTaxPayroll": 328046701,
+ "rowsPayroll": 290808333,
+ "rowsTaxPayroll": 328046701,
  "minors": [
   {
    "mlbamId": 701778,
@@ -770,6 +788,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 676205,
+   "name": "Tyler Hardman",
+   "pos": "1b",
+   "age": 28,
+   "war": 0.8,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 821296,
    "name": "Connor McGinnis",
    "pos": "ss",
@@ -804,7 +832,7 @@
    "name": "Tyler Boudreau",
    "pos": "sp",
    "age": 24,
-   "war": 0.53,
+   "war": 0.52,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -830,22 +858,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 814392,
-   "name": "Xavier Rivas",
-   "pos": "sp",
-   "age": 24,
-   "war": 0.47,
-   "ip": 200,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 682625,
    "name": "Antonio Gomez",
    "pos": "rp",
    "age": 25,
    "war": 0.46,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 814392,
+   "name": "Xavier Rivas",
+   "pos": "sp",
+   "age": 24,
+   "war": 0.46,
+   "ip": 200,
    "salary": 780000,
    "debuted": false
   },

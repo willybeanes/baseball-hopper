@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 665489,
    "salarySource": "cots",
-   "war": 3.55,
+   "war": 3.54,
    "pa": 610
   },
   {
@@ -32,7 +32,7 @@
    "walkYear": false,
    "mlbamId": 656302,
    "salarySource": "cots",
-   "war": 4.31,
+   "war": 4.3,
    "ip": 189.5
   },
   {
@@ -74,6 +74,23 @@
    "pa": 450
   },
   {
+   "name": "Adrian Morejon",
+   "sheetName": "Morejon, Adrian",
+   "pos": "lhp",
+   "age": 28,
+   "mls": 6.14,
+   "contract": "5 y/$115M (27-31)",
+   "status": "signed",
+   "salary": 23000000,
+   "taxValue": 23000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 670970,
+   "salarySource": "cots",
+   "war": 1.34,
+   "ip": 78
+  },
+  {
    "name": "Jazz Chisholm Jr.",
    "sheetName": "Chisholm Jr., Jazz",
    "pos": "2b-3b",
@@ -87,7 +104,7 @@
    "walkYear": false,
    "mlbamId": 665862,
    "salarySource": "cots",
-   "war": 2.49,
+   "war": 2.48,
    "pa": 497
   },
   {
@@ -189,7 +206,7 @@
    "walkYear": false,
    "mlbamId": 664074,
    "salarySource": "cots",
-   "war": 2.38,
+   "war": 2.37,
    "ip": 145.6
   },
   {
@@ -244,7 +261,7 @@
    "mlbamId": 669701,
    "salarySource": "mlbtr-arb",
    "war": 0.44,
-   "pa": 252
+   "pa": 251
   },
   {
    "name": "Louie Varland",
@@ -443,8 +460,8 @@
    "salaryPrevYear": 748578,
    "mlbamId": 678218,
    "salarySource": "minimum",
-   "war": 1.17,
-   "pa": 209
+   "war": 1.27,
+   "pa": 227
   },
   {
    "name": "Jake Bloss",
@@ -475,7 +492,7 @@
    "salaryPrevYear": 350927,
    "mlbamId": 682818,
    "salarySource": "minimum",
-   "war": 0.13,
+   "war": 0.12,
    "pa": 87
   },
   {
@@ -575,22 +592,6 @@
    "ip": 23
   },
   {
-   "name": "Christian Cairo",
-   "sheetName": "Cairo, Christian",
-   "pos": "ss",
-   "age": 26,
-   "mls": 0.013,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 686551,
-   "salarySource": "minimum",
-   "war": 0.06,
-   "pa": 49
-  },
-  {
    "name": "John Klein",
    "sheetName": "Klein, John",
    "pos": "rhp",
@@ -621,22 +622,6 @@
    "salarySource": "minimum",
    "war": 0.25,
    "ip": 30
-  },
-  {
-   "name": "Shawn Ross",
-   "sheetName": "Ross, Shawn",
-   "pos": "c",
-   "age": 27,
-   "mls": 0.01,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 14953,
-   "mlbamId": 676566,
-   "salarySource": "minimum",
-   "war": 0.03,
-   "pa": 30
   },
   {
    "name": "RJ Schreck",
@@ -717,8 +702,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 6800000,
-   "taxValue": 6800000,
+   "salary": 5950000,
+   "taxValue": 5950000,
    "note": ""
   },
   {
@@ -733,10 +718,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 265362110,
- "sheetTaxPayroll": 262280916,
- "rowsPayroll": 265362110,
- "rowsTaxPayroll": 262280916,
+ "sheetPayroll": 287512110,
+ "sheetTaxPayroll": 284430916,
+ "rowsPayroll": 287512110,
+ "rowsTaxPayroll": 284430916,
  "minors": [
   {
    "mlbamId": 700795,
@@ -793,7 +778,7 @@
    "name": "Aaron Parker",
    "pos": "c",
    "age": 24,
-   "war": 1.35,
+   "war": 1.36,
    "pa": 450,
    "salary": 780000,
    "debuted": false
@@ -893,7 +878,7 @@
    "name": "Grant Rogers",
    "pos": "sp",
    "age": 26,
-   "war": 0.69,
+   "war": 0.68,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -915,6 +900,16 @@
    "age": 25,
    "war": 0.62,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 686551,
+   "name": "Christian Cairo",
+   "pos": "ss",
+   "age": 26,
+   "war": 0.58,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },

@@ -32,25 +32,8 @@
    "walkYear": false,
    "mlbamId": 621020,
    "salarySource": "cots",
-   "war": 2.42,
+   "war": 2.41,
    "pa": 500
-  },
-  {
-   "name": "Trevor Rogers",
-   "sheetName": "Rogers, Trevor",
-   "pos": "lhp-s",
-   "age": 29,
-   "mls": 6.047,
-   "contract": "5 y/$120M (27-31)",
-   "status": "signed",
-   "salary": 24000000,
-   "taxValue": 24000000,
-   "salaryPrevYear": null,
-   "walkYear": false,
-   "mlbamId": 669432,
-   "salarySource": "cots",
-   "war": 3.34,
-   "ip": 183.3
   },
   {
    "name": "Nico Hoerner",
@@ -84,7 +67,38 @@
    "mlbamId": 831664,
    "salarySource": "cots",
    "war": 1.66,
-   "pa": 480
+   "pa": 482
+  },
+  {
+   "name": "Hiromi Itoh",
+   "sheetName": "Itoh, Hiromi",
+   "pos": "rhp-s",
+   "age": 30,
+   "mls": 0,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "salarySource": "minimum",
+   "war": null
+  },
+  {
+   "name": "Trevor Rogers",
+   "sheetName": "Rogers, Trevor",
+   "pos": "lhp-s",
+   "age": 29,
+   "mls": 6.047,
+   "contract": "5 y/$120M (27-31)",
+   "status": "signed",
+   "salary": 17000000,
+   "taxValue": 24000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 669432,
+   "salarySource": "cots",
+   "war": 3.34,
+   "ip": 183.3
   },
   {
    "name": "Pete Crow-Armstrong",
@@ -100,7 +114,7 @@
    "walkYear": false,
    "mlbamId": 691718,
    "salarySource": "cots",
-   "war": 6.45,
+   "war": 6.44,
    "pa": 650
   },
   {
@@ -190,7 +204,7 @@
    "mlbamId": 663698,
    "salarySource": "mlbtr-arb",
    "war": 0.49,
-   "pa": 206
+   "pa": 205
   },
   {
    "name": "Javier Assad",
@@ -209,6 +223,23 @@
    "salarySource": "mlbtr-arb",
    "war": 0.34,
    "ip": 91.3
+  },
+  {
+   "name": "Ryan Yarbrough",
+   "sheetName": "Yarbrough, Ryan",
+   "pos": "lhp-s",
+   "age": 35,
+   "mls": 8.117,
+   "contract": "1 y/$2.5M (27)+28 cl opt",
+   "status": "signed",
+   "salary": 2500000,
+   "taxValue": 2500000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 642232,
+   "salarySource": "cots",
+   "war": -0.03,
+   "ip": 52
   },
   {
    "name": "Jacob Webb",
@@ -696,8 +727,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 5950000,
-   "taxValue": 5950000,
+   "salary": 4250000,
+   "taxValue": 4250000,
    "note": ""
   },
   {
@@ -717,10 +748,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 190391863,
- "sheetTaxPayroll": 212063249,
- "rowsPayroll": 190391863,
- "rowsTaxPayroll": 212063249,
+ "sheetPayroll": 184191863,
+ "sheetTaxPayroll": 212863249,
+ "rowsPayroll": 184191863,
+ "rowsTaxPayroll": 212863249,
  "minors": [
   {
    "mlbamId": 823807,
@@ -733,21 +764,21 @@
    "debuted": false
   },
   {
-   "mlbamId": 810830,
-   "name": "Jake Knapp",
+   "mlbamId": 669361,
+   "name": "Brandon Birdsell",
    "pos": "sp",
-   "age": 26,
+   "age": 27,
    "war": 1.44,
    "ip": 200,
    "salary": 780000,
    "debuted": false
   },
   {
-   "mlbamId": 669361,
-   "name": "Brandon Birdsell",
+   "mlbamId": 810830,
+   "name": "Jake Knapp",
    "pos": "sp",
-   "age": 27,
-   "war": 1.43,
+   "age": 26,
+   "war": 1.44,
    "ip": 200,
    "salary": 780000,
    "debuted": false

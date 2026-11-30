@@ -85,7 +85,7 @@
    "walkYear": false,
    "mlbamId": 694192,
    "salarySource": "cots",
-   "war": 3.91,
+   "war": 3.9,
    "pa": 648
   },
   {
@@ -137,7 +137,7 @@
    "walkYear": true,
    "mlbamId": 622608,
    "salarySource": "cots",
-   "war": 0.18,
+   "war": 0.17,
    "ip": 68
   },
   {
@@ -154,7 +154,7 @@
    "walkYear": false,
    "mlbamId": 806198,
    "salarySource": "cots",
-   "war": 2.38,
+   "war": 2.37,
    "pa": 498
   },
   {
@@ -176,6 +176,23 @@
    "pa": 487
   },
   {
+   "name": "Joey Ortiz",
+   "sheetName": "Ortiz, Joey",
+   "pos": "ss-3b",
+   "age": 28,
+   "mls": 3.03,
+   "contract": "1 y/$2.525M (27)",
+   "status": "signed",
+   "salary": 2525000,
+   "taxValue": 2525000,
+   "salaryPrevYear": 790400,
+   "walkYear": false,
+   "mlbamId": 687401,
+   "salarySource": "cots",
+   "war": 1.38,
+   "pa": 329
+  },
+  {
    "name": "Luis Lara",
    "sheetName": "Lara, Luis",
    "pos": "cf-rf",
@@ -191,23 +208,6 @@
    "salarySource": "cots",
    "war": 0.74,
    "pa": 315
-  },
-  {
-   "name": "Joey Ortiz",
-   "sheetName": "Ortiz, Joey",
-   "pos": "ss-3b",
-   "age": 28,
-   "mls": 3.03,
-   "contract": "1 y (27)",
-   "status": "signed",
-   "salary": 2250000,
-   "taxValue": 2250000,
-   "salaryPrevYear": 790400,
-   "walkYear": false,
-   "mlbamId": 687401,
-   "salarySource": "cots",
-   "war": 1.38,
-   "pa": 329
   },
   {
    "name": "Sal Frelick",
@@ -242,25 +242,8 @@
    "cotsEstimate": 1787000,
    "mlbamId": 666152,
    "salarySource": "mlbtr-arb",
-   "war": 0.62,
+   "war": 0.61,
    "pa": 261
-  },
-  {
-   "name": "DL Hall",
-   "sheetName": "Hall, DL",
-   "pos": "lhp-s",
-   "age": 28,
-   "mls": 3.074,
-   "contract": "1 y (27)",
-   "status": "signed",
-   "salary": 1500000,
-   "taxValue": 1500000,
-   "salaryPrevYear": 788000,
-   "walkYear": false,
-   "mlbamId": 669084,
-   "salarySource": "cots",
-   "war": 0.24,
-   "ip": 60
   },
   {
    "name": "Bo Naylor",
@@ -298,21 +281,38 @@
    "ip": 26
   },
   {
-   "name": "Grant Anderson",
-   "sheetName": "Anderson, Grant",
-   "pos": "rhp",
-   "age": 30,
-   "mls": 3.007,
-   "contract": "1 y (27)",
+   "name": "Ryan Walker",
+   "sheetName": "Walker, Ryan",
+   "pos": "rhp-c",
+   "age": 31,
+   "mls": 3.05,
+   "contract": "1 y/$1.1M (27) (min+$330,000)",
    "status": "signed",
-   "salary": 1000000,
-   "taxValue": 1000000,
-   "salaryPrevYear": 770224,
+   "salary": 1100000,
+   "taxValue": 1100000,
+   "salaryPrevYear": null,
    "walkYear": false,
-   "mlbamId": 681982,
+   "mlbamId": 676254,
    "salarySource": "cots",
-   "war": 0.08,
-   "ip": 40
+   "war": 0.07,
+   "ip": 34
+  },
+  {
+   "name": "DL Hall",
+   "sheetName": "Hall, DL",
+   "pos": "lhp-s",
+   "age": 28,
+   "mls": 3.074,
+   "contract": "1 y/$1,037,500 (27) (min+$237,500)",
+   "status": "signed",
+   "salary": 1037500,
+   "taxValue": 1037500,
+   "salaryPrevYear": 788000,
+   "walkYear": false,
+   "mlbamId": 669084,
+   "salarySource": "cots",
+   "war": 0.24,
+   "ip": 60
   },
   {
    "name": "Quinn Priester",
@@ -333,21 +333,21 @@
    "ip": 135.6
   },
   {
-   "name": "Ryan Walker",
-   "sheetName": "Walker, Ryan",
-   "pos": "rhp-c",
-   "age": 31,
-   "mls": 3.05,
-   "contract": "1 y (27)",
+   "name": "Grant Anderson",
+   "sheetName": "Anderson, Grant",
+   "pos": "rhp",
+   "age": 30,
+   "mls": 3.007,
+   "contract": "1 y/$925,000 (27) (min+$125,000)",
    "status": "signed",
-   "salary": 1000000,
-   "taxValue": 1000000,
-   "salaryPrevYear": null,
+   "salary": 925000,
+   "taxValue": 925000,
+   "salaryPrevYear": 770224,
    "walkYear": false,
-   "mlbamId": 676254,
+   "mlbamId": 681982,
    "salarySource": "cots",
-   "war": 0.07,
-   "ip": 34
+   "war": 0.08,
+   "ip": 40
   },
   {
    "name": "Abner Uribe",
@@ -622,7 +622,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.04,
-   "pa": 46
+   "pa": 47
   },
   {
    "name": "Jett Williams",
@@ -713,10 +713,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 118313396,
- "sheetTaxPayroll": 142165988,
- "rowsPayroll": 118313396,
- "rowsTaxPayroll": 142165988,
+ "sheetPayroll": 118150896,
+ "sheetTaxPayroll": 142003488,
+ "rowsPayroll": 118150896,
+ "rowsTaxPayroll": 142003488,
  "minors": [
   {
    "mlbamId": 824620,
@@ -873,7 +873,7 @@
    "name": "Braden Shewmake",
    "pos": "ss-3b-2b",
    "age": 29,
-   "war": 0.42,
+   "war": 0.41,
    "pa": 600,
    "salary": 780000,
    "debuted": true

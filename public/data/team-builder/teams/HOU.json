@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 514888,
    "salarySource": "cots",
-   "war": 1.81,
+   "war": 1.8,
    "pa": 575
   },
   {
@@ -32,7 +32,7 @@
    "walkYear": false,
    "mlbamId": 621043,
    "salarySource": "cots",
-   "war": 2.75,
+   "war": 2.74,
    "pa": 406
   },
   {
@@ -49,7 +49,7 @@
    "walkYear": false,
    "mlbamId": 670541,
    "salarySource": "cots",
-   "war": 5.3,
+   "war": 5.29,
    "pa": 604
   },
   {
@@ -83,7 +83,7 @@
    "walkYear": true,
    "mlbamId": 572233,
    "salarySource": "cots",
-   "war": 1.22,
+   "war": 1.21,
    "pa": 542
   },
   {
@@ -139,8 +139,8 @@
    "cotsEstimate": 14975000,
    "mlbamId": 665161,
    "salarySource": "mlbtr-arb",
-   "war": 3.29,
-   "pa": 578
+   "war": 3.28,
+   "pa": 576
   },
   {
    "name": "Isaac Paredes",
@@ -376,7 +376,7 @@
    "salaryPrevYear": null,
    "mlbamId": 663967,
    "salarySource": "minimum",
-   "war": 0.44,
+   "war": 0.43,
    "pa": 120
   },
   {
@@ -392,7 +392,7 @@
    "salaryPrevYear": 83807,
    "mlbamId": 678489,
    "salarySource": "minimum",
-   "war": 0.02,
+   "war": 0.01,
    "pa": 97
   },
   {
@@ -441,7 +441,7 @@
    "mlbamId": 694728,
    "salarySource": "minimum",
    "war": 0.45,
-   "pa": 231
+   "pa": 233
   },
   {
    "name": "Roddery Muñoz",
@@ -683,7 +683,7 @@
    "name": "Pascanel Ferreras",
    "pos": "2b",
    "age": 25,
-   "war": 1.17,
+   "war": 1.18,
    "pa": 600,
    "salary": 780000,
    "debuted": false

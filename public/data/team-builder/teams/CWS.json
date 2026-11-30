@@ -2,6 +2,23 @@
  "team": "CWS",
  "players": [
   {
+   "name": "Nick Martinez",
+   "sheetName": "Martinez, Nick",
+   "pos": "rhp-s",
+   "age": 36,
+   "mls": 8.002,
+   "contract": "2 y/$44M (27-28)",
+   "status": "signed",
+   "salary": 22000000,
+   "taxValue": 22000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 607259,
+   "salarySource": "cots",
+   "war": 1.64,
+   "ip": 184.2
+  },
+  {
    "name": "Dustin May",
    "sheetName": "May, Dustin",
    "pos": "rhp-s",
@@ -101,7 +118,7 @@
    "cotsEstimate": 5650000,
    "mlbamId": 678246,
    "salarySource": "mlbtr-arb",
-   "war": 3.67,
+   "war": 3.66,
    "pa": 618
   },
   {
@@ -284,7 +301,7 @@
    "salaryPrevYear": 789100,
    "mlbamId": 805367,
    "salarySource": "minimum",
-   "war": 3.29,
+   "war": 3.28,
    "pa": 592
   },
   {
@@ -300,7 +317,7 @@
    "salaryPrevYear": 785950,
    "mlbamId": 682668,
    "salarySource": "minimum",
-   "war": 0.6,
+   "war": 0.59,
    "pa": 177
   },
   {
@@ -332,7 +349,7 @@
    "salaryPrevYear": 626093,
    "mlbamId": 700337,
    "salarySource": "minimum",
-   "war": 0.56,
+   "war": 0.55,
    "pa": 185
   },
   {
@@ -592,22 +609,6 @@
    "ip": 48.3
   },
   {
-   "name": "Rikuu Nishida",
-   "sheetName": "Nishida, Rikuu",
-   "pos": "lf-2b-rf",
-   "age": 26,
-   "mls": 0.019,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 107981,
-   "mlbamId": 807747,
-   "salarySource": "minimum",
-   "war": 0.02,
-   "pa": 34
-  },
-  {
    "name": "Tanner McDougal",
    "sheetName": "McDougal, Tanner",
    "pos": "rhp",
@@ -679,8 +680,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 13600000,
-   "taxValue": 13600000,
+   "salary": 12750000,
+   "taxValue": 12750000,
    "note": ""
   },
   {
@@ -700,10 +701,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 100300000,
- "sheetTaxPayroll": 120633061,
- "rowsPayroll": 100300000,
- "rowsTaxPayroll": 120633061,
+ "sheetPayroll": 121450000,
+ "sheetTaxPayroll": 141783061,
+ "rowsPayroll": 121450000,
+ "rowsTaxPayroll": 141783061,
  "minors": [
   {
    "mlbamId": 815352,
@@ -864,6 +865,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 807747,
+   "name": "Rikuu Nishida",
+   "pos": "rf",
+   "age": 26,
+   "war": 0.31,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 802359,

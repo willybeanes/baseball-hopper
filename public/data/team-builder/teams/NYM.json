@@ -53,7 +53,7 @@
    "walkYear": false,
    "mlbamId": 596019,
    "salarySource": "cots",
-   "war": 4.65,
+   "war": 4.64,
    "pa": 708
   },
   {
@@ -173,8 +173,8 @@
    "cotsEstimate": 3500000,
    "mlbamId": 682626,
    "salarySource": "mlbtr-arb",
-   "war": 1.68,
-   "pa": 337
+   "war": 1.66,
+   "pa": 335
   },
   {
    "name": "Tylor Megill",
@@ -349,22 +349,6 @@
    "ip": 142.1
   },
   {
-   "name": "Robert Stock",
-   "sheetName": "Stock, Robert",
-   "pos": "rhp",
-   "age": 37,
-   "mls": 2.096,
-   "contract": "1 y (27)",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 243851,
-   "mlbamId": 476594,
-   "salarySource": "minimum",
-   "war": 0.28,
-   "ip": 28.9
-  },
-  {
    "name": "Tobias Myers",
    "sheetName": "Myers, Tobias",
    "pos": "rhp",
@@ -489,7 +473,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 701807,
    "salarySource": "minimum",
-   "war": 2.72,
+   "war": 2.71,
    "pa": 583
   },
   {

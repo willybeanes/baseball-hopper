@@ -50,7 +50,7 @@
    "cotsEstimate": 7200000,
    "mlbamId": 682829,
    "salarySource": "mlbtr-arb",
-   "war": 5.6,
+   "war": 5.59,
    "pa": 636
   },
   {
@@ -103,7 +103,7 @@
    "cotsEstimate": 5250000,
    "mlbamId": 668715,
    "salarySource": "mlbtr-arb",
-   "war": 0.43,
+   "war": 0.42,
    "pa": 447
   },
   {
@@ -246,8 +246,8 @@
    "cotsEstimate": 1200000,
    "mlbamId": 682227,
    "salarySource": "mlbtr-arb",
-   "war": 0.38,
-   "ip": 63.3
+   "war": 0.35,
+   "ip": 53.3
   },
   {
    "name": "Oswaldo Cabrera",
@@ -263,7 +263,7 @@
    "walkYear": false,
    "mlbamId": 665828,
    "salarySource": "cots",
-   "war": 0.22,
+   "war": 0.21,
    "pa": 268
   },
   {
@@ -329,8 +329,8 @@
    "salaryPrevYear": 34225,
    "mlbamId": 686730,
    "salarySource": "minimum",
-   "war": 0.12,
-   "ip": 40
+   "war": 0.1,
+   "ip": 35
   },
   {
    "name": "Blake Dunn",
@@ -377,8 +377,8 @@
    "salaryPrevYear": null,
    "mlbamId": 687606,
    "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 20
+   "war": 0.02,
+   "ip": 14
   },
   {
    "name": "Connor Phillips",
@@ -394,7 +394,7 @@
    "mlbamId": 683175,
    "salarySource": "minimum",
    "war": -0.1,
-   "ip": 44
+   "ip": 42
   },
   {
    "name": "Luis Mey",
@@ -425,8 +425,8 @@
    "salaryPrevYear": 396257,
    "mlbamId": 670062,
    "salarySource": "minimum",
-   "war": 0.31,
-   "ip": 52
+   "war": 0.28,
+   "ip": 46
   },
   {
    "name": "Will Banfield",
@@ -457,8 +457,8 @@
    "salaryPrevYear": 256284,
    "mlbamId": 687209,
    "salarySource": "minimum",
-   "war": 0.11,
-   "ip": 32
+   "war": 0.08,
+   "ip": 24
   },
   {
    "name": "Edwin Arroyo",
@@ -489,8 +489,8 @@
    "salaryPrevYear": 301672,
    "mlbamId": 695534,
    "salarySource": "minimum",
-   "war": 0.16,
-   "ip": 73.8
+   "war": 0.15,
+   "ip": 63.8
   },
   {
    "name": "Héctor Rodríguez",
@@ -505,7 +505,7 @@
    "salaryPrevYear": 274306,
    "mlbamId": 699302,
    "salarySource": "minimum",
-   "war": 0.83,
+   "war": 0.82,
    "pa": 385
   },
   {
@@ -521,7 +521,7 @@
    "salaryPrevYear": 150697,
    "mlbamId": 682877,
    "salarySource": "minimum",
-   "war": 0.16,
+   "war": 0.15,
    "pa": 246
   },
   {
@@ -537,8 +537,8 @@
    "salaryPrevYear": 201517,
    "mlbamId": 683742,
    "salarySource": "minimum",
-   "war": 0.07,
-   "ip": 31.2
+   "war": 0.06,
+   "ip": 27.2
   },
   {
    "name": "Zach McCambley",
@@ -553,8 +553,8 @@
    "salaryPrevYear": 170387,
    "mlbamId": 685112,
    "salarySource": "minimum",
-   "war": 0.06,
-   "ip": 58
+   "war": 0.04,
+   "ip": 38
   },
   {
    "name": "Carlos Jorge",
@@ -586,7 +586,7 @@
    "mlbamId": 701474,
    "salarySource": "minimum",
    "war": 0.09,
-   "ip": 32.5
+   "ip": 26.5
   },
   {
    "name": "Chase Solesky",
@@ -601,8 +601,8 @@
    "salaryPrevYear": 17686,
    "mlbamId": 686678,
    "salarySource": "minimum",
-   "war": 0.14,
-   "ip": 27.2
+   "war": 0.1,
+   "ip": 17.2
   },
   {
    "name": "Carter Graham",
@@ -619,6 +619,25 @@
    "salarySource": "minimum",
    "war": -0.03,
    "pa": 51
+  },
+  {
+   "name": "Cole Sulser",
+   "sheetName": "Sulser, Cole",
+   "pos": "rhp",
+   "age": 37,
+   "mls": 5.096,
+   "contract": "A3",
+   "status": "arb",
+   "salary": 1900000,
+   "taxValue": 1900000,
+   "salaryPrevYear": null,
+   "arbYear": 3,
+   "cotsEstimate": 2025000,
+   "mlbamId": 642121,
+   "salarySource": "mlbtr-arb",
+   "corrected": "RosterResource: moved from TB",
+   "war": 0.14,
+   "ip": 44
   }
  ],
  "deadMoney": [
