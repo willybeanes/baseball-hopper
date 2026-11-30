@@ -1,18 +1,12 @@
-// Loads the Team Builder snapshot. The daily refresh uploads it to Supabase Storage, so new data
-// doesn't need a redeploy; the copy built into the site (same files, as of the last deploy) is
-// the fallback.
+// Loads the Team Builder snapshot from the copy built into the site (public/data/team-builder).
+// The daily refresh commits it, and that commit redeploys the site (scripts/vercel-ignore.sh).
+// Until 2026-11 the page read it from Supabase Storage first, so new data didn't need a redeploy;
+// that stopped working when the Supabase project was restricted over its storage quota.
 
-const DATA = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/team-builder`
-const LOCAL_DATA = '/data/team-builder'
+const DATA = '/data/team-builder'
 
 export async function loadJson<T>(path: string): Promise<T> {
-  try {
-    const r = await fetch(`${DATA}/${path}`)
-    if (r.ok) return (await r.json()) as T
-  } catch {
-    // fall through to the built-in copy
-  }
-  const r = await fetch(`${LOCAL_DATA}/${path}`)
+  const r = await fetch(`${DATA}/${path}`)
   if (!r.ok) throw new Error(`${path}: ${r.status}`)
   return (await r.json()) as T
 }
