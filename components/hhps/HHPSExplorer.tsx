@@ -1501,7 +1501,7 @@ export default function HHPSExplorer({
                 </span>
               )}
               <img
-                src={`https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/${playerBadge.mlbam}/headshot/67/current`}
+                src={`/headshots/${playerBadge.mlbam}.png`}
                 alt=""
                 className="w-14 h-14 rounded-full object-cover border-2 border-[var(--panel-border)] bg-[var(--panel)]"
               />

@@ -628,7 +628,7 @@ function initials(name) {
 }
 
 function headshotUrl(mlbId) {
-  return `${FG_PROXY}/api/headshot?id=${mlbId}`;
+  return `/headshots/${mlbId}.png`;
 }
 
 function buildLeague(lg, colEl) {
