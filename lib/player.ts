@@ -70,7 +70,7 @@ export function playerUrl(mlbamId: number): string {
 
 /** Headshot from MLB's CDN. Falls back to the generic silhouette. */
 export function headshotUrl(mlbamId: number): string {
-  return `https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/${mlbamId}/headshot/67/current`;
+  return `/headshots/${mlbamId}.png`;
 }
 
 /**

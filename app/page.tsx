@@ -193,7 +193,7 @@ export default async function HomePage() {
   function mlbHeadshot(name: string) {
     const id = playerInfo[name]?.id;
     if (!id) return null;
-    return `https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_120,q_auto:best/v1/people/${id}/headshot/67/current`;
+    return `/headshots/${id}.png`;
   }
 
   // Top Hitting+ (qualified, 2026, PA ≥ 150)

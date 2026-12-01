@@ -15,7 +15,7 @@ const infoCache = new Map<string, MlbInfo | null>();
 const inflight = new Map<string, Promise<MlbInfo | null>>();
 
 export function headshotUrl(id: number, size = 213): string {
-  return `https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_${size},q_auto:best/v1/people/${id}/headshot/67/current`;
+  return `/headshots/${size <= 60 ? '60/' : ''}${id}.png`;
 }
 
 interface MlbPerson {
