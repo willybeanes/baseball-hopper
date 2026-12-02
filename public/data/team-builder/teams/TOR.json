@@ -16,7 +16,7 @@
    "mlbamId": 665489,
    "salarySource": "cots",
    "war": 3.54,
-   "pa": 610
+   "pa": 611
   },
   {
    "name": "Dylan Cease",
@@ -70,7 +70,7 @@
    "walkYear": false,
    "mlbamId": 665926,
    "salarySource": "cots",
-   "war": 1.87,
+   "war": 1.86,
    "pa": 450
   },
   {
@@ -121,7 +121,7 @@
    "walkYear": false,
    "mlbamId": 672960,
    "salarySource": "cots",
-   "war": 2.17,
+   "war": 2.16,
    "pa": 530
   },
   {
@@ -189,7 +189,7 @@
    "walkYear": false,
    "mlbamId": 672386,
    "salarySource": "cots",
-   "war": 3.51,
+   "war": 3.5,
    "pa": 451
   },
   {
@@ -261,7 +261,7 @@
    "mlbamId": 669701,
    "salarySource": "mlbtr-arb",
    "war": 0.44,
-   "pa": 251
+   "pa": 252
   },
   {
    "name": "Louie Varland",
@@ -296,7 +296,7 @@
    "cotsEstimate": 2425000,
    "mlbamId": 664770,
    "salarySource": "mlbtr-arb",
-   "war": 1.45,
+   "war": 1.44,
    "pa": 438
   },
   {
@@ -348,7 +348,7 @@
    "salaryPrevYear": 811000,
    "mlbamId": 680718,
    "salarySource": "minimum",
-   "war": 0.83,
+   "war": 0.82,
    "pa": 323
   },
   {
@@ -460,7 +460,7 @@
    "salaryPrevYear": 748578,
    "mlbamId": 678218,
    "salarySource": "minimum",
-   "war": 1.27,
+   "war": 1.26,
    "pa": 227
   },
   {
@@ -508,7 +508,7 @@
    "salaryPrevYear": 334985,
    "mlbamId": 807727,
    "salarySource": "minimum",
-   "war": 0.26,
+   "war": 0.25,
    "pa": 157
   },
   {
@@ -540,7 +540,7 @@
    "salaryPrevYear": 216899,
    "mlbamId": 703520,
    "salarySource": "minimum",
-   "war": 1.84,
+   "war": 1.83,
    "pa": 489
   },
   {
@@ -576,22 +576,6 @@
    "ip": 25
   },
   {
-   "name": "Brendan Cellucci",
-   "sheetName": "Cellucci, Brendan",
-   "pos": "lhp",
-   "age": 29,
-   "mls": 0.017,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 83050,
-   "mlbamId": 676454,
-   "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 23
-  },
-  {
    "name": "John Klein",
    "sheetName": "Klein, John",
    "pos": "rhp",
@@ -622,6 +606,23 @@
    "salarySource": "minimum",
    "war": 0.25,
    "ip": 30
+  },
+  {
+   "name": "Carson Seymour",
+   "sheetName": "Seymour, Carson",
+   "pos": "rhp",
+   "age": 28,
+   "mls": 0.138,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": 374370,
+   "mlbamId": 693313,
+   "salarySource": "minimum",
+   "corrected": "RosterResource: moved from SF",
+   "war": 0.29,
+   "ip": 58.7
   },
   {
    "name": "RJ Schreck",
@@ -898,7 +899,7 @@
    "name": "Jacob Sharp",
    "pos": "c",
    "age": 25,
-   "war": 0.62,
+   "war": 0.59,
    "pa": 450,
    "salary": 780000,
    "debuted": false
@@ -1050,16 +1051,6 @@
    "age": 30,
    "war": 0.06,
    "ip": 65,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 691616,
-   "name": "Hedbert Perez",
-   "pos": "lf",
-   "age": 24,
-   "war": 0,
-   "pa": 600,
    "salary": 780000,
    "debuted": false
   }

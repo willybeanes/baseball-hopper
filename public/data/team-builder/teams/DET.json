@@ -32,7 +32,7 @@
    "walkYear": true,
    "mlbamId": 592332,
    "salarySource": "cots",
-   "war": 2.77,
+   "war": 2.76,
    "ip": 181.1
   },
   {
@@ -245,7 +245,7 @@
    "walkYear": false,
    "mlbamId": 805808,
    "salarySource": "cots",
-   "war": 5.65,
+   "war": 5.64,
    "pa": 662
   },
   {
@@ -384,7 +384,7 @@
    "salaryPrevYear": 834900,
    "mlbamId": 693307,
    "salarySource": "minimum",
-   "war": 3.68,
+   "war": 3.67,
    "pa": 478
   },
   {
@@ -434,22 +434,6 @@
    "salarySource": "minimum",
    "war": 1.33,
    "ip": 131.4
-  },
-  {
-   "name": "Brenan Hanifee",
-   "sheetName": "Hanifee, Brenan",
-   "pos": "rhp",
-   "age": 29,
-   "mls": 1.132,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 382989,
-   "mlbamId": 669724,
-   "salarySource": "minimum",
-   "war": 0.06,
-   "ip": 26
   },
   {
    "name": "Ty Madden",
@@ -512,7 +496,7 @@
    "salaryPrevYear": 649746,
    "mlbamId": 701678,
    "salarySource": "minimum",
-   "war": 1.84,
+   "war": 1.83,
    "pa": 422
   },
   {
@@ -576,7 +560,7 @@
    "salaryPrevYear": 246097,
    "mlbamId": 703601,
    "salarySource": "minimum",
-   "war": 2.36,
+   "war": 2.35,
    "pa": 473
   },
   {
@@ -716,8 +700,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 4250000,
-   "taxValue": 4250000,
+   "salary": 3400000,
+   "taxValue": 3400000,
    "note": ""
   },
   {
@@ -725,6 +709,12 @@
    "salary": 2800000,
    "taxValue": 2800000,
    "note": ""
+  },
+  {
+   "name": "Davis Schneider",
+   "salary": 1600000,
+   "taxValue": 1600000,
+   "note": "off the 40-man (RosterResource)"
   }
  ],
  "benefits": 18500000,
@@ -737,10 +727,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 183518345,
- "sheetTaxPayroll": 218138571,
- "rowsPayroll": 183518345,
- "rowsTaxPayroll": 218138571,
+ "sheetPayroll": 184268345,
+ "sheetTaxPayroll": 218888571,
+ "rowsPayroll": 184268345,
+ "rowsTaxPayroll": 218888571,
  "minors": [
   {
    "mlbamId": 827640,
@@ -777,7 +767,7 @@
    "name": "Carlos Pérez",
    "pos": "c",
    "age": 36,
-   "war": 1.41,
+   "war": 1.36,
    "pa": 450,
    "salary": 780000,
    "debuted": true
@@ -987,7 +977,7 @@
    "name": "Garrett Pennington",
    "pos": "1b",
    "age": 26,
-   "war": 0.32,
+   "war": 0.34,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -1058,6 +1048,16 @@
    "pos": "rp",
    "age": 28,
    "war": 0.15,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
+   "mlbamId": 669724,
+   "name": "Brenan Hanifee",
+   "pos": "rp",
+   "age": 29,
+   "war": 0.14,
    "ip": 65,
    "salary": 780000,
    "debuted": true

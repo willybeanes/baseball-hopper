@@ -33,7 +33,7 @@
    "mlbamId": 656941,
    "salarySource": "cots",
    "war": 2.09,
-   "pa": 613
+   "pa": 615
   },
   {
    "name": "Bryce Harper",
@@ -49,7 +49,7 @@
    "walkYear": false,
    "mlbamId": 547180,
    "salarySource": "cots",
-   "war": 2.67,
+   "war": 2.72,
    "pa": 595
   },
   {
@@ -66,8 +66,8 @@
    "walkYear": false,
    "mlbamId": 607208,
    "salarySource": "cots",
-   "war": 2.33,
-   "pa": 605
+   "war": 2.24,
+   "pa": 593
   },
   {
    "name": "Jesus Lúzardo",
@@ -118,7 +118,7 @@
    "mlbamId": 592663,
    "salarySource": "cots",
    "war": 1.26,
-   "pa": 385
+   "pa": 383
   },
   {
    "name": "Brad Keller",
@@ -170,8 +170,8 @@
    "cotsEstimate": 8900000,
    "mlbamId": 681082,
    "salarySource": "mlbtr-arb",
-   "war": 2.03,
-   "pa": 537
+   "war": 2.09,
+   "pa": 530
   },
   {
    "name": "Brandon Marsh",
@@ -189,7 +189,7 @@
    "mlbamId": 669016,
    "salarySource": "mlbtr-arb",
    "war": 1.02,
-   "pa": 475
+   "pa": 471
   },
   {
    "name": "Cristopher Sánchez",
@@ -239,8 +239,8 @@
    "walkYear": false,
    "mlbamId": 656537,
    "salarySource": "cots",
-   "war": -0.11,
-   "pa": 260
+   "war": -0.13,
+   "pa": 211
   },
   {
    "name": "Tanner Banks",
@@ -404,8 +404,8 @@
    "salaryPrevYear": 48143,
    "mlbamId": 687515,
    "salarySource": "minimum",
-   "war": -0.13,
-   "pa": 140
+   "war": -0.07,
+   "pa": 72
   },
   {
    "name": "Justin Crawford",
@@ -420,8 +420,8 @@
    "salaryPrevYear": 780000,
    "mlbamId": 702222,
    "salarySource": "minimum",
-   "war": 1.41,
-   "pa": 404
+   "war": 1.15,
+   "pa": 396
   },
   {
    "name": "Shay Whitcomb",
@@ -436,8 +436,8 @@
    "salaryPrevYear": null,
    "mlbamId": 694376,
    "salarySource": "minimum",
-   "war": 0.15,
-   "pa": 185
+   "war": 0.05,
+   "pa": 71
   },
   {
    "name": "Kameron Misner",
@@ -452,8 +452,8 @@
    "salaryPrevYear": 132310,
    "mlbamId": 670224,
    "salarySource": "minimum",
-   "war": -0.09,
-   "pa": 199
+   "war": -0.02,
+   "pa": 49
   },
   {
    "name": "Andrew Painter",
@@ -468,7 +468,7 @@
    "salaryPrevYear": 615266,
    "mlbamId": 691725,
    "salarySource": "minimum",
-   "war": 1.63,
+   "war": 1.64,
    "ip": 141.8
   },
   {
@@ -500,8 +500,8 @@
    "salaryPrevYear": 302596,
    "mlbamId": 805249,
    "salarySource": "minimum",
-   "war": 0.09,
-   "pa": 203
+   "war": 0,
+   "pa": 60
   },
   {
    "name": "Felix Reyes",
@@ -516,8 +516,8 @@
    "salaryPrevYear": 170368,
    "mlbamId": 694025,
    "salarySource": "minimum",
-   "war": 0.1,
-   "pa": 170
+   "war": 0.09,
+   "pa": 142
   },
   {
    "name": "Alan Rangel",
@@ -565,7 +565,7 @@
    "mlbamId": 687282,
    "salarySource": "minimum",
    "war": -0.01,
-   "pa": 138
+   "pa": 70
   },
   {
    "name": "Bryan Rincon",
@@ -580,8 +580,8 @@
    "salaryPrevYear": null,
    "mlbamId": 804858,
    "salarySource": "minimum",
-   "war": 0.2,
-   "pa": 91
+   "war": 0.13,
+   "pa": 59
   },
   {
    "name": "Johan Rojas",
@@ -651,7 +651,7 @@
    "name": "Aidan Miller",
    "pos": "ss",
    "age": 23,
-   "war": 1.87,
+   "war": 1.83,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -751,7 +751,7 @@
    "name": "Keaton Anthony",
    "pos": "1b",
    "age": 26,
-   "war": 0.25,
+   "war": 0.27,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -773,16 +773,6 @@
    "age": 26,
    "war": 0.24,
    "ip": 200,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 691001,
-   "name": "Robert Moore",
-   "pos": "2b",
-   "age": 25,
-   "war": 0.24,
-   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -813,6 +803,16 @@
    "age": 23,
    "war": 0.18,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 691001,
+   "name": "Robert Moore",
+   "pos": "2b",
+   "age": 25,
+   "war": 0.17,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -857,22 +857,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 640459,
-   "name": "Brian Navarreto",
-   "pos": "c",
-   "age": 32,
-   "war": 0.07,
-   "pa": 450,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 687362,
    "name": "Connor Gillispie",
    "pos": "sp",
    "age": 29,
    "war": 0.07,
    "ip": 200,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
+   "mlbamId": 640459,
+   "name": "Brian Navarreto",
+   "pos": "c",
+   "age": 32,
+   "war": 0.06,
+   "pa": 450,
    "salary": 780000,
    "debuted": true
   },

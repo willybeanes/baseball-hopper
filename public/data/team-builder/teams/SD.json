@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 592518,
    "salarySource": "cots",
-   "war": 2.74,
+   "war": 2.71,
    "pa": 599
   },
   {
@@ -53,8 +53,8 @@
    "walkYear": false,
    "mlbamId": 593428,
    "salarySource": "cots",
-   "war": 2.46,
-   "pa": 511
+   "war": 2.47,
+   "pa": 512
   },
   {
    "name": "Seiya Suzuki",
@@ -70,8 +70,8 @@
    "walkYear": false,
    "mlbamId": 673548,
    "salarySource": "cots",
-   "war": 2.58,
-   "pa": 621
+   "war": 2.55,
+   "pa": 611
   },
   {
    "name": "Fernando Tatis Jr.",
@@ -87,7 +87,7 @@
    "walkYear": false,
    "mlbamId": 665487,
    "salarySource": "cots",
-   "war": 4.61,
+   "war": 4.63,
    "pa": 642
   },
   {
@@ -104,24 +104,8 @@
    "walkYear": true,
    "mlbamId": 605397,
    "salarySource": "cots",
-   "war": 2.13,
+   "war": 2.12,
    "ip": 151.1
-  },
-  {
-   "name": "Shane Bieber",
-   "sheetName": "Bieber, Shane",
-   "pos": "rhp-s",
-   "age": 32,
-   "mls": 8.097,
-   "contract": "2027 -",
-   "status": "fa",
-   "salary": null,
-   "taxValue": null,
-   "salaryPrevYear": null,
-   "mlbamId": 669456,
-   "salarySource": "none",
-   "war": 1.82,
-   "ip": 144.6
   },
   {
    "name": "Yu Darvish",
@@ -139,22 +123,6 @@
    "salarySource": "cots",
    "war": 0.93,
    "ip": 89.5
-  },
-  {
-   "name": "Ty France",
-   "sheetName": "France, Ty",
-   "pos": "1b",
-   "age": 32,
-   "mls": 7.089,
-   "contract": "2027 -",
-   "status": "fa",
-   "salary": null,
-   "taxValue": null,
-   "salaryPrevYear": null,
-   "mlbamId": 664034,
-   "salarySource": "none",
-   "war": 1.09,
-   "pa": 496
   },
   {
    "name": "Bryan Abreu",
@@ -187,8 +155,26 @@
    "walkYear": false,
    "mlbamId": 630105,
    "salarySource": "cots",
-   "war": 1.11,
-   "pa": 469
+   "war": 1.07,
+   "pa": 460
+  },
+  {
+   "name": "Jarren Duran",
+   "sheetName": "Duran, Jarren",
+   "pos": "lf-cf",
+   "age": 30,
+   "mls": 4.155,
+   "contract": "A3",
+   "status": "arb",
+   "salary": 11100000,
+   "taxValue": 11100000,
+   "salaryPrevYear": null,
+   "arbYear": 3,
+   "cotsEstimate": 10850000,
+   "mlbamId": 680776,
+   "salarySource": "mlbtr-arb",
+   "war": 0.77,
+   "pa": 308
   },
   {
    "name": "Mason Miller",
@@ -196,15 +182,14 @@
    "pos": "rhp-c",
    "age": 28,
    "mls": 3.166,
-   "contract": "A2",
-   "status": "arb",
-   "salary": 8100000,
-   "taxValue": 8100000,
+   "contract": "6 y/$83M (27-32)",
+   "status": "signed",
+   "salary": 8000000,
+   "taxValue": 13833333,
    "salaryPrevYear": 4000000,
-   "arbYear": 2,
-   "cotsEstimate": 8000000,
+   "walkYear": false,
    "mlbamId": 695243,
-   "salarySource": "mlbtr-arb",
+   "salarySource": "cots",
    "war": 1.84,
    "ip": 68
   },
@@ -222,7 +207,7 @@
    "walkYear": false,
    "mlbamId": 701538,
    "salarySource": "cots",
-   "war": 4.45,
+   "war": 4.44,
    "pa": 631
   },
   {
@@ -262,6 +247,40 @@
    },
    "war": 0.12,
    "ip": 56
+  },
+  {
+   "name": "Shane Bieber",
+   "sheetName": "Bieber, Shane",
+   "pos": "rhp-s",
+   "age": 32,
+   "mls": 8.097,
+   "contract": "1 y/$6M (27)+28 m opt",
+   "status": "signed",
+   "salary": 5000000,
+   "taxValue": 6000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 669456,
+   "salarySource": "cots",
+   "war": 1.82,
+   "ip": 144.6
+  },
+  {
+   "name": "Ty France",
+   "sheetName": "France, Ty",
+   "pos": "1b",
+   "age": 32,
+   "mls": 7.089,
+   "contract": "6 y/$45M (27-32)",
+   "status": "signed",
+   "salary": 5000000,
+   "taxValue": 7500000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 664034,
+   "salarySource": "cots",
+   "war": 1.08,
+   "pa": 496
   },
   {
    "name": "Wandy Peralta",
@@ -315,8 +334,8 @@
    "walkYear": false,
    "mlbamId": 657757,
    "salarySource": "cots",
-   "war": 0.17,
-   "pa": 323
+   "war": 0.15,
+   "pa": 302
   },
   {
    "name": "Freddy Fermin",
@@ -385,8 +404,8 @@
    "cotsEstimate": 1500000,
    "mlbamId": 669134,
    "salarySource": "mlbtr-arb",
-   "war": 1.13,
-   "pa": 296
+   "war": 1.12,
+   "pa": 295
   },
   {
    "name": "Jeremiah Estrada",
@@ -518,7 +537,7 @@
    "mlbamId": 669392,
    "salarySource": "minimum",
    "war": 0.02,
-   "pa": 205
+   "pa": 221
   },
   {
    "name": "Bradgley Rodriguez",
@@ -565,8 +584,8 @@
    "salaryPrevYear": 145989,
    "mlbamId": 687957,
    "salarySource": "minimum",
-   "war": 0.24,
-   "pa": 179
+   "war": 0.23,
+   "pa": 182
   },
   {
    "name": "Jase Bowen",
@@ -601,22 +620,6 @@
    "pa": 19
   },
   {
-   "name": "Gage Workman",
-   "sheetName": "Workman, Gage",
-   "pos": "ss-3b",
-   "age": 27,
-   "mls": 0.086,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 37382,
-   "mlbamId": 669398,
-   "salarySource": "minimum",
-   "war": 0.07,
-   "pa": 46
-  },
-  {
    "name": "Ethan Salas",
    "sheetName": "Salas, Ethan",
    "pos": "c",
@@ -629,8 +632,8 @@
    "salaryPrevYear": 112620,
    "mlbamId": 806956,
    "salarySource": "minimum",
-   "war": 1.3,
-   "pa": 321
+   "war": 1.32,
+   "pa": 325
   },
   {
    "name": "Luis Gutierrez",
@@ -721,12 +724,6 @@
    "note": "2027 buyout"
   },
   {
-   "name": "0- to 3-year players",
-   "salary": 2550000,
-   "taxValue": 2550000,
-   "note": ""
-  },
-  {
    "name": "40-man players in minors",
    "salary": 2800000,
    "taxValue": 2800000,
@@ -738,10 +735,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 263706898,
- "sheetTaxPayroll": 272512347,
- "rowsPayroll": 263706898,
- "rowsTaxPayroll": 272512347,
+ "sheetPayroll": 282006898,
+ "sheetTaxPayroll": 300145680,
+ "rowsPayroll": 282006898,
+ "rowsTaxPayroll": 300145680,
  "minors": [
   {
    "mlbamId": 685716,
@@ -762,6 +759,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 669398,
+   "name": "Gage Workman",
+   "pos": "3b",
+   "age": 27,
+   "war": 0.86,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 676203,
@@ -818,7 +825,7 @@
    "name": "Cal Stevenson",
    "pos": "of",
    "age": 30,
-   "war": 0.63,
+   "war": 0.61,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -828,7 +835,7 @@
    "name": "Enmanuel Pinales",
    "pos": "sp",
    "age": 26,
-   "war": 0.4,
+   "war": 0.41,
    "ip": 200,
    "salary": 780000,
    "debuted": false

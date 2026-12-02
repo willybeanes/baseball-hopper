@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 608070,
    "salarySource": "cots",
-   "war": 3.7,
+   "war": 3.69,
    "pa": 586
   },
   {
@@ -67,7 +67,7 @@
    "cotsEstimate": 11000000,
    "mlbamId": 680757,
    "salarySource": "mlbtr-arb",
-   "war": 2.95,
+   "war": 2.94,
    "pa": 655
   },
   {
@@ -176,7 +176,7 @@
    "cotsEstimate": 3250000,
    "mlbamId": 677587,
    "salarySource": "mlbtr-arb",
-   "war": 2.45,
+   "war": 2.44,
    "pa": 494
   },
   {
@@ -331,7 +331,7 @@
    "salaryPrevYear": 788000,
    "mlbamId": 682657,
    "salarySource": "minimum",
-   "war": 0.89,
+   "war": 0.88,
    "pa": 365
   },
   {
@@ -363,8 +363,8 @@
    "salaryPrevYear": 713586,
    "mlbamId": 682177,
    "salarySource": "minimum",
-   "war": 0.19,
-   "pa": 154
+   "war": 0.2,
+   "pa": 159
   },
   {
    "name": "Kyle Manzardo",
@@ -379,7 +379,7 @@
    "salaryPrevYear": 673513,
    "mlbamId": 700932,
    "salarySource": "minimum",
-   "war": 0.51,
+   "war": 0.5,
    "pa": 318
   },
   {
@@ -475,7 +475,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 800050,
    "salarySource": "minimum",
-   "war": 3.09,
+   "war": 3.08,
    "pa": 512
   },
   {
@@ -491,7 +491,7 @@
    "salaryPrevYear": 638183,
    "mlbamId": 683953,
    "salarySource": "minimum",
-   "war": 2.73,
+   "war": 2.72,
    "pa": 503
   },
   {
@@ -507,7 +507,7 @@
    "salaryPrevYear": 605429,
    "mlbamId": 690984,
    "salarySource": "minimum",
-   "war": 0.5,
+   "war": 0.51,
    "pa": 226
   },
   {
@@ -555,8 +555,8 @@
    "salaryPrevYear": 270475,
    "mlbamId": 694197,
    "salarySource": "minimum",
-   "war": 1.11,
-   "pa": 227
+   "war": 1.12,
+   "pa": 231
   },
   {
    "name": "Daniel Espino",
@@ -587,7 +587,7 @@
    "salaryPrevYear": 197686,
    "mlbamId": 696135,
    "salarySource": "minimum",
-   "war": 0.12,
+   "war": 0.11,
    "pa": 70
   },
   {
@@ -890,7 +890,7 @@
    "name": "Rorik Maltrud",
    "pos": "sp",
    "age": 27,
-   "war": 0.66,
+   "war": 0.67,
    "ip": 200,
    "salary": 780000,
    "debuted": false

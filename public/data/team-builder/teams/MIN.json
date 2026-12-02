@@ -15,7 +15,7 @@
    "walkYear": true,
    "mlbamId": 680777,
    "salarySource": "cots",
-   "war": 2.65,
+   "war": 2.64,
    "pa": 457
   },
   {
@@ -66,7 +66,7 @@
    "walkYear": false,
    "mlbamId": 621439,
    "salarySource": "cots",
-   "war": 2.47,
+   "war": 2.46,
    "pa": 492
   },
   {
@@ -134,7 +134,7 @@
    "walkYear": false,
    "mlbamId": 624641,
    "salarySource": "cots",
-   "war": 1.29,
+   "war": 1.28,
    "pa": 376
   },
   {
@@ -205,7 +205,7 @@
    "cotsEstimate": 3750000,
    "mlbamId": 665019,
    "salarySource": "mlbtr-arb",
-   "war": 1.27,
+   "war": 1.26,
    "pa": 512
   },
   {
@@ -222,8 +222,8 @@
    "walkYear": false,
    "mlbamId": 663485,
    "salarySource": "cots",
-   "war": 0.04,
-   "ip": 42
+   "war": 0.03,
+   "ip": 33
   },
   {
    "name": "Tommy Nance",
@@ -239,8 +239,8 @@
    "walkYear": false,
    "mlbamId": 667297,
    "salarySource": "cots",
-   "war": 0.31,
-   "ip": 50
+   "war": 0.26,
+   "ip": 42
   },
   {
    "name": "Ryan Fitzgerald",
@@ -271,8 +271,8 @@
    "salaryPrevYear": null,
    "mlbamId": 676272,
    "salarySource": "minimum",
-   "war": 0.14,
-   "ip": 33
+   "war": 0.12,
+   "ip": 28
   },
   {
    "name": "Kody Funderburk",
@@ -287,8 +287,8 @@
    "salaryPrevYear": 681445,
    "mlbamId": 681892,
    "salarySource": "minimum",
-   "war": 0.23,
-   "ip": 56
+   "war": 0.21,
+   "ip": 50
   },
   {
    "name": "Brooks Lee",
@@ -335,7 +335,7 @@
    "salaryPrevYear": 790650,
    "mlbamId": 668885,
    "salarySource": "minimum",
-   "war": 0.73,
+   "war": 0.72,
    "pa": 313
   },
   {
@@ -351,7 +351,7 @@
    "salaryPrevYear": 788200,
    "mlbamId": 807712,
    "salarySource": "minimum",
-   "war": 3.31,
+   "war": 3.3,
    "pa": 558
   },
   {
@@ -367,7 +367,7 @@
    "salaryPrevYear": 678277,
    "mlbamId": 668952,
    "salarySource": "minimum",
-   "war": 0.42,
+   "war": 0.41,
    "pa": 221
   },
   {
@@ -383,8 +383,8 @@
    "salaryPrevYear": 640880,
    "mlbamId": 805673,
    "salarySource": "minimum",
-   "war": 0.61,
-   "ip": 54
+   "war": 0.55,
+   "ip": 48
   },
   {
    "name": "Yoendrys Gómez",
@@ -416,7 +416,7 @@
    "mlbamId": 701519,
    "salarySource": "minimum",
    "war": 0.02,
-   "ip": 40
+   "ip": 38
   },
   {
    "name": "Mick Abel",
@@ -431,8 +431,8 @@
    "salaryPrevYear": 782500,
    "mlbamId": 690953,
    "salarySource": "minimum",
-   "war": 0.37,
-   "ip": 40.1
+   "war": 0.33,
+   "ip": 36.1
   },
   {
    "name": "Alan Roden",
@@ -463,8 +463,8 @@
    "salaryPrevYear": 714874,
    "mlbamId": 702193,
    "salarySource": "minimum",
-   "war": 0.42,
-   "ip": 67
+   "war": 0.41,
+   "ip": 66
   },
   {
    "name": "Connor Prielipp",
@@ -479,8 +479,8 @@
    "salaryPrevYear": 672732,
    "mlbamId": 687570,
    "salarySource": "minimum",
-   "war": 1.58,
-   "ip": 110.1
+   "war": 1.52,
+   "ip": 105.1
   },
   {
    "name": "Mike Paredes",
@@ -511,8 +511,8 @@
    "salaryPrevYear": 347096,
    "mlbamId": 696070,
    "salarySource": "minimum",
-   "war": 0.46,
-   "ip": 45.7
+   "war": 0.43,
+   "ip": 41.7
   },
   {
    "name": "Kaelen Culpepper",
@@ -527,7 +527,7 @@
    "salaryPrevYear": 216899,
    "mlbamId": 701785,
    "salarySource": "minimum",
-   "war": 2.62,
+   "war": 2.61,
    "pa": 490
   },
   {
@@ -575,8 +575,8 @@
    "salaryPrevYear": 98655,
    "mlbamId": 805346,
    "salarySource": "minimum",
-   "war": 0.21,
-   "pa": 125
+   "war": 0.22,
+   "pa": 128
   },
   {
    "name": "Gabriel Gonzalez",
@@ -607,7 +607,7 @@
    "salaryPrevYear": 241121,
    "mlbamId": 691181,
    "salarySource": "minimum",
-   "war": 0.73,
+   "war": 0.72,
    "pa": 231
   },
   {
@@ -767,11 +767,21 @@
    "debuted": false
   },
   {
+   "mlbamId": 801594,
+   "name": "Ryan Gallagher",
+   "pos": "sp",
+   "age": 24,
+   "war": 0.86,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 696160,
    "name": "Jake Rucker",
    "pos": "2b",
    "age": 27,
-   "war": 0.76,
+   "war": 0.77,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -897,16 +907,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 806992,
-   "name": "Enrique Jimenez",
-   "pos": "c",
-   "age": 21,
-   "war": 0.17,
-   "pa": 450,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 699980,
    "name": "Preston Johnson",
    "pos": "sp",
@@ -917,12 +917,12 @@
    "debuted": false
   },
   {
-   "mlbamId": 801594,
-   "name": "Ryan Gallagher",
-   "pos": "rp",
-   "age": 24,
-   "war": 0.13,
-   "ip": 65,
+   "mlbamId": 806992,
+   "name": "Enrique Jimenez",
+   "pos": "c",
+   "age": 21,
+   "war": 0.15,
+   "pa": 450,
    "salary": 780000,
    "debuted": false
   },

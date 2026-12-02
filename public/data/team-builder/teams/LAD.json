@@ -32,8 +32,8 @@
    "walkYear": false,
    "mlbamId": 607192,
    "salarySource": "cots",
-   "war": 3.19,
-   "ip": 139.9
+   "war": 3.12,
+   "ip": 137
   },
   {
    "name": "Yoshinobu Yamamoto",
@@ -66,9 +66,9 @@
    "walkYear": false,
    "mlbamId": 660271,
    "salarySource": "cots",
-   "war": 6.47,
+   "war": 6.01,
    "pa": 659,
-   "ip": 89.5
+   "ip": 71.6
   },
   {
    "name": "Blake Snell",
@@ -101,7 +101,7 @@
    "walkYear": false,
    "mlbamId": 605141,
    "salarySource": "cots",
-   "war": 4.09,
+   "war": 4.08,
    "pa": 589
   },
   {
@@ -118,7 +118,7 @@
    "walkYear": true,
    "mlbamId": 518692,
    "salarySource": "cots",
-   "war": 2.01,
+   "war": 2,
    "pa": 587
   },
   {
@@ -153,7 +153,7 @@
    "mlbamId": 606192,
    "salarySource": "cots",
    "war": 0.46,
-   "pa": 300
+   "pa": 302
   },
   {
    "name": "Tanner Scott",
@@ -186,8 +186,8 @@
    "walkYear": false,
    "mlbamId": 669257,
    "salarySource": "cots",
-   "war": 2.5,
-   "pa": 396
+   "war": 2.48,
+   "pa": 394
   },
   {
    "name": "Tommy Edman",
@@ -256,8 +256,8 @@
    "cotsEstimate": 4850000,
    "mlbamId": 668904,
    "salarySource": "mlbtr-arb",
-   "war": 0.98,
-   "pa": 321
+   "war": 0.99,
+   "pa": 327
   },
   {
    "name": "Hyeseong Kim",
@@ -273,7 +273,7 @@
    "walkYear": false,
    "mlbamId": 808975,
    "salarySource": "cots",
-   "war": 0.04,
+   "war": 0.03,
    "pa": 71
   },
   {
@@ -291,8 +291,8 @@
    "cotsEstimate": 2425000,
    "mlbamId": 686218,
    "salarySource": "mlbtr-arb",
-   "war": 2.35,
-   "ip": 133.7
+   "war": 1.82,
+   "ip": 104.5
   },
   {
    "name": "Alex Call",
@@ -344,8 +344,8 @@
    "cotsEstimate": 1010000,
    "mlbamId": 694813,
    "salarySource": "mlbtr-arb",
-   "war": 0.59,
-   "ip": 55.6
+   "war": 0.34,
+   "ip": 34.2
   },
   {
    "name": "Kyle Hurt",
@@ -360,8 +360,8 @@
    "salaryPrevYear": 649225,
    "mlbamId": 669165,
    "salarySource": "minimum",
-   "war": 0.38,
-   "ip": 40
+   "war": 0.36,
+   "ip": 38
   },
   {
    "name": "Ben Casparius",
@@ -408,8 +408,8 @@
    "salaryPrevYear": 800000,
    "mlbamId": 808963,
    "salarySource": "minimum",
-   "war": 2.04,
-   "ip": 132.2
+   "war": 2.06,
+   "ip": 135.4
   },
   {
    "name": "Edgardo Henriquez",
@@ -440,8 +440,8 @@
    "salaryPrevYear": 790000,
    "mlbamId": 680736,
    "salarySource": "minimum",
-   "war": 0.94,
-   "ip": 82.4
+   "war": 0.69,
+   "ip": 62.6
   },
   {
    "name": "Dalton Rushing",
@@ -504,8 +504,8 @@
    "salaryPrevYear": 790000,
    "mlbamId": 694361,
    "salarySource": "minimum",
-   "war": 0.29,
-   "ip": 44
+   "war": 0.3,
+   "ip": 46
   },
   {
    "name": "Landon Knack",
@@ -520,8 +520,8 @@
    "salaryPrevYear": 552795,
    "mlbamId": 689017,
    "salarySource": "minimum",
-   "war": 0.11,
-   "ip": 41
+   "war": 0.06,
+   "ip": 28
   },
   {
    "name": "Alex Freeland",
@@ -536,7 +536,7 @@
    "salaryPrevYear": 593240,
    "mlbamId": 690976,
    "salarySource": "minimum",
-   "war": 0.36,
+   "war": 0.35,
    "pa": 129
   },
   {
@@ -552,8 +552,8 @@
    "salaryPrevYear": 217878,
    "mlbamId": 801434,
    "salarySource": "minimum",
-   "war": 0.06,
-   "ip": 24
+   "war": 0.05,
+   "ip": 22
   },
   {
    "name": "Eliezer Alfonzo",
@@ -588,22 +588,6 @@
    "pa": 366
   },
   {
-   "name": "Ronan Kopp",
-   "sheetName": "Kopp, Ronan",
-   "pos": "lhp",
-   "age": 24,
-   "mls": 0,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 63600,
-   "mlbamId": 691947,
-   "salarySource": "minimum",
-   "war": -0.05,
-   "ip": 18
-  },
-  {
    "name": "Christian Zazueta",
    "sheetName": "",
    "pos": "rhp-s",
@@ -617,8 +601,8 @@
    "mlbamId": 800537,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.17,
-   "ip": 18.5
+   "war": 0.09,
+   "ip": 9.2
   },
   {
    "name": "Adam Serwinowski",
@@ -669,7 +653,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0,
-   "ip": 10
+   "ip": 6
   }
  ],
  "deadMoney": [
@@ -882,6 +866,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 814527,
+   "name": "Patrick Copen",
+   "pos": "sp",
+   "age": 25,
+   "war": 0.68,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 804942,
    "name": "Cam Leiter",
    "pos": "sp",
@@ -1020,16 +1014,6 @@
    "ip": 65,
    "salary": 780000,
    "debuted": true
-  },
-  {
-   "mlbamId": 814527,
-   "name": "Patrick Copen",
-   "pos": "rp",
-   "age": 25,
-   "war": 0.02,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": false
   },
   {
    "mlbamId": 695771,

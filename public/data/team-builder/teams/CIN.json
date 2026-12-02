@@ -32,8 +32,8 @@
    "walkYear": false,
    "mlbamId": 663647,
    "salarySource": "cots",
-   "war": 0.34,
-   "pa": 243
+   "war": 0.33,
+   "pa": 236
   },
   {
    "name": "Elly De La Cruz",
@@ -50,7 +50,7 @@
    "cotsEstimate": 7200000,
    "mlbamId": 682829,
    "salarySource": "mlbtr-arb",
-   "war": 5.59,
+   "war": 5.58,
    "pa": 636
   },
   {
@@ -103,8 +103,8 @@
    "cotsEstimate": 5250000,
    "mlbamId": 668715,
    "salarySource": "mlbtr-arb",
-   "war": 0.42,
-   "pa": 447
+   "war": 0.45,
+   "pa": 451
   },
   {
    "name": "Andrew Abbott",
@@ -140,7 +140,7 @@
    "mlbamId": 668709,
    "salarySource": "mlbtr-arb",
    "war": 1.34,
-   "pa": 495
+   "pa": 493
   },
   {
    "name": "Matt McLain",
@@ -157,7 +157,7 @@
    "cotsEstimate": 3250000,
    "mlbamId": 680574,
    "salarySource": "mlbtr-arb",
-   "war": 1.29,
+   "war": 1.28,
    "pa": 491
   },
   {
@@ -211,7 +211,7 @@
    "mlbamId": 663574,
    "salarySource": "mlbtr-arb",
    "war": -0.07,
-   "ip": 48
+   "ip": 46
   },
   {
    "name": "Tejay Antone",
@@ -263,8 +263,8 @@
    "walkYear": false,
    "mlbamId": 665828,
    "salarySource": "cots",
-   "war": 0.21,
-   "pa": 268
+   "war": 0.19,
+   "pa": 243
   },
   {
    "name": "Dane Myers",
@@ -281,7 +281,7 @@
    "cotsEstimate": 1000000,
    "mlbamId": 667472,
    "salarySource": "mlbtr-arb",
-   "war": 0.59,
+   "war": 0.58,
    "pa": 323
   },
   {
@@ -297,8 +297,8 @@
    "salaryPrevYear": 577649,
    "mlbamId": 682622,
    "salarySource": "minimum",
-   "war": 0.17,
-   "pa": 152
+   "war": 0.16,
+   "pa": 149
   },
   {
    "name": "Rhett Lowder",
@@ -329,8 +329,8 @@
    "salaryPrevYear": 34225,
    "mlbamId": 686730,
    "salarySource": "minimum",
-   "war": 0.1,
-   "ip": 35
+   "war": 0.08,
+   "ip": 28
   },
   {
    "name": "Blake Dunn",
@@ -361,24 +361,8 @@
    "salaryPrevYear": 781500,
    "mlbamId": 701398,
    "salarySource": "minimum",
-   "war": 2.3,
+   "war": 2.29,
    "pa": 582
-  },
-  {
-   "name": "Paxton Schultz",
-   "sheetName": "Schultz, Paxton",
-   "pos": "rhp",
-   "age": 29,
-   "mls": 0.165,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 687606,
-   "salarySource": "minimum",
-   "war": 0.02,
-   "ip": 14
   },
   {
    "name": "Connor Phillips",
@@ -393,8 +377,8 @@
    "salaryPrevYear": 372444,
    "mlbamId": 683175,
    "salarySource": "minimum",
-   "war": -0.1,
-   "ip": 42
+   "war": -0.09,
+   "ip": 38
   },
   {
    "name": "Luis Mey",
@@ -425,8 +409,8 @@
    "salaryPrevYear": 396257,
    "mlbamId": 670062,
    "salarySource": "minimum",
-   "war": 0.28,
-   "ip": 46
+   "war": 0.25,
+   "ip": 42
   },
   {
    "name": "Will Banfield",
@@ -457,8 +441,8 @@
    "salaryPrevYear": 256284,
    "mlbamId": 687209,
    "salarySource": "minimum",
-   "war": 0.08,
-   "ip": 24
+   "war": 0.07,
+   "ip": 22
   },
   {
    "name": "Edwin Arroyo",
@@ -473,8 +457,8 @@
    "salaryPrevYear": 331771,
    "mlbamId": 695490,
    "salarySource": "minimum",
-   "war": 0.22,
-   "pa": 120
+   "war": 0.21,
+   "pa": 116
   },
   {
    "name": "Chase Petty",
@@ -490,7 +474,7 @@
    "mlbamId": 695534,
    "salarySource": "minimum",
    "war": 0.15,
-   "ip": 63.8
+   "ip": 60.8
   },
   {
    "name": "Héctor Rodríguez",
@@ -506,7 +490,7 @@
    "mlbamId": 699302,
    "salarySource": "minimum",
    "war": 0.82,
-   "pa": 385
+   "pa": 383
   },
   {
    "name": "Juan Brito",
@@ -521,8 +505,8 @@
    "salaryPrevYear": 150697,
    "mlbamId": 682877,
    "salarySource": "minimum",
-   "war": 0.15,
-   "pa": 246
+   "war": 0.13,
+   "pa": 232
   },
   {
    "name": "Jose Franco",
@@ -538,7 +522,7 @@
    "mlbamId": 683742,
    "salarySource": "minimum",
    "war": 0.06,
-   "ip": 27.2
+   "ip": 25.2
   },
   {
    "name": "Zach McCambley",
@@ -553,8 +537,8 @@
    "salaryPrevYear": 170387,
    "mlbamId": 685112,
    "salarySource": "minimum",
-   "war": 0.04,
-   "ip": 38
+   "war": 0.03,
+   "ip": 33
   },
   {
    "name": "Carlos Jorge",
@@ -570,7 +554,7 @@
    "mlbamId": 699115,
    "salarySource": "minimum",
    "war": 0.37,
-   "pa": 308
+   "pa": 303
   },
   {
    "name": "Duncan Davitt",
@@ -589,22 +573,6 @@
    "ip": 26.5
   },
   {
-   "name": "Chase Solesky",
-   "sheetName": "Solesky, Chase",
-   "pos": "rhp",
-   "age": 29,
-   "mls": 0.005,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 17686,
-   "mlbamId": 686678,
-   "salarySource": "minimum",
-   "war": 0.1,
-   "ip": 17.2
-  },
-  {
    "name": "Carter Graham",
    "sheetName": "Graham, Carter",
    "pos": "1b",
@@ -617,7 +585,7 @@
    "salaryPrevYear": null,
    "mlbamId": 807728,
    "salarySource": "minimum",
-   "war": -0.03,
+   "war": -0.04,
    "pa": 51
   },
   {
@@ -636,8 +604,8 @@
    "mlbamId": 642121,
    "salarySource": "mlbtr-arb",
    "corrected": "RosterResource: moved from TB",
-   "war": 0.14,
-   "ip": 44
+   "war": 0.18,
+   "ip": 49
   }
  ],
  "deadMoney": [

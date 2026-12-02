@@ -66,8 +66,8 @@
    "walkYear": false,
    "mlbamId": 607043,
    "salarySource": "cots",
-   "war": 1.86,
-   "pa": 630
+   "war": 1.85,
+   "pa": 631
   },
   {
    "name": "Shota Imanaga",
@@ -118,7 +118,7 @@
    "walkYear": false,
    "mlbamId": 643376,
    "salarySource": "cots",
-   "war": 0.68,
+   "war": 0.67,
    "pa": 292
   },
   {
@@ -136,7 +136,7 @@
    "cotsEstimate": 6500000,
    "mlbamId": 669394,
    "salarySource": "mlbtr-arb",
-   "war": 1.24,
+   "war": 1.23,
    "pa": 542
   },
   {
@@ -172,8 +172,8 @@
    "cotsEstimate": 3875000,
    "mlbamId": 694671,
    "salarySource": "mlbtr-arb",
-   "war": 3.52,
-   "pa": 588
+   "war": 3.51,
+   "pa": 589
   },
   {
    "name": "Ezequiel Duran",
@@ -207,7 +207,7 @@
    "walkYear": true,
    "mlbamId": 656775,
    "salarySource": "cots",
-   "war": 1.13,
+   "war": 1.12,
    "pa": 313
   },
   {
@@ -258,8 +258,8 @@
    "salaryPrevYear": null,
    "mlbamId": 670042,
    "salarySource": "mlbtr-arb",
-   "war": 0.45,
-   "pa": 312
+   "war": 0.42,
+   "pa": 292
   },
   {
    "name": "Evan Carter",
@@ -408,7 +408,7 @@
    "salaryPrevYear": 517339,
    "mlbamId": 696030,
    "salarySource": "minimum",
-   "war": 0.46,
+   "war": 0.45,
    "pa": 169
   },
   {
@@ -520,7 +520,7 @@
    "salaryPrevYear": 271338,
    "mlbamId": 695508,
    "salarySource": "minimum",
-   "war": 0.37,
+   "war": 0.36,
    "pa": 113
   },
   {
@@ -568,8 +568,8 @@
    "salaryPrevYear": 109572,
    "mlbamId": 692437,
    "salarySource": "minimum",
-   "war": 0.18,
-   "ip": 17.2
+   "war": 0.11,
+   "ip": 9.2
   },
   {
    "name": "Emiliano Teodo",
@@ -666,7 +666,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0,
-   "ip": 14
+   "ip": 8
   }
  ],
  "deadMoney": [
@@ -861,7 +861,7 @@
    "name": "Austin Bergner",
    "pos": "sp",
    "age": 30,
-   "war": 0.47,
+   "war": 0.46,
    "ip": 200,
    "salary": 780000,
    "debuted": false

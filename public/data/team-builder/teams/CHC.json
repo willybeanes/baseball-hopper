@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 608324,
    "salarySource": "cots",
-   "war": 3.37,
+   "war": 3.36,
    "pa": 606
   },
   {
@@ -49,7 +49,7 @@
    "walkYear": false,
    "mlbamId": 663538,
    "salarySource": "cots",
-   "war": 2.98,
+   "war": 2.97,
    "pa": 593
   },
   {
@@ -80,8 +80,10 @@
    "salary": 780000,
    "taxValue": 780000,
    "salaryPrevYear": null,
+   "mlbamId": 808955,
    "salarySource": "minimum",
-   "war": null
+   "war": 1.71,
+   "ip": 147.7
   },
   {
    "name": "Trevor Rogers",
@@ -185,7 +187,7 @@
    "cotsEstimate": 4860000,
    "mlbamId": 683737,
    "salarySource": "mlbtr-arb",
-   "war": 2.05,
+   "war": 2.04,
    "pa": 605
   },
   {
@@ -291,7 +293,7 @@
    "cotsEstimate": 1808500,
    "mlbamId": 665804,
    "salarySource": "mlbtr-arb",
-   "war": 1.43,
+   "war": 1.42,
    "pa": 335
   },
   {
@@ -426,7 +428,7 @@
    "salaryPrevYear": 804500,
    "mlbamId": 807713,
    "salarySource": "minimum",
-   "war": 1.39,
+   "war": 1.38,
    "pa": 392
   },
   {
@@ -542,22 +544,6 @@
    "pa": 430
   },
   {
-   "name": "Justin Dean",
-   "sheetName": "Dean, Justin",
-   "pos": "cf",
-   "age": 30,
-   "mls": 0.098,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 284215,
-   "mlbamId": 681909,
-   "salarySource": "minimum",
-   "war": -0.07,
-   "pa": 42
-  },
-  {
    "name": "Kevin Alcántara",
    "sheetName": "Alcántara, Kevin",
    "pos": "of",
@@ -635,7 +621,7 @@
    "mlbamId": 701649,
    "salarySource": "minimum",
    "war": 0.11,
-   "pa": 97
+   "pa": 100
   },
   {
    "name": "Braxton Roxby",

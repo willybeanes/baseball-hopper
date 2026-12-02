@@ -49,8 +49,8 @@
    "walkYear": true,
    "mlbamId": 571927,
    "salarySource": "cots",
-   "war": 0.38,
-   "ip": 68
+   "war": 0.29,
+   "ip": 54.7
   },
   {
    "name": "Shane McClanahan",
@@ -67,8 +67,8 @@
    "cotsEstimate": 6750000,
    "mlbamId": 663556,
    "salarySource": "mlbtr-arb",
-   "war": 2.28,
-   "ip": 152.3
+   "war": 2.1,
+   "ip": 140.1
   },
   {
    "name": "Griffin Jax",
@@ -85,8 +85,8 @@
    "cotsEstimate": 6000000,
    "mlbamId": 643377,
    "salarySource": "mlbtr-arb",
-   "war": 2.52,
-   "ip": 149.9
+   "war": 2.46,
+   "ip": 147.8
   },
   {
    "name": "Jonathan Aranda",
@@ -103,7 +103,7 @@
    "cotsEstimate": 3900000,
    "mlbamId": 666018,
    "salarySource": "mlbtr-arb",
-   "war": 2.1,
+   "war": 2.09,
    "pa": 613
   },
   {
@@ -192,8 +192,8 @@
    "cotsEstimate": 3025000,
    "mlbamId": 686752,
    "salarySource": "mlbtr-arb",
-   "war": 1.77,
-   "ip": 144
+   "war": 1.66,
+   "ip": 135
   },
   {
    "name": "Richie Palacios",
@@ -210,7 +210,7 @@
    "cotsEstimate": 2075000,
    "mlbamId": 680700,
    "salarySource": "mlbtr-arb",
-   "war": 1.1,
+   "war": 1.09,
    "pa": 353
   },
   {
@@ -246,7 +246,7 @@
    "cotsEstimate": 2000000,
    "mlbamId": 676356,
    "salarySource": "mlbtr-arb",
-   "war": 1.09,
+   "war": 1.08,
    "pa": 440
   },
   {
@@ -264,8 +264,8 @@
    "cotsEstimate": 1525000,
    "mlbamId": 670955,
    "salarySource": "mlbtr-arb",
-   "war": 0.2,
-   "ip": 28
+   "war": 0.24,
+   "ip": 33
   },
   {
    "name": "Manuel Rodríguez",
@@ -298,8 +298,8 @@
    "salaryPrevYear": null,
    "mlbamId": 669261,
    "salarySource": "minimum",
-   "war": 0.26,
-   "pa": 159
+   "war": 0.27,
+   "pa": 161
   },
   {
    "name": "Casey Legumina",
@@ -314,8 +314,8 @@
    "salaryPrevYear": 657286,
    "mlbamId": 668984,
    "salarySource": "minimum",
-   "war": -0.06,
-   "ip": 40
+   "war": -0.05,
+   "ip": 30
   },
   {
    "name": "Junior Caminero",
@@ -330,7 +330,7 @@
    "salaryPrevYear": 794800,
    "mlbamId": 691406,
    "salarySource": "minimum",
-   "war": 5.84,
+   "war": 5.83,
    "pa": 647
   },
   {
@@ -346,8 +346,8 @@
    "salaryPrevYear": 372795,
    "mlbamId": 669438,
    "salarySource": "minimum",
-   "war": 0.38,
-   "ip": 58.1
+   "war": 0.07,
+   "ip": 12
   },
   {
    "name": "Cam Booser",
@@ -362,8 +362,8 @@
    "salaryPrevYear": 607338,
    "mlbamId": 592155,
    "salarySource": "minimum",
-   "war": 0.44,
-   "ip": 58
+   "war": 0.43,
+   "ip": 57
   },
   {
    "name": "Liam Hicks",
@@ -410,7 +410,7 @@
    "salaryPrevYear": 785100,
    "mlbamId": 802415,
    "salarySource": "minimum",
-   "war": 1.51,
+   "war": 1.5,
    "pa": 492
   },
   {
@@ -426,7 +426,7 @@
    "salaryPrevYear": 785700,
    "mlbamId": 810938,
    "salarySource": "minimum",
-   "war": 0.67,
+   "war": 0.66,
    "pa": 256
   },
   {
@@ -442,8 +442,8 @@
    "salaryPrevYear": 783800,
    "mlbamId": 693855,
    "salarySource": "minimum",
-   "war": 1.85,
-   "ip": 140.8
+   "war": 1.6,
+   "ip": 124.8
   },
   {
    "name": "Ryan Vilade",
@@ -474,8 +474,8 @@
    "salaryPrevYear": 365259,
    "mlbamId": 671212,
    "salarySource": "minimum",
-   "war": 0.25,
-   "ip": 18.9
+   "war": 0.12,
+   "ip": 8.9
   },
   {
    "name": "Victor Jr. Mesa",
@@ -490,7 +490,7 @@
    "salaryPrevYear": 570514,
    "mlbamId": 683748,
    "salarySource": "minimum",
-   "war": 1.54,
+   "war": 1.53,
    "pa": 462
   },
   {
@@ -554,8 +554,8 @@
    "salaryPrevYear": 140220,
    "mlbamId": 702047,
    "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 20
+   "war": 0.02,
+   "ip": 16
   },
   {
    "name": "Ty Johnson",
@@ -570,8 +570,8 @@
    "salaryPrevYear": 92445,
    "mlbamId": 694494,
    "salarySource": "minimum",
-   "war": 0.86,
-   "ip": 80.4
+   "war": 0.36,
+   "ip": 36.5
   },
   {
    "name": "Brody Hopkins",
@@ -586,8 +586,8 @@
    "salaryPrevYear": 66738,
    "mlbamId": 811315,
    "salarySource": "minimum",
-   "war": 0.13,
-   "ip": 42.2
+   "war": 0.06,
+   "ip": 24
   },
   {
    "name": "Alexander Alberto",
@@ -602,8 +602,8 @@
    "salaryPrevYear": null,
    "mlbamId": 693739,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 16
+   "war": 0.02,
+   "ip": 6
   },
   {
    "name": "Jadher Areinamo",
@@ -912,7 +912,7 @@
    "name": "Connor Hujsak",
    "pos": "of",
    "age": 25,
-   "war": 0.24,
+   "war": 0.23,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -928,22 +928,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 807083,
-   "name": "Nathan Flewelling",
-   "pos": "c",
-   "age": 20,
-   "war": 0.18,
-   "pa": 450,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 801643,
    "name": "Owen Wild",
    "pos": "rp",
    "age": 24,
    "war": 0.17,
    "ip": 65,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 807083,
+   "name": "Nathan Flewelling",
+   "pos": "c",
+   "age": 20,
+   "war": 0.16,
+   "pa": 450,
    "salary": 780000,
    "debuted": false
   },

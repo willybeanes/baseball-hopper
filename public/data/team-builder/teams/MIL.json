@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 592885,
    "salarySource": "cots",
-   "war": 0.47,
+   "war": 0.46,
    "pa": 444
   },
   {
@@ -32,7 +32,7 @@
    "walkYear": true,
    "mlbamId": 661388,
    "salarySource": "cots",
-   "war": 4.21,
+   "war": 4.2,
    "pa": 569
   },
   {
@@ -50,7 +50,7 @@
    "cotsEstimate": 11750000,
    "mlbamId": 668930,
    "salarySource": "mlbtr-arb",
-   "war": 3.38,
+   "war": 3.37,
    "pa": 620
   },
   {
@@ -68,7 +68,7 @@
    "cotsEstimate": 9250000,
    "mlbamId": 683734,
    "salarySource": "mlbtr-arb",
-   "war": 0.91,
+   "war": 0.9,
    "pa": 482
   },
   {
@@ -85,7 +85,7 @@
    "walkYear": false,
    "mlbamId": 694192,
    "salarySource": "cots",
-   "war": 3.9,
+   "war": 3.89,
    "pa": 648
   },
   {
@@ -154,7 +154,7 @@
    "walkYear": false,
    "mlbamId": 806198,
    "salarySource": "cots",
-   "war": 2.37,
+   "war": 2.36,
    "pa": 498
   },
   {
@@ -172,7 +172,7 @@
    "cotsEstimate": 3000000,
    "mlbamId": 669003,
    "salarySource": "mlbtr-arb",
-   "war": 2.15,
+   "war": 2.14,
    "pa": 487
   },
   {
@@ -206,7 +206,7 @@
    "walkYear": false,
    "mlbamId": 800325,
    "salarySource": "cots",
-   "war": 0.74,
+   "war": 0.73,
    "pa": 315
   },
   {
@@ -224,7 +224,7 @@
    "cotsEstimate": 1850000,
    "mlbamId": 686217,
    "salarySource": "mlbtr-arb",
-   "war": 1.01,
+   "war": 1,
    "pa": 382
   },
   {
@@ -410,7 +410,7 @@
    "salaryPrevYear": 653303,
    "mlbamId": 663604,
    "salarySource": "minimum",
-   "war": -0.02,
+   "war": -0.03,
    "pa": 76
   },
   {
@@ -542,22 +542,6 @@
    "ip": 30
   },
   {
-   "name": "Garrett Stallings",
-   "sheetName": "Stallings, Garrett",
-   "pos": "rhp",
-   "age": 29,
-   "mls": 0.037,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 122554,
-   "mlbamId": 668831,
-   "salarySource": "minimum",
-   "war": 0,
-   "ip": 10
-  },
-  {
    "name": "Jeferson Quero",
    "sheetName": "Quero, Jeferson",
    "pos": "c",
@@ -570,8 +554,8 @@
    "salaryPrevYear": 75093,
    "mlbamId": 691620,
    "salarySource": "minimum",
-   "war": 0.18,
-   "pa": 61
+   "war": 0.19,
+   "pa": 64
   },
   {
    "name": "Matthew Wood",
@@ -621,7 +605,7 @@
    "mlbamId": 802506,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.04,
+   "war": 0.05,
    "pa": 47
   },
   {
@@ -873,7 +857,7 @@
    "name": "Braden Shewmake",
    "pos": "ss-3b-2b",
    "age": 29,
-   "war": 0.41,
+   "war": 0.4,
    "pa": 600,
    "salary": 780000,
    "debuted": true

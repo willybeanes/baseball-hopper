@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 665742,
    "salarySource": "cots",
-   "war": 4.9,
+   "war": 4.89,
    "pa": 626
   },
   {
@@ -36,7 +36,7 @@
     "type": "opt-out",
     "buyout": 5000000
    },
-   "war": 3.19,
+   "war": 3.18,
    "pa": 616
   },
   {
@@ -70,7 +70,7 @@
    "walkYear": false,
    "mlbamId": 543760,
    "salarySource": "cots",
-   "war": 1.03,
+   "war": 1.02,
    "pa": 380
   },
   {
@@ -104,8 +104,8 @@
    "walkYear": true,
    "mlbamId": 640455,
    "salarySource": "cots",
-   "war": 1.07,
-   "ip": 112.3
+   "war": 1,
+   "ip": 106.3
   },
   {
    "name": "Kodai Senga",
@@ -121,8 +121,8 @@
    "walkYear": true,
    "mlbamId": 673540,
    "salarySource": "cots",
-   "war": 1.09,
-   "ip": 109.2
+   "war": 1.01,
+   "ip": 103.5
   },
   {
    "name": "Devin Williams",
@@ -209,7 +209,7 @@
    "cotsEstimate": 2250000,
    "mlbamId": 683146,
    "salarySource": "mlbtr-arb",
-   "war": 0.93,
+   "war": 0.92,
    "pa": 372
   },
   {
@@ -227,7 +227,7 @@
    "mlbamId": 672335,
    "salarySource": "cots",
    "war": 0.22,
-   "ip": 43
+   "ip": 42
   },
   {
    "name": "Mark Vientos",
@@ -266,23 +266,6 @@
    "ip": 40
   },
   {
-   "name": "Austin Warren",
-   "sheetName": "Warren, Austin",
-   "pos": "rhp",
-   "age": 31,
-   "mls": 3.137,
-   "contract": "1 y (27)",
-   "status": "signed",
-   "salary": 1100000,
-   "taxValue": 1100000,
-   "salaryPrevYear": 724128,
-   "walkYear": false,
-   "mlbamId": 681810,
-   "salarySource": "cots",
-   "war": 0.08,
-   "ip": 24
-  },
-  {
    "name": "Dedniel Núñez",
    "sheetName": "Núñez, Dedniel",
    "pos": "rhp",
@@ -314,7 +297,7 @@
    "mlbamId": 650960,
    "salarySource": "minimum",
    "war": 0.15,
-   "ip": 35
+   "ip": 36
   },
   {
    "name": "Ronny Mauricio",
@@ -345,8 +328,8 @@
    "salaryPrevYear": 718045,
    "mlbamId": 681035,
    "salarySource": "minimum",
-   "war": 2.28,
-   "ip": 142.1
+   "war": 2.43,
+   "ip": 151
   },
   {
    "name": "Tobias Myers",
@@ -361,8 +344,8 @@
    "salaryPrevYear": 536358,
    "mlbamId": 668964,
    "salarySource": "minimum",
-   "war": 0.25,
-   "ip": 53
+   "war": 0.23,
+   "ip": 50
   },
   {
    "name": "Jared Young",
@@ -377,7 +360,7 @@
    "salaryPrevYear": 1150000,
    "mlbamId": 676724,
    "salarySource": "minimum",
-   "war": 0.9,
+   "war": 0.89,
    "pa": 378
   },
   {
@@ -393,8 +376,8 @@
    "salaryPrevYear": null,
    "mlbamId": 681402,
    "salarySource": "minimum",
-   "war": 0,
-   "ip": 1
+   "war": 0.01,
+   "ip": 8
   },
   {
    "name": "Pierson Ohl",
@@ -425,8 +408,8 @@
    "salaryPrevYear": 229412,
    "mlbamId": 681320,
    "salarySource": "minimum",
-   "war": 0.74,
-   "ip": 59
+   "war": 0.71,
+   "ip": 57
   },
   {
    "name": "Nolan McLean",
@@ -473,7 +456,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 701807,
    "salarySource": "minimum",
-   "war": 2.71,
+   "war": 2.7,
    "pa": 583
   },
   {
@@ -489,8 +472,8 @@
    "salaryPrevYear": 579787,
    "mlbamId": 805999,
    "salarySource": "minimum",
-   "war": 2.46,
-   "pa": 527
+   "war": 2.54,
+   "pa": 547
   },
   {
    "name": "Zach Thornton",
@@ -537,8 +520,8 @@
    "salaryPrevYear": 528617,
    "mlbamId": 702752,
    "salarySource": "minimum",
-   "war": 0.07,
-   "ip": 18
+   "war": 0.06,
+   "ip": 14
   },
   {
    "name": "Jefry Yan",
@@ -553,8 +536,8 @@
    "salaryPrevYear": 213436,
    "mlbamId": 642376,
    "salarySource": "minimum",
-   "war": 0.11,
-   "ip": 15
+   "war": 0.07,
+   "ip": 10
   },
   {
    "name": "Nick Morabito",
@@ -586,7 +569,7 @@
    "mlbamId": 674073,
    "salarySource": "minimum",
    "war": 0,
-   "ip": 6
+   "ip": 1
   },
   {
    "name": "Jefferson Rojas",
@@ -634,6 +617,12 @@
    "name": "Darwinzon Hernández",
    "salary": 4166667,
    "taxValue": 4000000,
+   "note": "off the 40-man (RosterResource)"
+  },
+  {
+   "name": "Austin Warren",
+   "salary": 1100000,
+   "taxValue": 1100000,
    "note": "off the 40-man (RosterResource)"
   }
  ],

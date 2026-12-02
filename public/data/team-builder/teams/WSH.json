@@ -16,7 +16,7 @@
    "cotsEstimate": 9750000,
    "mlbamId": 682928,
    "salarySource": "mlbtr-arb",
-   "war": 2.93,
+   "war": 2.92,
    "pa": 607
   },
   {
@@ -67,8 +67,8 @@
    "walkYear": true,
    "mlbamId": 640462,
    "salarySource": "cots",
-   "war": 0.66,
-   "ip": 58
+   "war": 0.65,
+   "ip": 57
   },
   {
    "name": "Jake Irvin",
@@ -120,8 +120,8 @@
    "cotsEstimate": 1150000,
    "mlbamId": 656234,
    "salarySource": "mlbtr-arb",
-   "war": 0.31,
-   "ip": 52
+   "war": 0.28,
+   "ip": 46
   },
   {
    "name": "Reiver Sanmartin",
@@ -136,24 +136,8 @@
    "salaryPrevYear": null,
    "mlbamId": 665665,
    "salarySource": "minimum",
-   "war": 0.2,
-   "ip": 42
-  },
-  {
-   "name": "Matt Waldron",
-   "sheetName": "Waldron, Matt",
-   "pos": "rhp",
-   "age": 30,
-   "mls": 2.107,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 153395,
-   "mlbamId": 663362,
-   "salarySource": "minimum",
-   "war": 0.18,
-   "ip": 31.9
+   "war": 0.21,
+   "ip": 45
   },
   {
    "name": "D.J. Herz",
@@ -168,8 +152,8 @@
    "salaryPrevYear": 784200,
    "mlbamId": 687792,
    "salarySource": "minimum",
-   "war": 0.98,
-   "ip": 91.3
+   "war": 0.96,
+   "ip": 89.3
   },
   {
    "name": "James Wood",
@@ -184,7 +168,7 @@
    "salaryPrevYear": 806900,
    "mlbamId": 695578,
    "salarySource": "minimum",
-   "war": 4.38,
+   "war": 4.37,
    "pa": 680
   },
   {
@@ -200,7 +184,7 @@
    "salaryPrevYear": 783100,
    "mlbamId": 683083,
    "salarySource": "minimum",
-   "war": 0.4,
+   "war": 0.39,
    "pa": 268
   },
   {
@@ -232,8 +216,8 @@
    "salaryPrevYear": 785200,
    "mlbamId": 695418,
    "salarySource": "minimum",
-   "war": 0.66,
-   "ip": 82
+   "war": 0.62,
+   "ip": 77
   },
   {
    "name": "Dylan Crews",
@@ -248,7 +232,7 @@
    "salaryPrevYear": 669677,
    "mlbamId": 686611,
    "salarySource": "minimum",
-   "war": 0.9,
+   "war": 0.89,
    "pa": 512
   },
   {
@@ -296,7 +280,7 @@
    "salaryPrevYear": 786000,
    "mlbamId": 695734,
    "salarySource": "minimum",
-   "war": 1.96,
+   "war": 1.95,
    "pa": 578
   },
   {
@@ -312,8 +296,8 @@
    "salaryPrevYear": 732434,
    "mlbamId": 690925,
    "salarySource": "minimum",
-   "war": 0.09,
-   "ip": 38
+   "war": 0.08,
+   "ip": 33
   },
   {
    "name": "Jorbit Vivas",
@@ -344,7 +328,7 @@
    "salaryPrevYear": 576406,
    "mlbamId": 691781,
    "salarySource": "minimum",
-   "war": 1.59,
+   "war": 1.58,
    "pa": 463
   },
   {
@@ -392,8 +376,8 @@
    "salaryPrevYear": 382655,
    "mlbamId": 695670,
    "salarySource": "minimum",
-   "war": 1.03,
-   "pa": 215
+   "war": 1.06,
+   "pa": 222
   },
   {
    "name": "Will Dion",
@@ -408,8 +392,8 @@
    "salaryPrevYear": 37583,
    "mlbamId": 702021,
    "salarySource": "minimum",
-   "war": 0.38,
-   "ip": 56
+   "war": 0.28,
+   "ip": 42
   },
   {
    "name": "Riley Cornelio",
@@ -504,8 +488,8 @@
    "salaryPrevYear": 163075,
    "mlbamId": 672442,
    "salarySource": "minimum",
-   "war": 0.15,
-   "ip": 46
+   "war": 0.16,
+   "ip": 50
   },
   {
    "name": "Erik Tolman",
@@ -520,8 +504,8 @@
    "salaryPrevYear": 167742,
    "mlbamId": 680899,
    "salarySource": "minimum",
-   "war": 0.19,
-   "ip": 63
+   "war": 0.17,
+   "ip": 56
   },
   {
    "name": "Eddy Yean",
@@ -536,8 +520,8 @@
    "salaryPrevYear": 124110,
    "mlbamId": 678868,
    "salarySource": "minimum",
-   "war": 0.06,
-   "ip": 16
+   "war": 0.04,
+   "ip": 12
   },
   {
    "name": "Luis Perales",
@@ -552,8 +536,8 @@
    "salaryPrevYear": 288392,
    "mlbamId": 691384,
    "salarySource": "minimum",
-   "war": 0.22,
-   "ip": 33
+   "war": 0.17,
+   "ip": 25
   },
   {
    "name": "Yohandy Morales",
@@ -585,7 +569,7 @@
    "mlbamId": 695378,
    "salarySource": "minimum",
    "war": 0,
-   "ip": 35
+   "ip": 37
   },
   {
    "name": "Jarlin Susana",
@@ -601,8 +585,8 @@
    "mlbamId": 703186,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 1.05,
-   "ip": 74.6
+   "war": 1.03,
+   "ip": 72.6
   },
   {
    "name": "Travis Sykora",
@@ -919,6 +903,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 663362,
+   "name": "Matt Waldron",
+   "pos": "rp",
+   "age": 30,
+   "war": 0.03,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 807715,

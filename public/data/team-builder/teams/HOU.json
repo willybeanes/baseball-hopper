@@ -139,7 +139,7 @@
    "cotsEstimate": 14975000,
    "mlbamId": 665161,
    "salarySource": "mlbtr-arb",
-   "war": 3.28,
+   "war": 3.27,
    "pa": 576
   },
   {
@@ -156,7 +156,7 @@
    "walkYear": true,
    "mlbamId": 670623,
    "salarySource": "cots",
-   "war": 2.93,
+   "war": 2.92,
    "pa": 581
   },
   {
@@ -192,7 +192,7 @@
    "cotsEstimate": 6750000,
    "mlbamId": 673237,
    "salarySource": "mlbtr-arb",
-   "war": 2.19,
+   "war": 2.18,
    "pa": 420
   },
   {
@@ -227,7 +227,7 @@
    "walkYear": false,
    "mlbamId": 669397,
    "salarySource": "cots",
-   "war": 0.25,
+   "war": 0.24,
    "pa": 127
   },
   {
@@ -328,7 +328,7 @@
    "salaryPrevYear": 809900,
    "mlbamId": 701358,
    "salarySource": "minimum",
-   "war": 1.98,
+   "war": 1.97,
    "pa": 526
   },
   {
@@ -441,7 +441,7 @@
    "mlbamId": 694728,
    "salarySource": "minimum",
    "war": 0.45,
-   "pa": 233
+   "pa": 234
   },
   {
    "name": "Roddery Muñoz",
@@ -620,6 +620,23 @@
    "ip": 21.2
   },
   {
+   "name": "Garrett Stallings",
+   "sheetName": "Stallings, Garrett",
+   "pos": "rhp",
+   "age": 29,
+   "mls": 0.037,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": 122554,
+   "mlbamId": 668831,
+   "salarySource": "minimum",
+   "corrected": "RosterResource: moved from MIL",
+   "war": 0,
+   "ip": 10
+  },
+  {
    "name": "Evan Reifert",
    "sheetName": "",
    "pos": "rhp",
@@ -635,6 +652,23 @@
    "corrected": "Added from RosterResource",
    "war": 0.07,
    "ip": 24
+  },
+  {
+   "name": "Jeff Criswell",
+   "sheetName": "",
+   "pos": "rhp",
+   "age": 28,
+   "mls": 1.143,
+   "contract": "Added to the 40-man",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 676105,
+   "salarySource": "minimum",
+   "corrected": "Added from RosterResource",
+   "war": 0.05,
+   "ip": 12
   }
  ],
  "deadMoney": [
@@ -773,7 +807,7 @@
    "name": "Joey Loperfido",
    "pos": "lf-rf",
    "age": 28,
-   "war": 0.53,
+   "war": 0.52,
    "pa": 600,
    "salary": 780000,
    "debuted": true

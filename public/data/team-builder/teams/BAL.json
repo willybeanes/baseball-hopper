@@ -49,7 +49,7 @@
    "walkYear": true,
    "mlbamId": 641933,
    "salarySource": "cots",
-   "war": 0.7,
+   "war": 0.69,
    "pa": 336
   },
   {
@@ -105,7 +105,7 @@
    "walkYear": true,
    "mlbamId": 673357,
    "salarySource": "cots",
-   "war": 1.63,
+   "war": 1.62,
    "pa": 426
   },
   {
@@ -122,7 +122,7 @@
    "walkYear": false,
    "mlbamId": 680694,
    "salarySource": "cots",
-   "war": 2.22,
+   "war": 2.21,
    "ip": 167.4
   },
   {
@@ -208,7 +208,7 @@
    "walkYear": false,
    "mlbamId": 694212,
    "salarySource": "cots",
-   "war": 2.14,
+   "war": 2.13,
    "pa": 426
   },
   {
@@ -258,7 +258,7 @@
    "salaryPrevYear": 446369,
    "mlbamId": 687952,
    "salarySource": "minimum",
-   "war": 0.93,
+   "war": 0.92,
    "pa": 369
   },
   {
@@ -387,7 +387,7 @@
    "mlbamId": 669236,
    "salarySource": "minimum",
    "war": 0.17,
-   "pa": 75
+   "pa": 77
   },
   {
    "name": "Dylan Beavers",
@@ -402,7 +402,7 @@
    "salaryPrevYear": 787400,
    "mlbamId": 687637,
    "salarySource": "minimum",
-   "war": 1.32,
+   "war": 1.31,
    "pa": 387
   },
   {
@@ -547,7 +547,7 @@
    "mlbamId": 701655,
    "salarySource": "minimum",
    "war": 0.05,
-   "pa": 30
+   "pa": 31
   },
   {
    "name": "Aron Estrada",
@@ -952,6 +952,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 828318,
+   "name": "Jaiden Lo Re",
+   "pos": "ss",
+   "age": 20,
+   "war": 0.31,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 804556,
    "name": "Braden Nett",
    "pos": "sp",
@@ -962,21 +972,11 @@
    "debuted": false
   },
   {
-   "mlbamId": 828318,
-   "name": "Jaiden Lo Re",
-   "pos": "ss",
-   "age": 20,
-   "war": 0.3,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 698935,
    "name": "Yasmil Bucce",
    "pos": "c",
    "age": 22,
-   "war": 0.25,
+   "war": 0.23,
    "pa": 450,
    "salary": 780000,
    "debuted": false
@@ -1076,7 +1076,7 @@
    "name": "José Barrero",
    "pos": "ss",
    "age": 29,
-   "war": 0.02,
+   "war": 0.01,
    "pa": 600,
    "salary": 780000,
    "debuted": true

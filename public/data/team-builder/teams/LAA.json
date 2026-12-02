@@ -50,7 +50,7 @@
    "cotsEstimate": 9650000,
    "mlbamId": 687263,
    "salarySource": "mlbtr-arb",
-   "war": 3.57,
+   "war": 3.56,
    "pa": 658
   },
   {
@@ -105,7 +105,7 @@
    "mlbamId": 694384,
    "salarySource": "mlbtr-arb",
    "war": 2.1,
-   "pa": 507
+   "pa": 509
   },
   {
    "name": "Jose Siri",
@@ -122,8 +122,8 @@
    "cotsEstimate": 2500000,
    "mlbamId": 642350,
    "salarySource": "mlbtr-arb",
-   "war": 0.32,
-   "pa": 264
+   "war": 0.28,
+   "pa": 234
   },
   {
    "name": "Robert Stephenson",
@@ -139,8 +139,8 @@
    "mlbamId": 596112,
    "corrected": "Option declined 2026-10-30; Cot's still lists him",
    "salarySource": "none",
-   "war": 0.14,
-   "ip": 22
+   "war": 0.13,
+   "ip": 20
   },
   {
    "name": "Grayson Rodriguez",
@@ -194,7 +194,7 @@
    "mlbamId": 642048,
    "salarySource": "mlbtr-arb",
    "war": 0.05,
-   "ip": 54
+   "ip": 55
   },
   {
    "name": "Tyler Heineman",
@@ -210,7 +210,7 @@
    "walkYear": false,
    "mlbamId": 623168,
    "salarySource": "cots",
-   "war": 0.99,
+   "war": 0.98,
    "pa": 208
   },
   {
@@ -247,7 +247,7 @@
    "mlbamId": 696147,
    "salarySource": "mlbtr-arb",
    "war": 0.11,
-   "ip": 52
+   "ip": 53
   },
   {
    "name": "Vaughn Grissom",
@@ -295,7 +295,7 @@
    "mlbamId": 820862,
    "salarySource": "minimum",
    "war": 0.12,
-   "ip": 56
+   "ip": 57
   },
   {
    "name": "Gustavo Campero",
@@ -310,8 +310,8 @@
    "salaryPrevYear": 389480,
    "mlbamId": 672569,
    "salarySource": "minimum",
-   "war": 0.37,
-   "pa": 86
+   "war": 0.38,
+   "pa": 84
   },
   {
    "name": "Ryan Johnson",
@@ -358,7 +358,7 @@
    "salaryPrevYear": 231618,
    "mlbamId": 694208,
    "salarySource": "minimum",
-   "war": 1.47,
+   "war": 1.46,
    "pa": 394
   },
   {
@@ -423,7 +423,7 @@
    "mlbamId": 695681,
    "salarySource": "minimum",
    "war": 0.59,
-   "pa": 189
+   "pa": 187
   },
   {
    "name": "Wade Meckler",
@@ -438,8 +438,8 @@
    "salaryPrevYear": 538076,
    "mlbamId": 685133,
    "salarySource": "minimum",
-   "war": 1.25,
-   "pa": 474
+   "war": 1.24,
+   "pa": 472
   },
   {
    "name": "Bryce Teodosio",
@@ -455,7 +455,7 @@
    "mlbamId": 669326,
    "salarySource": "minimum",
    "war": -0.18,
-   "pa": 135
+   "pa": 132
   },
   {
    "name": "Denzer Guzman",
@@ -470,7 +470,7 @@
    "salaryPrevYear": 518142,
    "mlbamId": 694203,
    "salarySource": "minimum",
-   "war": 1.01,
+   "war": 1,
    "pa": 299
   },
   {
@@ -519,7 +519,7 @@
    "mlbamId": 691951,
    "salarySource": "minimum",
    "war": -0.02,
-   "ip": 39.6
+   "ip": 40.6
   },
   {
    "name": "Caden Dana",
@@ -535,7 +535,7 @@
    "mlbamId": 702674,
    "salarySource": "minimum",
    "war": 0.05,
-   "ip": 54.5
+   "ip": 56.5
   },
   {
    "name": "George Klassen",
@@ -566,8 +566,8 @@
    "salaryPrevYear": 246097,
    "mlbamId": 684665,
    "salarySource": "minimum",
-   "war": 0.07,
-   "ip": 28
+   "war": 0.08,
+   "ip": 32
   },
   {
    "name": "Logan Porter",
@@ -598,8 +598,8 @@
    "salaryPrevYear": 215446,
    "mlbamId": 676620,
    "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 24
+   "war": 0.04,
+   "ip": 26
   },
   {
    "name": "Trevor Martin",
@@ -630,8 +630,8 @@
    "salaryPrevYear": null,
    "mlbamId": 695950,
    "salarySource": "minimum",
-   "war": 0.12,
-   "ip": 36
+   "war": 0.13,
+   "ip": 38
   },
   {
    "name": "Nelson Rada",
@@ -648,7 +648,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.16,
-   "pa": 201
+   "pa": 199
   },
   {
    "name": "Raudi Rodriguez",
@@ -664,8 +664,8 @@
    "mlbamId": 804558,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.22,
-   "pa": 136
+   "war": 0.19,
+   "pa": 118
   }
  ],
  "deadMoney": [

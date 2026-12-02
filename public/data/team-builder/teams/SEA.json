@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 677594,
    "salarySource": "cots",
-   "war": 4.73,
+   "war": 4.72,
    "pa": 628
   },
   {
@@ -32,7 +32,7 @@
    "walkYear": false,
    "mlbamId": 647304,
    "salarySource": "cots",
-   "war": 2.14,
+   "war": 2.13,
    "pa": 583
   },
   {
@@ -67,8 +67,8 @@
    "walkYear": false,
    "mlbamId": 663728,
    "salarySource": "cots",
-   "war": 3.9,
-   "pa": 501
+   "war": 3.95,
+   "pa": 507
   },
   {
    "name": "George Kirby",
@@ -136,8 +136,8 @@
    "walkYear": false,
    "mlbamId": 672580,
    "salarySource": "cots",
-   "war": 2.95,
-   "pa": 529
+   "war": 2.96,
+   "pa": 528
   },
   {
    "name": "Brendan Donovan",
@@ -154,8 +154,8 @@
    "cotsEstimate": 6500000,
    "mlbamId": 680977,
    "salarySource": "mlbtr-arb",
-   "war": 1.63,
-   "pa": 463
+   "war": 1.58,
+   "pa": 459
   },
   {
    "name": "Bryan Woo",
@@ -207,8 +207,8 @@
    "walkYear": false,
    "mlbamId": 806068,
    "salarySource": "cots",
-   "war": 1.34,
-   "pa": 403
+   "war": 1.31,
+   "pa": 396
   },
   {
    "name": "Dominic Canzone",
@@ -226,7 +226,7 @@
    "mlbamId": 686527,
    "salarySource": "mlbtr-arb",
    "war": 1.74,
-   "pa": 491
+   "pa": 487
   },
   {
    "name": "Eduard Bazardo",
@@ -280,25 +280,7 @@
    "mlbamId": 681867,
    "salarySource": "mlbtr-arb",
    "war": 0.13,
-   "ip": 66.4
-  },
-  {
-   "name": "Michael Rucker",
-   "sheetName": "Rucker, Michael",
-   "pos": "rhp",
-   "age": 33,
-   "mls": 3.069,
-   "contract": "A1",
-   "status": "arb",
-   "salary": 800000,
-   "taxValue": 800000,
-   "salaryPrevYear": 466311,
-   "arbYear": 1,
-   "cotsEstimate": 850000,
-   "mlbamId": 621074,
-   "salarySource": "mlbtr-arb",
-   "war": 0.13,
-   "ip": 38
+   "ip": 68.4
   },
   {
    "name": "James McArthur",
@@ -315,8 +297,8 @@
    "cotsEstimate": 810000,
    "mlbamId": 663704,
    "salarySource": "mlbtr-arb",
-   "war": 0.09,
-   "ip": 25
+   "war": 0.11,
+   "ip": 30
   },
   {
    "name": "Carlos Vargas",
@@ -349,8 +331,8 @@
    "salaryPrevYear": null,
    "mlbamId": 669911,
    "salarySource": "minimum",
-   "war": -0.05,
-   "pa": 58
+   "war": -0.03,
+   "pa": 48
   },
   {
    "name": "Emerson Hancock",
@@ -382,7 +364,7 @@
    "mlbamId": 702284,
    "salarySource": "minimum",
    "war": 2.82,
-   "pa": 530
+   "pa": 532
   },
   {
    "name": "Leo Rivas",
@@ -397,8 +379,8 @@
    "salaryPrevYear": 474277,
    "mlbamId": 660844,
    "salarySource": "minimum",
-   "war": 0.28,
-   "pa": 109
+   "war": 0.15,
+   "pa": 63
   },
   {
    "name": "Ryan Bliss",
@@ -413,8 +395,8 @@
    "salaryPrevYear": 402545,
    "mlbamId": 669208,
    "salarySource": "minimum",
-   "war": 0.11,
-   "pa": 126
+   "war": 0.05,
+   "pa": 58
   },
   {
    "name": "Jhonny Pereda",
@@ -445,8 +427,8 @@
    "salaryPrevYear": null,
    "mlbamId": 687529,
    "salarySource": "minimum",
-   "war": 0.06,
-   "pa": 75
+   "war": 0.05,
+   "pa": 73
   },
   {
    "name": "Cole Wilcox",
@@ -461,8 +443,8 @@
    "salaryPrevYear": 574005,
    "mlbamId": 677961,
    "salarySource": "minimum",
-   "war": 0.04,
-   "ip": 28
+   "war": 0.06,
+   "ip": 38
   },
   {
    "name": "Nick Davila",
@@ -493,8 +475,8 @@
    "salaryPrevYear": 147779,
    "mlbamId": 700187,
    "salarySource": "minimum",
-   "war": -0.14,
-   "ip": 24
+   "war": -0.15,
+   "ip": 27
   },
   {
    "name": "Willie MacIver",
@@ -525,8 +507,8 @@
    "salaryPrevYear": 187701,
    "mlbamId": 801126,
    "salarySource": "minimum",
-   "war": 0.18,
-   "pa": 65
+   "war": 0.11,
+   "pa": 42
   },
   {
    "name": "Brennen Davis",
@@ -541,8 +523,8 @@
    "salaryPrevYear": 134083,
    "mlbamId": 680695,
    "salarySource": "minimum",
-   "war": 0.05,
-   "pa": 134
+   "war": 0.04,
+   "pa": 119
   },
   {
    "name": "Kade Anderson",
@@ -589,8 +571,8 @@
    "salaryPrevYear": 91765,
    "mlbamId": 703197,
    "salarySource": "minimum",
-   "war": 0.79,
-   "pa": 302
+   "war": 0.76,
+   "pa": 296
   },
   {
    "name": "Robinson Ortiz",
@@ -609,6 +591,25 @@
    "ip": 22
   },
   {
+   "name": "Jose Caballero",
+   "sheetName": "Caballero, Jose",
+   "pos": "2b-ss-3b-rf-lf",
+   "age": 30,
+   "mls": 3.17,
+   "contract": "A2",
+   "status": "arb",
+   "salary": 3700000,
+   "taxValue": 3700000,
+   "salaryPrevYear": 2000000,
+   "arbYear": 2,
+   "cotsEstimate": 4250000,
+   "mlbamId": 676609,
+   "salarySource": "mlbtr-arb",
+   "corrected": "RosterResource: moved from NYY",
+   "war": 0.6,
+   "pa": 257
+  },
+  {
    "name": "Jack T. Anderson",
    "sheetName": "",
    "pos": "sp-rp",
@@ -622,8 +623,8 @@
    "mlbamId": 681252,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0,
-   "ip": 1
+   "war": 0.03,
+   "ip": 20
   },
   {
    "name": "Isaac Mattson",
@@ -640,7 +641,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.02,
-   "ip": 33
+   "ip": 34
   }
  ],
  "deadMoney": [
@@ -690,7 +691,7 @@
    "name": "Ryan Sloan",
    "pos": "sp",
    "age": 21,
-   "war": 3.03,
+   "war": 3.23,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -740,7 +741,7 @@
    "name": "Felnin Celesten",
    "pos": "ss",
    "age": 21,
-   "war": 1.12,
+   "war": 1.11,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -800,7 +801,7 @@
    "name": "Stuart Fairchild",
    "pos": "cf-rf",
    "age": 31,
-   "war": 0.82,
+   "war": 0.81,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -916,16 +917,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 641540,
-   "name": "Dane Dunning",
-   "pos": "rp",
-   "age": 32,
-   "war": 0.09,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 686638,
    "name": "Hunter Fitz-Gerald",
    "pos": "1b",
@@ -944,6 +935,16 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 641540,
+   "name": "Dane Dunning",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.08,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   }
  ]
 }

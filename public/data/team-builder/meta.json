@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:12:51.771Z",
+  "updatedAt": "2026-12-02T07:44:00.914Z",
   "sheetsCollected": "2026-10-03",
   "targetYear": 2027,
   "taxThreshold": {
@@ -78,7 +78,7 @@
     "label": "Steamer projection for 2027",
     "note": "Minor leaguers use Steamer's full-time version (600 PA, 200 IP as a starter or 65 in relief), because plain Steamer gives most of them almost no big-league time.",
     "url": "https://www.fangraphs.com/projections?type=steamer",
-    "fetchedAt": "2026-11-30",
+    "fetchedAt": "2026-12-02",
     "players": 9335
   },
   "staleTeams": {

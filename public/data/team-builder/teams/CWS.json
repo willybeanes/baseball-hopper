@@ -49,7 +49,7 @@
    "walkYear": true,
    "mlbamId": 808959,
    "salarySource": "cots",
-   "war": 2.16,
+   "war": 2.15,
    "pa": 550
   },
   {
@@ -100,7 +100,7 @@
    "walkYear": false,
    "mlbamId": 621438,
    "salarySource": "cots",
-   "war": 0.58,
+   "war": 0.57,
    "pa": 260
   },
   {
@@ -365,7 +365,7 @@
    "salaryPrevYear": 788050,
    "mlbamId": 691019,
    "salarySource": "minimum",
-   "war": 2.49,
+   "war": 2.48,
    "pa": 431
   },
   {
@@ -413,7 +413,7 @@
    "salaryPrevYear": 798500,
    "mlbamId": 695657,
    "salarySource": "minimum",
-   "war": 2.05,
+   "war": 2.04,
    "pa": 490
   },
   {
@@ -429,7 +429,7 @@
    "salaryPrevYear": 573884,
    "mlbamId": 691011,
    "salarySource": "minimum",
-   "war": 0.3,
+   "war": 0.29,
    "pa": 87
   },
   {
@@ -461,7 +461,7 @@
    "salaryPrevYear": 780350,
    "mlbamId": 671976,
    "salarySource": "minimum",
-   "war": 1.21,
+   "war": 1.2,
    "pa": 344
   },
   {
@@ -478,7 +478,7 @@
    "mlbamId": 695020,
    "salarySource": "minimum",
    "war": 0.08,
-   "pa": 51
+   "pa": 52
   },
   {
    "name": "Sam Antonacci",
@@ -493,7 +493,7 @@
    "salaryPrevYear": 692407,
    "mlbamId": 803011,
    "salarySource": "minimum",
-   "war": 2.52,
+   "war": 2.51,
    "pa": 516
   },
   {
@@ -525,7 +525,7 @@
    "salaryPrevYear": 462995,
    "mlbamId": 695731,
    "salarySource": "minimum",
-   "war": 1.43,
+   "war": 1.42,
    "pa": 454
   },
   {
@@ -821,7 +821,7 @@
    "name": "Jorge Corona",
    "pos": "c",
    "age": 26,
-   "war": 0.55,
+   "war": 0.52,
    "pa": 450,
    "salary": 780000,
    "debuted": false
@@ -865,16 +865,6 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 807747,
-   "name": "Rikuu Nishida",
-   "pos": "rf",
-   "age": 26,
-   "war": 0.31,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 802359,
