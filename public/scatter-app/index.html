@@ -775,12 +775,23 @@ function parseCSV(text) {
   });
 }
 
+// "Last N days" counts back from today during the season, but from the last regular-season
+// day once the season is over, so offseason views show the season's final stretch instead
+// of an empty or shrinking window. Add each new season's final day here.
+const REG_SEASON_END = { 2023: '2023-10-01', 2024: '2024-09-30', 2025: '2025-09-28', 2026: '2026-09-27' };
+function windowAnchor(season) {
+  const now = new Date();
+  const yr = Number(season) || now.getFullYear();
+  const end = new Date((REG_SEASON_END[yr] || `${yr}-09-30`) + 'T12:00:00');
+  return now > end ? end : now;
+}
+
 // Convert FanGraphs month split code → Baseball Savant date range (or null for full season)
 function getSavantDateRange(month, season) {
   const yr = String(season);
   const fmt = d => d.toISOString().slice(0, 10);
-  const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return fmt(d); };
-  const tomorrow = () => { const d = new Date(); d.setDate(d.getDate() + 1); return fmt(d); };
+  const daysAgo = n => { const d = new Date(windowAnchor(season)); d.setDate(d.getDate() - n); return fmt(d); };
+  const tomorrow = () => { const d = new Date(windowAnchor(season)); d.setDate(d.getDate() + 1); return fmt(d); };
   switch (String(month)) {
     case '0':  return null; // Full season — use leaderboard, no dates needed
     case '31': return { dateGt: `${yr}-03-01`, dateLt: `${yr}-05-01` }; // March/April
@@ -805,7 +816,7 @@ function getSavantDateRange(month, season) {
 function getPrevPeriodFGParams(splitValue, season) {
   const yr = String(season || new Date().getFullYear());
   const fmt = d => d.toISOString().slice(0, 10);
-  const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return fmt(d); };
+  const daysAgo = n => { const d = new Date(windowAnchor(season)); d.setDate(d.getDate() - n); return fmt(d); };
   switch (String(splitValue)) {
     case '2':  return { month: '1000', startdate: `${yr}-03-01`, enddate: `${yr}-05-01` }; // May → Mar/Apr
     case '3':  return { month: '5' };                                                        // June → May
@@ -827,7 +838,7 @@ function getPrevPeriodFGParams(splitValue, season) {
 function getPrevPeriodSavantDateRange(splitValue, season) {
   const yr = String(season);
   const fmt = d => d.toISOString().slice(0, 10);
-  const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return fmt(d); };
+  const daysAgo = n => { const d = new Date(windowAnchor(season)); d.setDate(d.getDate() - n); return fmt(d); };
   switch (String(splitValue)) {
     case '2':  return { dateGt: `${yr}-03-01`, dateLt: `${yr}-05-01` }; // May → Mar/Apr
     case '3':  return { dateGt: `${yr}-05-01`, dateLt: `${yr}-06-01` }; // June → May
@@ -889,8 +900,8 @@ function getPrevPeriodLabel(splitValue) {
 function getFGSplitParams(splitValue, season) {
   const yr = String(season || new Date().getFullYear());
   const fmt = d => d.toISOString().slice(0, 10);
-  const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return fmt(d); };
-  const today = fmt(new Date());
+  const daysAgo = n => { const d = new Date(windowAnchor(season)); d.setDate(d.getDate() - n); return fmt(d); };
+  const today = fmt(windowAnchor(season));
   switch (String(splitValue)) {
     // Calendar months — FanGraphs API uses actual calendar month numbers (5=May, 6=June, etc.)
     case '2':  return { month: '5' };                                                        // May
