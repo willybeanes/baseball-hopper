@@ -49,7 +49,7 @@
    "walkYear": true,
    "mlbamId": 656811,
    "salarySource": "cots",
-   "war": 0.71,
+   "war": 0.7,
    "pa": 466
   },
   {
@@ -155,8 +155,8 @@
    "cotsEstimate": 2250000,
    "mlbamId": 693304,
    "salarySource": "mlbtr-arb",
-   "war": 1.58,
-   "pa": 527
+   "war": 1.55,
+   "pa": 520
   },
   {
    "name": "Spencer Horwitz",
@@ -213,6 +213,23 @@
    "pa": 239
   },
   {
+   "name": "JP Sears",
+   "sheetName": "Sears, JP",
+   "pos": "lhp-s",
+   "age": 31,
+   "mls": 3.108,
+   "contract": "1 y/$1.75M (27)",
+   "status": "signed",
+   "salary": 1750000,
+   "taxValue": 1750000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 676664,
+   "salarySource": "cots",
+   "war": 0.25,
+   "ip": 51.7
+  },
+  {
    "name": "Yohan Ramírez",
    "sheetName": "Ramírez, Yohan",
    "pos": "rhp",
@@ -249,6 +266,23 @@
    "pa": 151
   },
   {
+   "name": "Connor Wong",
+   "sheetName": "Wong, Connor",
+   "pos": "c",
+   "age": 31,
+   "mls": 4.079,
+   "contract": "1 y/$1.225M (27)",
+   "status": "signed",
+   "salary": 1225000,
+   "taxValue": 1225000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 657136,
+   "salarySource": "cots",
+   "war": 0.09,
+   "pa": 184
+  },
+  {
    "name": "Akil Baddoo",
    "sheetName": "Baddoo, Akil",
    "pos": "of",
@@ -278,8 +312,8 @@
    "salaryPrevYear": 232794,
    "mlbamId": 669199,
    "salarySource": "minimum",
-   "war": 0.35,
-   "ip": 63
+   "war": 0.34,
+   "ip": 62
   },
   {
    "name": "Mason Montgomery",
@@ -310,8 +344,8 @@
    "salaryPrevYear": 800200,
    "mlbamId": 663968,
    "salarySource": "minimum",
-   "war": 0.17,
-   "pa": 231
+   "war": 0.18,
+   "pa": 236
   },
   {
    "name": "Brandon Eisert",
@@ -358,8 +392,8 @@
    "salaryPrevYear": null,
    "mlbamId": 694374,
    "salarySource": "minimum",
-   "war": 0.08,
-   "pa": 297
+   "war": 0.1,
+   "pa": 307
   },
   {
    "name": "Bubba Chander",
@@ -390,8 +424,8 @@
    "salaryPrevYear": 587971,
    "mlbamId": 681895,
    "salarySource": "minimum",
-   "war": 0.24,
-   "ip": 28
+   "war": 0.22,
+   "ip": 25
   },
   {
    "name": "Billy Cook",
@@ -438,7 +472,7 @@
    "salaryPrevYear": 325348,
    "mlbamId": 694378,
    "salarySource": "minimum",
-   "war": 0.63,
+   "war": 0.64,
    "pa": 256
   },
   {
@@ -470,8 +504,8 @@
    "salaryPrevYear": 492674,
    "mlbamId": 696062,
    "salarySource": "minimum",
-   "war": 0.32,
-   "ip": 55
+   "war": 0.3,
+   "ip": 52
   },
   {
    "name": "Nick Yorke",
@@ -502,8 +536,8 @@
    "salaryPrevYear": 423873,
    "mlbamId": 804668,
    "salarySource": "minimum",
-   "war": 1.43,
-   "pa": 294
+   "war": 1.44,
+   "pa": 296
   },
   {
    "name": "Jhostynxon Garcia",
@@ -522,6 +556,22 @@
    "pa": 49
   },
   {
+   "name": "Nolan Hoffman",
+   "sheetName": "Hoffman, Nolan",
+   "pos": "rhp",
+   "age": 29,
+   "mls": 0.039,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": 131651,
+   "mlbamId": 676510,
+   "salarySource": "minimum",
+   "war": 0.06,
+   "ip": 30
+  },
+  {
    "name": "Hunter Barco",
    "sheetName": "Barco, Hunter",
    "pos": "lhp",
@@ -534,8 +584,8 @@
    "salaryPrevYear": 214774,
    "mlbamId": 682995,
    "salarySource": "minimum",
-   "war": 0.36,
-   "ip": 60.9
+   "war": 0.35,
+   "ip": 57.9
   },
   {
    "name": "Antwone Kelly",
@@ -550,8 +600,8 @@
    "salaryPrevYear": 234668,
    "mlbamId": 699008,
    "salarySource": "minimum",
-   "war": -0.03,
-   "ip": 32
+   "war": -0.02,
+   "ip": 27
   },
   {
    "name": "Kristian Curtis",
@@ -566,8 +616,8 @@
    "salaryPrevYear": 132732,
    "mlbamId": 694753,
    "salarySource": "minimum",
-   "war": 0.21,
-   "ip": 45.7
+   "war": 0.2,
+   "ip": 43.7
   },
   {
    "name": "Thomas Harrington",
@@ -586,42 +636,6 @@
    "ip": 19.2
   },
   {
-   "name": "Connor Wong",
-   "sheetName": "",
-   "pos": "c",
-   "age": 31,
-   "mls": 4.079,
-   "contract": "Added to the 40-man",
-   "status": "arb",
-   "arbYear": 2,
-   "salary": 2000000,
-   "taxValue": 2000000,
-   "salaryPrevYear": null,
-   "mlbamId": 657136,
-   "salarySource": "mlbtr-arb",
-   "corrected": "Added from RosterResource",
-   "war": 0.09,
-   "pa": 184
-  },
-  {
-   "name": "JP Sears",
-   "sheetName": "",
-   "pos": "lhp",
-   "age": 31,
-   "mls": 3.108,
-   "contract": "Added to the 40-man",
-   "status": "arb",
-   "arbYear": 1,
-   "salary": 2800000,
-   "taxValue": 2800000,
-   "salaryPrevYear": null,
-   "mlbamId": 676664,
-   "salarySource": "mlbtr-arb",
-   "corrected": "Added from RosterResource",
-   "war": 0.26,
-   "ip": 52.7
-  },
-  {
    "name": "Axiel Plaz",
    "sheetName": "",
    "pos": "c-1b",
@@ -636,7 +650,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.01,
-   "pa": 7
+   "pa": 8
   },
   {
    "name": "Mitch Jebb",
@@ -654,23 +668,6 @@
    "corrected": "Added from RosterResource",
    "war": 0.01,
    "pa": 42
-  },
-  {
-   "name": "Nolan Hoffman",
-   "sheetName": "Hoffman, Nolan",
-   "pos": "rhp",
-   "age": 29,
-   "mls": 0.039,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": 131651,
-   "mlbamId": 676510,
-   "salarySource": "minimum",
-   "corrected": "RosterResource: moved from KC",
-   "war": 0.01,
-   "ip": 20
   }
  ],
  "deadMoney": [
@@ -688,8 +685,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 9350000,
-   "taxValue": 9350000,
+   "salary": 7650000,
+   "taxValue": 7650000,
    "note": ""
   },
   {
@@ -704,10 +701,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 100108433,
- "sheetTaxPayroll": 124397761,
- "rowsPayroll": 100108433,
- "rowsTaxPayroll": 124397761,
+ "sheetPayroll": 101383433,
+ "sheetTaxPayroll": 125672761,
+ "rowsPayroll": 101383433,
+ "rowsTaxPayroll": 125672761,
  "minors": [
   {
    "mlbamId": 809092,
@@ -778,6 +775,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 650968,
+   "name": "Yohel Pozo",
+   "pos": "c",
+   "age": 30,
+   "war": 0.82,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 700731,
@@ -876,6 +883,16 @@
    "age": 35,
    "war": 0.23,
    "pa": 450,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
+   "mlbamId": 668716,
+   "name": "Noah Murdock",
+   "pos": "rp",
+   "age": 28,
+   "war": 0.22,
+   "ip": 65,
    "salary": 780000,
    "debuted": true
   },

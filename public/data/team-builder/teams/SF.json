@@ -135,7 +135,7 @@
    "mlbamId": 445276,
    "salarySource": "cots",
    "war": 0.21,
-   "ip": 55
+   "ip": 54
   },
   {
    "name": "Camilo Doval",
@@ -187,8 +187,8 @@
    "cotsEstimate": 1800000,
    "mlbamId": 656529,
    "salarySource": "mlbtr-arb",
-   "war": 0.39,
-   "ip": 58
+   "war": 0.38,
+   "ip": 57
   },
   {
    "name": "Randy Rodríguez",
@@ -206,7 +206,7 @@
    "mlbamId": 678495,
    "salarySource": "mlbtr-arb",
    "war": 0.53,
-   "ip": 59
+   "ip": 58
   },
   {
    "name": "Keaton Winn",
@@ -253,8 +253,8 @@
    "salaryPrevYear": 800000,
    "mlbamId": 806185,
    "salarySource": "minimum",
-   "war": 0.24,
-   "ip": 43.3
+   "war": 0.23,
+   "ip": 41.3
   },
   {
    "name": "Marcelo Mayer",
@@ -269,7 +269,7 @@
    "salaryPrevYear": 230441,
    "mlbamId": 691785,
    "salarySource": "minimum",
-   "war": 1.09,
+   "war": 1.08,
    "pa": 361
   },
   {
@@ -302,7 +302,7 @@
    "mlbamId": 687551,
    "salarySource": "minimum",
    "war": 1.31,
-   "pa": 399
+   "pa": 401
   },
   {
    "name": "Joel Peguero",
@@ -317,8 +317,8 @@
    "salaryPrevYear": 785000,
    "mlbamId": 666711,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 36
+   "war": 0.04,
+   "ip": 33
   },
   {
    "name": "Daniel Susac",
@@ -333,8 +333,8 @@
    "salaryPrevYear": 780000,
    "mlbamId": 691740,
    "salarySource": "minimum",
-   "war": 1.69,
-   "pa": 281
+   "war": 1.67,
+   "pa": 279
   },
   {
    "name": "Bryce Eldridge",
@@ -381,8 +381,8 @@
    "salaryPrevYear": 531521,
    "mlbamId": 681916,
    "salarySource": "minimum",
-   "war": 0.24,
-   "ip": 52
+   "war": 0.23,
+   "ip": 50
   },
   {
    "name": "Carson Whisenhunt",
@@ -429,8 +429,8 @@
    "salaryPrevYear": 511159,
    "mlbamId": 683679,
    "salarySource": "minimum",
-   "war": 0.43,
-   "pa": 100
+   "war": 0.45,
+   "pa": 106
   },
   {
    "name": "Drew Cavanaugh",
@@ -525,8 +525,8 @@
    "salaryPrevYear": 118151,
    "mlbamId": 805074,
    "salarySource": "minimum",
-   "war": 0.24,
-   "ip": 61.6
+   "war": 0.29,
+   "ip": 54.8
   },
   {
    "name": "Cesar Perdomo",
@@ -541,8 +541,8 @@
    "salaryPrevYear": 112620,
    "mlbamId": 702885,
    "salarySource": "minimum",
-   "war": 0.28,
-   "ip": 78.9
+   "war": 0.31,
+   "ip": 72.1
   },
   {
    "name": "Scott Bandura",
@@ -557,8 +557,8 @@
    "salaryPrevYear": 62567,
    "mlbamId": 814154,
    "salarySource": "minimum",
-   "war": 0.17,
-   "pa": 129
+   "war": 0.18,
+   "pa": 139
   },
   {
    "name": "Bo Davidson",
@@ -589,8 +589,8 @@
    "salaryPrevYear": 18706,
    "mlbamId": 700280,
    "salarySource": "minimum",
-   "war": 0,
-   "ip": 1
+   "war": 0.02,
+   "ip": 9.2
   },
   {
    "name": "Brendan Cellucci",
@@ -602,12 +602,12 @@
    "status": "prearb",
    "salary": 780000,
    "taxValue": 780000,
-   "salaryPrevYear": 83050,
+   "salaryPrevYear": null,
    "mlbamId": 676454,
    "salarySource": "minimum",
    "corrected": "RosterResource: moved from TOR",
-   "war": 0.05,
-   "ip": 23
+   "war": 0.06,
+   "ip": 38
   },
   {
    "name": "Henry Lalane",
@@ -697,6 +697,16 @@
  "rowsPayroll": 178882144,
  "rowsTaxPayroll": 180780466,
  "minors": [
+  {
+   "mlbamId": 802126,
+   "name": "Joe Whitman",
+   "pos": "sp",
+   "age": 25,
+   "war": 1.51,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
   {
    "mlbamId": 701906,
    "name": "Trevor Cohen",
@@ -842,7 +852,7 @@
    "name": "Tyler Switalski",
    "pos": "sp",
    "age": 24,
-   "war": 0.54,
+   "war": 0.55,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -898,6 +908,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 641511,
+   "name": "Jason Delay",
+   "pos": "c",
+   "age": 32,
+   "war": 0.19,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 815929,
    "name": "Jhonny Level",
    "pos": "if",
@@ -943,16 +963,6 @@
    "pos": "rp",
    "age": 26,
    "war": 0.02,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 802126,
-   "name": "Joe Whitman",
-   "pos": "rp",
-   "age": 25,
-   "war": 0.01,
    "ip": 65,
    "salary": 780000,
    "debuted": false

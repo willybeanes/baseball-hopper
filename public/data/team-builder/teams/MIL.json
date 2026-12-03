@@ -15,8 +15,25 @@
    "walkYear": false,
    "mlbamId": 592885,
    "salarySource": "cots",
-   "war": 0.46,
-   "pa": 444
+   "war": 0.47,
+   "pa": 455
+  },
+  {
+   "name": "Michael Soroka",
+   "sheetName": "Soroka, Michael",
+   "pos": "rhp-s",
+   "age": 29,
+   "mls": 8.009,
+   "contract": "1 y/$16.5M (27)",
+   "status": "signed",
+   "salary": 16500000,
+   "taxValue": 16500000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 647336,
+   "salarySource": "cots",
+   "war": 1.86,
+   "ip": 144.7
   },
   {
    "name": "William Contreras",
@@ -120,8 +137,8 @@
    "walkYear": false,
    "mlbamId": 676879,
    "salarySource": "cots",
-   "war": 1.05,
-   "ip": 81
+   "war": 1.04,
+   "ip": 80
   },
   {
    "name": "Antonio Senzatela",
@@ -189,7 +206,7 @@
    "walkYear": false,
    "mlbamId": 687401,
    "salarySource": "cots",
-   "war": 1.38,
+   "war": 1.37,
    "pa": 329
   },
   {
@@ -261,7 +278,7 @@
    "mlbamId": 666310,
    "salarySource": "mlbtr-arb",
    "war": 0.35,
-   "pa": 122
+   "pa": 121
   },
   {
    "name": "Angel Zerpa",
@@ -295,7 +312,7 @@
    "mlbamId": 676254,
    "salarySource": "cots",
    "war": 0.07,
-   "ip": 34
+   "ip": 33
   },
   {
    "name": "DL Hall",
@@ -329,8 +346,8 @@
    "cotsEstimate": 1000000,
    "mlbamId": 682990,
    "salarySource": "mlbtr-arb",
-   "war": 1.4,
-   "ip": 135.6
+   "war": 1.09,
+   "ip": 111.2
   },
   {
    "name": "Grant Anderson",
@@ -394,8 +411,8 @@
    "salaryPrevYear": 616191,
    "mlbamId": 688107,
    "salarySource": "minimum",
-   "war": 1.93,
-   "ip": 145.7
+   "war": 1.76,
+   "ip": 133.4
   },
   {
    "name": "Brandon Lockridge",
@@ -427,7 +444,7 @@
    "mlbamId": 694477,
    "salarySource": "minimum",
    "war": 0.39,
-   "ip": 56
+   "ip": 55
   },
   {
    "name": "Jacob Misiorowski",
@@ -458,8 +475,8 @@
    "salaryPrevYear": 676563,
    "mlbamId": 675660,
    "salarySource": "minimum",
-   "war": 1.17,
-   "ip": 97
+   "war": 0.83,
+   "ip": 70.5
   },
   {
    "name": "Logan Henderson",
@@ -490,8 +507,8 @@
    "salaryPrevYear": 600611,
    "mlbamId": 687075,
    "salarySource": "minimum",
-   "war": 0.82,
-   "ip": 77.4
+   "war": 0.66,
+   "ip": 62.1
   },
   {
    "name": "Colton Gordon",
@@ -506,8 +523,8 @@
    "salaryPrevYear": 96860,
    "mlbamId": 676467,
    "salarySource": "minimum",
-   "war": 0.27,
-   "ip": 40
+   "war": 0.13,
+   "ip": 22
   },
   {
    "name": "Brian Fitzpatrick",
@@ -538,8 +555,8 @@
    "salaryPrevYear": 251320,
    "mlbamId": 689441,
    "salarySource": "minimum",
-   "war": 0.26,
-   "ip": 30
+   "war": 0.2,
+   "ip": 23
   },
   {
    "name": "Jeferson Quero",
@@ -554,8 +571,8 @@
    "salaryPrevYear": 75093,
    "mlbamId": 691620,
    "salarySource": "minimum",
-   "war": 0.19,
-   "pa": 64
+   "war": 0.18,
+   "pa": 62
   },
   {
    "name": "Matthew Wood",
@@ -639,8 +656,8 @@
    "mlbamId": 804249,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.12,
-   "ip": 24.5
+   "war": 0.02,
+   "ip": 8
   },
   {
    "name": "Cameron Wagoner",
@@ -656,8 +673,8 @@
    "mlbamId": 687726,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.06,
-   "ip": 16
+   "war": 0.05,
+   "ip": 12
   }
  ],
  "deadMoney": [
@@ -681,8 +698,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 5100000,
-   "taxValue": 5100000,
+   "salary": 4250000,
+   "taxValue": 4250000,
    "note": ""
   },
   {
@@ -697,10 +714,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 118150896,
- "sheetTaxPayroll": 142003488,
- "rowsPayroll": 118150896,
- "rowsTaxPayroll": 142003488,
+ "sheetPayroll": 133800896,
+ "sheetTaxPayroll": 157653488,
+ "rowsPayroll": 133800896,
+ "rowsTaxPayroll": 157653488,
  "minors": [
   {
    "mlbamId": 824620,
@@ -851,16 +868,6 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 669699,
-   "name": "Braden Shewmake",
-   "pos": "ss-3b-2b",
-   "age": 29,
-   "war": 0.4,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 804973,

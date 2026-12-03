@@ -36,8 +36,8 @@
     "type": "opt-out",
     "buyout": 5000000
    },
-   "war": 3.18,
-   "pa": 616
+   "war": 3.19,
+   "pa": 618
   },
   {
    "name": "Francisco Lindor",
@@ -53,7 +53,7 @@
    "walkYear": false,
    "mlbamId": 596019,
    "salarySource": "cots",
-   "war": 4.64,
+   "war": 4.63,
    "pa": 708
   },
   {
@@ -104,8 +104,8 @@
    "walkYear": true,
    "mlbamId": 640455,
    "salarySource": "cots",
-   "war": 1,
-   "ip": 106.3
+   "war": 1.02,
+   "ip": 108.3
   },
   {
    "name": "Kodai Senga",
@@ -377,7 +377,7 @@
    "mlbamId": 681402,
    "salarySource": "minimum",
    "war": 0.01,
-   "ip": 8
+   "ip": 10
   },
   {
    "name": "Pierson Ohl",
@@ -440,8 +440,8 @@
    "salaryPrevYear": 780416,
    "mlbamId": 663795,
    "salarySource": "minimum",
-   "war": 0.03,
-   "ip": 8
+   "war": 0.04,
+   "ip": 12
   },
   {
    "name": "Carson Benge",
@@ -456,8 +456,8 @@
    "salaryPrevYear": 780000,
    "mlbamId": 701807,
    "salarySource": "minimum",
-   "war": 2.7,
-   "pa": 583
+   "war": 2.75,
+   "pa": 592
   },
   {
    "name": "A.J. Ewing",
@@ -521,7 +521,7 @@
    "mlbamId": 702752,
    "salarySource": "minimum",
    "war": 0.06,
-   "ip": 14
+   "ip": 16
   },
   {
    "name": "Jefry Yan",
@@ -536,8 +536,8 @@
    "salaryPrevYear": 213436,
    "mlbamId": 642376,
    "salarySource": "minimum",
-   "war": 0.07,
-   "ip": 10
+   "war": 0.1,
+   "ip": 14
   },
   {
    "name": "Nick Morabito",
@@ -553,7 +553,7 @@
    "mlbamId": 703492,
    "salarySource": "minimum",
    "war": 0.12,
-   "pa": 136
+   "pa": 138
   },
   {
    "name": "Jack Weisenburger",

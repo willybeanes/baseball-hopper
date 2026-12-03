@@ -156,6 +156,27 @@
    "pa": 302
   },
   {
+   "name": "Clay Holmes",
+   "sheetName": "Holmes, Clay",
+   "pos": "rhp-s",
+   "age": 34,
+   "mls": 8.031,
+   "contract": "2 y/$34M (27-28)",
+   "status": "signed",
+   "salary": 17000000,
+   "taxValue": 17000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 605280,
+   "salarySource": "cots",
+   "playerOption": {
+    "type": "player",
+    "buyout": null
+   },
+   "war": 1.74,
+   "ip": 157.4
+  },
+  {
    "name": "Tanner Scott",
    "sheetName": "Scott, Tanner",
    "pos": "lhp-c",
@@ -203,7 +224,7 @@
    "walkYear": false,
    "mlbamId": 669242,
    "salarySource": "cots",
-   "war": 1.1,
+   "war": 1.09,
    "pa": 425
   },
   {
@@ -239,7 +260,7 @@
    "mlbamId": 681624,
    "salarySource": "mlbtr-arb",
    "war": 3.09,
-   "pa": 545
+   "pa": 547
   },
   {
    "name": "Royce Lewis",
@@ -256,8 +277,8 @@
    "cotsEstimate": 4850000,
    "mlbamId": 668904,
    "salarySource": "mlbtr-arb",
-   "war": 0.99,
-   "pa": 327
+   "war": 0.98,
+   "pa": 324
   },
   {
    "name": "Hyeseong Kim",
@@ -568,8 +589,8 @@
    "salaryPrevYear": 221519,
    "mlbamId": 672613,
    "salarySource": "minimum",
-   "war": 0.03,
-   "pa": 10
+   "war": 0.04,
+   "pa": 13
   },
   {
    "name": "Josue De Paula",
@@ -584,7 +605,7 @@
    "salaryPrevYear": 53452,
    "mlbamId": 800543,
    "salarySource": "minimum",
-   "war": 1.16,
+   "war": 1.15,
    "pa": 366
   },
   {
@@ -659,8 +680,8 @@
  "deadMoney": [
   {
    "name": "0- to 3-year players",
-   "salary": 5100000,
-   "taxValue": 5100000,
+   "salary": 4250000,
+   "taxValue": 4250000,
    "note": ""
   },
   {
@@ -680,10 +701,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 369930616,
- "sheetTaxPayroll": 392399886,
- "rowsPayroll": 369930616,
- "rowsTaxPayroll": 392399886,
+ "sheetPayroll": 386080616,
+ "sheetTaxPayroll": 408549886,
+ "rowsPayroll": 386080616,
+ "rowsTaxPayroll": 408549886,
  "minors": [
   {
    "mlbamId": 701394,
@@ -966,6 +987,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 664776,
+   "name": "Jake Cousins",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.16,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 695653,
    "name": "Noah Miller",
    "pos": "ss",
@@ -994,6 +1025,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 677161,
+   "name": "Zack Kelly",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.04,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 680729,

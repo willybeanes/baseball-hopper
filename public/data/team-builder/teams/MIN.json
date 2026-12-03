@@ -16,7 +16,7 @@
    "mlbamId": 680777,
    "salarySource": "cots",
    "war": 2.64,
-   "pa": 457
+   "pa": 458
   },
   {
    "name": "Pablo López",
@@ -100,7 +100,7 @@
    "walkYear": true,
    "mlbamId": 657746,
    "salarySource": "cots",
-   "war": 2.96,
+   "war": 2.95,
    "ip": 168
   },
   {
@@ -169,8 +169,25 @@
    "walkYear": false,
    "mlbamId": 605170,
    "salarySource": "cots",
-   "war": 1.07,
-   "pa": 302
+   "war": 1.06,
+   "pa": 301
+  },
+  {
+   "name": "Steven Okert",
+   "sheetName": "Okert, Steven",
+   "pos": "lhp",
+   "age": 35,
+   "mls": 6.089,
+   "contract": "1 y/$7M (27)+28 cl opt",
+   "status": "signed",
+   "salary": 6000000,
+   "taxValue": 7000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 595345,
+   "salarySource": "cots",
+   "war": 0.21,
+   "ip": 65
   },
   {
    "name": "Taj Bradley",
@@ -178,15 +195,14 @@
    "pos": "rhp-s",
    "age": 26,
    "mls": 3.097,
-   "contract": "A1",
-   "status": "arb",
-   "salary": 4500000,
-   "taxValue": 4500000,
+   "contract": "5 y/$72M (27-31)",
+   "status": "signed",
+   "salary": 4200000,
+   "taxValue": 14400000,
    "salaryPrevYear": 802050,
-   "arbYear": 1,
-   "cotsEstimate": 4400000,
+   "walkYear": false,
    "mlbamId": 671737,
-   "salarySource": "mlbtr-arb",
+   "salarySource": "cots",
    "war": 2.51,
    "ip": 167.1
   },
@@ -214,10 +230,10 @@
    "pos": "rhp",
    "age": 29,
    "mls": 4.017,
-   "contract": "1 y (27)",
+   "contract": "1 y/$1.19M (27)",
    "status": "signed",
-   "salary": 1200000,
-   "taxValue": 1200000,
+   "salary": 1190000,
+   "taxValue": 1190000,
    "salaryPrevYear": 1100000,
    "walkYear": false,
    "mlbamId": 663485,
@@ -231,10 +247,10 @@
    "pos": "rhp",
    "age": 36,
    "mls": 3.165,
-   "contract": "1 y (27)",
+   "contract": "1 y/$925,000 (27)",
    "status": "signed",
-   "salary": 1075000,
-   "taxValue": 1075000,
+   "salary": 925000,
+   "taxValue": 925000,
    "salaryPrevYear": 342066,
    "walkYear": false,
    "mlbamId": 667297,
@@ -527,8 +543,8 @@
    "salaryPrevYear": 216899,
    "mlbamId": 701785,
    "salarySource": "minimum",
-   "war": 2.61,
-   "pa": 490
+   "war": 2.59,
+   "pa": 487
   },
   {
    "name": "Marco Raya",
@@ -654,8 +670,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 9350000,
-   "taxValue": 9350000,
+   "salary": 8500000,
+   "taxValue": 8500000,
    "note": ""
   },
   {
@@ -681,10 +697,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 164551190,
- "sheetTaxPayroll": 189493359,
- "rowsPayroll": 164551190,
- "rowsTaxPayroll": 189493359,
+ "sheetPayroll": 169341190,
+ "sheetTaxPayroll": 205483359,
+ "rowsPayroll": 169341190,
+ "rowsTaxPayroll": 205483359,
  "minors": [
   {
    "mlbamId": 813715,
@@ -817,22 +833,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 802355,
-   "name": "Tanner Schobel",
-   "pos": "2b",
-   "age": 26,
-   "war": 0.36,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 801346,
    "name": "Luis Hernandez",
    "pos": "c",
    "age": 24,
    "war": 0.35,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 802355,
+   "name": "Tanner Schobel",
+   "pos": "2b",
+   "age": 26,
+   "war": 0.35,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -935,6 +951,16 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 676568,
+   "name": "Ricky Vanasco",
+   "pos": "rp",
+   "age": 28,
+   "war": 0.02,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   }
  ]
 }

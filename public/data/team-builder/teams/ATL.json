@@ -33,7 +33,7 @@
    "mlbamId": 621566,
    "salarySource": "cots",
    "war": 2.69,
-   "pa": 622
+   "pa": 621
   },
   {
    "name": "Austin Riley",
@@ -134,8 +134,8 @@
    "walkYear": false,
    "mlbamId": 669221,
    "salarySource": "cots",
-   "war": 1.03,
-   "pa": 246
+   "war": 1.04,
+   "pa": 250
   },
   {
    "name": "Jurickson Profar",
@@ -203,7 +203,7 @@
    "mlbamId": 573262,
    "salarySource": "cots",
    "war": 0.49,
-   "pa": 363
+   "pa": 361
   },
   {
    "name": "Michael Harris II",
@@ -523,8 +523,8 @@
    "salaryPrevYear": 248751,
    "mlbamId": 676551,
    "salarySource": "minimum",
-   "war": 0.07,
-   "pa": 121
+   "war": 0.06,
+   "pa": 112
   },
   {
    "name": "J.R. Ritchie",
@@ -556,7 +556,7 @@
    "mlbamId": 805347,
    "salarySource": "minimum",
    "war": 0.34,
-   "pa": 120
+   "pa": 118
   },
   {
    "name": "Owen Murphy",
@@ -768,7 +768,7 @@
    "name": "Drue Hackenberg",
    "pos": "sp",
    "age": 25,
-   "war": 0.96,
+   "war": 0.97,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -798,7 +798,7 @@
    "name": "Tyler Freeman",
    "pos": "rf-2b",
    "age": 28,
-   "war": 0.83,
+   "war": 0.82,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -832,6 +832,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 666211,
+   "name": "Taylor Trammell",
+   "pos": "lf-cf-rf",
+   "age": 29,
+   "war": 0.6,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 803349,
@@ -908,7 +918,7 @@
    "name": "Vidal Bruján",
    "pos": "ss-3b",
    "age": 29,
-   "war": 0.16,
+   "war": 0.17,
    "pa": 600,
    "salary": 780000,
    "debuted": true

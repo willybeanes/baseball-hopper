@@ -32,8 +32,8 @@
    "walkYear": true,
    "mlbamId": 650490,
    "salarySource": "cots",
-   "war": 2.47,
-   "pa": 651
+   "war": 2.45,
+   "pa": 648
   },
   {
    "name": "Steven Matz",
@@ -157,7 +157,7 @@
    "cotsEstimate": 3250000,
    "mlbamId": 664076,
    "salarySource": "mlbtr-arb",
-   "war": 0.42,
+   "war": 0.41,
    "ip": 50
   },
   {
@@ -378,8 +378,8 @@
    "salaryPrevYear": 232353,
    "mlbamId": 689414,
    "salarySource": "minimum",
-   "war": 2.56,
-   "pa": 418
+   "war": 2.53,
+   "pa": 414
   },
   {
    "name": "Christian Koss",

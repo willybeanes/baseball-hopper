@@ -67,7 +67,7 @@
    "walkYear": false,
    "mlbamId": 663728,
    "salarySource": "cots",
-   "war": 3.95,
+   "war": 3.94,
    "pa": 507
   },
   {
@@ -137,7 +137,7 @@
    "mlbamId": 672580,
    "salarySource": "cots",
    "war": 2.96,
-   "pa": 528
+   "pa": 530
   },
   {
    "name": "Brendan Donovan",
@@ -174,6 +174,24 @@
    "salarySource": "mlbtr-arb",
    "war": 3.1,
    "ip": 162.1
+  },
+  {
+   "name": "Jose Caballero",
+   "sheetName": "Caballero, Jose",
+   "pos": "2b-ss-3b-rf-lf",
+   "age": 30,
+   "mls": 3.17,
+   "contract": "A2",
+   "status": "arb",
+   "salary": 3700000,
+   "taxValue": 3700000,
+   "salaryPrevYear": 2000000,
+   "arbYear": 2,
+   "cotsEstimate": 4250000,
+   "mlbamId": 676609,
+   "salarySource": "mlbtr-arb",
+   "war": 0.59,
+   "pa": 256
   },
   {
    "name": "Gabe Speier",
@@ -363,8 +381,8 @@
    "salaryPrevYear": 786100,
    "mlbamId": 702284,
    "salarySource": "minimum",
-   "war": 2.82,
-   "pa": 532
+   "war": 2.81,
+   "pa": 530
   },
   {
    "name": "Leo Rivas",
@@ -396,7 +414,7 @@
    "mlbamId": 669208,
    "salarySource": "minimum",
    "war": 0.05,
-   "pa": 58
+   "pa": 59
   },
   {
    "name": "Jhonny Pereda",
@@ -591,25 +609,6 @@
    "ip": 22
   },
   {
-   "name": "Jose Caballero",
-   "sheetName": "Caballero, Jose",
-   "pos": "2b-ss-3b-rf-lf",
-   "age": 30,
-   "mls": 3.17,
-   "contract": "A2",
-   "status": "arb",
-   "salary": 3700000,
-   "taxValue": 3700000,
-   "salaryPrevYear": 2000000,
-   "arbYear": 2,
-   "cotsEstimate": 4250000,
-   "mlbamId": 676609,
-   "salarySource": "mlbtr-arb",
-   "corrected": "RosterResource: moved from NYY",
-   "war": 0.6,
-   "pa": 257
-  },
-  {
    "name": "Jack T. Anderson",
    "sheetName": "",
    "pos": "sp-rp",
@@ -681,10 +680,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 141237381,
- "sheetTaxPayroll": 179594877,
- "rowsPayroll": 141237381,
- "rowsTaxPayroll": 179594877,
+ "sheetPayroll": 144637381,
+ "sheetTaxPayroll": 182994877,
+ "rowsPayroll": 144637381,
+ "rowsTaxPayroll": 182994877,
  "minors": [
   {
    "mlbamId": 815549,
@@ -751,7 +750,7 @@
    "name": "Jonny Farmelo",
    "pos": "of",
    "age": 22,
-   "war": 1.09,
+   "war": 1.1,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -917,6 +916,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 641540,
+   "name": "Dane Dunning",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.09,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 686638,
    "name": "Hunter Fitz-Gerald",
    "pos": "1b",
@@ -937,11 +946,11 @@
    "debuted": false
   },
   {
-   "mlbamId": 641540,
-   "name": "Dane Dunning",
+   "mlbamId": 682769,
+   "name": "Eiberson Castellano",
    "pos": "rp",
-   "age": 32,
-   "war": 0.08,
+   "age": 26,
+   "war": 0,
    "ip": 65,
    "salary": 780000,
    "debuted": true

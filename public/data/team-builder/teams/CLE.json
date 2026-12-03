@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 608070,
    "salarySource": "cots",
-   "war": 3.69,
-   "pa": 586
+   "war": 3.68,
+   "pa": 584
   },
   {
    "name": "Kris Bubic",
@@ -176,8 +176,8 @@
    "cotsEstimate": 3250000,
    "mlbamId": 677587,
    "salarySource": "mlbtr-arb",
-   "war": 2.44,
-   "pa": 494
+   "war": 2.46,
+   "pa": 497
   },
   {
    "name": "Hunter Gaddis",
@@ -212,8 +212,8 @@
    "cotsEstimate": 2510000,
    "mlbamId": 672275,
    "salarySource": "mlbtr-arb",
-   "war": 2.53,
-   "pa": 397
+   "war": 2.51,
+   "pa": 394
   },
   {
    "name": "Colin Holderman",
@@ -475,7 +475,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 800050,
    "salarySource": "minimum",
-   "war": 3.08,
+   "war": 3.07,
    "pa": 512
   },
   {
@@ -491,8 +491,8 @@
    "salaryPrevYear": 638183,
    "mlbamId": 683953,
    "salarySource": "minimum",
-   "war": 2.72,
-   "pa": 503
+   "war": 2.76,
+   "pa": 511
   },
   {
    "name": "Petey Halpin",
@@ -508,7 +508,7 @@
    "mlbamId": 690984,
    "salarySource": "minimum",
    "war": 0.51,
-   "pa": 226
+   "pa": 229
   },
   {
    "name": "C.J. Kayfus",
@@ -686,7 +686,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.08,
-   "pa": 52
+   "pa": 54
   },
   {
    "name": "Justin Campbell",

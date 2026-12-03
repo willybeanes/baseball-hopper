@@ -140,8 +140,8 @@
    "cotsEstimate": 7275000,
    "mlbamId": 679529,
    "salarySource": "mlbtr-arb",
-   "war": 1.03,
-   "pa": 539
+   "war": 1.05,
+   "pa": 548
   },
   {
    "name": "Zach McKinstry",
@@ -228,7 +228,7 @@
    "cotsEstimate": 3750000,
    "mlbamId": 681481,
    "salarySource": "mlbtr-arb",
-   "war": 0.85,
+   "war": 0.84,
    "pa": 386
   },
   {
@@ -350,8 +350,8 @@
    "cotsEstimate": 1250000,
    "mlbamId": 681857,
    "salarySource": "mlbtr-arb",
-   "war": 0.4,
-   "ip": 32.1
+   "war": 0.45,
+   "ip": 36.1
   },
   {
    "name": "Wenceel Pérez",
@@ -448,8 +448,8 @@
    "salaryPrevYear": 566746,
    "mlbamId": 680744,
    "salarySource": "minimum",
-   "war": 0.02,
-   "ip": 23
+   "war": 0.03,
+   "ip": 28
   },
   {
    "name": "River Ryan",
@@ -512,8 +512,8 @@
    "salaryPrevYear": 1300000,
    "mlbamId": 646241,
    "salarySource": "minimum",
-   "war": 0.1,
-   "ip": 21
+   "war": 0.11,
+   "ip": 25
   },
   {
    "name": "Ben Malgeri",
@@ -528,8 +528,8 @@
    "salaryPrevYear": 404599,
    "mlbamId": 701162,
    "salarySource": "minimum",
-   "war": 0.42,
-   "pa": 202
+   "war": 0.38,
+   "pa": 183
   },
   {
    "name": "Eduardo Valencia",
@@ -577,7 +577,7 @@
    "mlbamId": 814430,
    "salarySource": "minimum",
    "war": 0.1,
-   "pa": 74
+   "pa": 71
   },
   {
    "name": "Andrew Sears",
@@ -658,8 +658,8 @@
    "mlbamId": 801194,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.47,
-   "pa": 110
+   "war": 0.39,
+   "pa": 93
   },
   {
    "name": "Peyton Graham",
@@ -837,17 +837,7 @@
    "name": "Trey Sweeney",
    "pos": "ss",
    "age": 27,
-   "war": 0.77,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
-   "mlbamId": 691907,
-   "name": "Tsung-Che Cheng",
-   "pos": "ss",
-   "age": 25,
-   "war": 0.75,
+   "war": 0.76,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -861,6 +851,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 691907,
+   "name": "Tsung-Che Cheng",
+   "pos": "ss",
+   "age": 25,
+   "war": 0.74,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 702477,
@@ -931,6 +931,26 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 642759,
+   "name": "Julian Fernández",
+   "pos": "rp",
+   "age": 31,
+   "war": 0.43,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
+   "mlbamId": 697811,
+   "name": "Dylan Ross",
+   "pos": "rp",
+   "age": 26,
+   "war": 0.42,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 802991,

@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 592518,
    "salarySource": "cots",
-   "war": 2.71,
-   "pa": 599
+   "war": 2.66,
+   "pa": 584
   },
   {
    "name": "Michael King",
@@ -53,8 +53,8 @@
    "walkYear": false,
    "mlbamId": 593428,
    "salarySource": "cots",
-   "war": 2.47,
-   "pa": 512
+   "war": 2.43,
+   "pa": 505
   },
   {
    "name": "Seiya Suzuki",
@@ -70,8 +70,8 @@
    "walkYear": false,
    "mlbamId": 673548,
    "salarySource": "cots",
-   "war": 2.55,
-   "pa": 611
+   "war": 2.42,
+   "pa": 595
   },
   {
    "name": "Fernando Tatis Jr.",
@@ -87,8 +87,8 @@
    "walkYear": false,
    "mlbamId": 665487,
    "salarySource": "cots",
-   "war": 4.63,
-   "pa": 642
+   "war": 4.97,
+   "pa": 645
   },
   {
    "name": "Joe Musgrove",
@@ -104,7 +104,7 @@
    "walkYear": true,
    "mlbamId": 605397,
    "salarySource": "cots",
-   "war": 2.12,
+   "war": 2.13,
    "ip": 151.1
   },
   {
@@ -155,8 +155,8 @@
    "walkYear": false,
    "mlbamId": 630105,
    "salarySource": "cots",
-   "war": 1.07,
-   "pa": 460
+   "war": 0.67,
+   "pa": 310
   },
   {
    "name": "Jarren Duran",
@@ -173,8 +173,8 @@
    "cotsEstimate": 10850000,
    "mlbamId": 680776,
    "salarySource": "mlbtr-arb",
-   "war": 0.77,
-   "pa": 308
+   "war": 0.9,
+   "pa": 499
   },
   {
    "name": "Mason Miller",
@@ -280,7 +280,7 @@
    "mlbamId": 664034,
    "salarySource": "cots",
    "war": 1.08,
-   "pa": 496
+   "pa": 494
   },
   {
    "name": "Wandy Peralta",
@@ -317,8 +317,8 @@
    "walkYear": false,
    "mlbamId": 823550,
    "salarySource": "cots",
-   "war": 0.29,
-   "pa": 147
+   "war": 0.17,
+   "pa": 91
   },
   {
    "name": "Gavin Sheets",
@@ -334,8 +334,8 @@
    "walkYear": false,
    "mlbamId": 657757,
    "salarySource": "cots",
-   "war": 0.15,
-   "pa": 302
+   "war": 0.13,
+   "pa": 280
   },
   {
    "name": "Freddy Fermin",
@@ -386,7 +386,7 @@
    "walkYear": false,
    "mlbamId": 680802,
    "salarySource": "cots",
-   "war": 0.54,
+   "war": 0.53,
    "ip": 54.4
   },
   {
@@ -404,8 +404,8 @@
    "cotsEstimate": 1500000,
    "mlbamId": 669134,
    "salarySource": "mlbtr-arb",
-   "war": 1.12,
-   "pa": 295
+   "war": 1.16,
+   "pa": 301
   },
   {
    "name": "Jeremiah Estrada",
@@ -472,7 +472,7 @@
    "salaryPrevYear": 808800,
    "mlbamId": 681190,
    "salarySource": "minimum",
-   "war": 0.69,
+   "war": 0.68,
    "ip": 162
   },
   {
@@ -520,8 +520,8 @@
    "salaryPrevYear": 348240,
    "mlbamId": 695238,
    "salarySource": "minimum",
-   "war": -0.03,
-   "pa": 29
+   "war": -0.02,
+   "pa": 14
   },
   {
    "name": "Samad Taylor",
@@ -537,7 +537,7 @@
    "mlbamId": 669392,
    "salarySource": "minimum",
    "war": 0.02,
-   "pa": 221
+   "pa": 200
   },
   {
    "name": "Bradgley Rodriguez",
@@ -568,8 +568,8 @@
    "salaryPrevYear": 205737,
    "mlbamId": 669200,
    "salarySource": "minimum",
-   "war": -0.05,
-   "pa": 63
+   "war": -0.04,
+   "pa": 46
   },
   {
    "name": "Dustin Harris",
@@ -585,7 +585,7 @@
    "mlbamId": 687957,
    "salarySource": "minimum",
    "war": 0.23,
-   "pa": 182
+   "pa": 164
   },
   {
    "name": "Jase Bowen",
@@ -600,8 +600,8 @@
    "salaryPrevYear": 492193,
    "mlbamId": 687749,
    "salarySource": "minimum",
-   "war": -0.05,
-   "pa": 58
+   "war": -0.04,
+   "pa": 48
   },
   {
    "name": "Rodolfo Durán",
@@ -632,8 +632,8 @@
    "salaryPrevYear": 112620,
    "mlbamId": 806956,
    "salarySource": "minimum",
-   "war": 1.32,
-   "pa": 325
+   "war": 1.36,
+   "pa": 303
   },
   {
    "name": "Luis Gutierrez",
@@ -835,10 +835,20 @@
    "name": "Enmanuel Pinales",
    "pos": "sp",
    "age": 26,
-   "war": 0.41,
+   "war": 0.4,
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 681962,
+   "name": "Vinny Capra",
+   "pos": "3b-ss",
+   "age": 30,
+   "war": 0.21,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 691410,
@@ -879,6 +889,16 @@
    "pa": 450,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 666659,
+   "name": "Sauryn Lao",
+   "pos": "rp",
+   "age": 27,
+   "war": 0.09,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 691000,

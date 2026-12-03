@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 641355,
    "salarySource": "cots",
-   "war": 2.93,
-   "pa": 581
+   "war": 2.82,
+   "pa": 567
   },
   {
    "name": "Aaron Judge",
@@ -134,8 +134,8 @@
    "walkYear": false,
    "mlbamId": 650333,
    "salarySource": "cots",
-   "war": 2.97,
-   "pa": 621
+   "war": 2.98,
+   "pa": 616
   },
   {
    "name": "Max Fried",
@@ -169,8 +169,8 @@
    "cotsEstimate": 10250000,
    "mlbamId": 671277,
    "salarySource": "mlbtr-arb",
-   "war": 1.87,
-   "pa": 417
+   "war": 1.84,
+   "pa": 415
   },
   {
    "name": "Jonathan Loáisiga",
@@ -188,6 +188,23 @@
    "salarySource": "cots",
    "war": 0.45,
    "ip": 62
+  },
+  {
+   "name": "Paul Blackburn",
+   "sheetName": "Blackburn, Paul",
+   "pos": "rhp-s",
+   "age": 33,
+   "mls": 7.018,
+   "contract": "2 y/$12M (27-28)",
+   "status": "signed",
+   "salary": 6000000,
+   "taxValue": 6000000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 621112,
+   "salarySource": "cots",
+   "war": 0.26,
+   "ip": 73
   },
   {
    "name": "Clarke Schmidt",
@@ -310,8 +327,26 @@
    "cotsEstimate": 2250000,
    "mlbamId": 671218,
    "salarySource": "mlbtr-arb",
-   "war": 1.16,
-   "pa": 429
+   "war": 1.15,
+   "pa": 427
+  },
+  {
+   "name": "Michael Rucker",
+   "sheetName": "Rucker, Michael",
+   "pos": "rhp",
+   "age": 33,
+   "mls": 3.069,
+   "contract": "A1",
+   "status": "arb",
+   "salary": 800000,
+   "taxValue": 800000,
+   "salaryPrevYear": 466311,
+   "arbYear": 1,
+   "cotsEstimate": 850000,
+   "mlbamId": 621074,
+   "salarySource": "mlbtr-arb",
+   "war": 0.06,
+   "ip": 16
   },
   {
    "name": "Max Schuemann",
@@ -342,8 +377,8 @@
    "salaryPrevYear": 845800,
    "mlbamId": 700250,
    "salarySource": "minimum",
-   "war": 3.45,
-   "pa": 645
+   "war": 3.21,
+   "pa": 608
   },
   {
    "name": "Jasson Domínguez",
@@ -407,7 +442,7 @@
    "mlbamId": 645305,
    "salarySource": "minimum",
    "war": 0.42,
-   "pa": 119
+   "pa": 120
   },
   {
    "name": "Yerry De Los Santos",
@@ -502,8 +537,8 @@
    "salaryPrevYear": 477350,
    "mlbamId": 682987,
    "salarySource": "minimum",
-   "war": 1.46,
-   "pa": 392
+   "war": 1.42,
+   "pa": 384
   },
   {
    "name": "Marco Luciano",
@@ -518,8 +553,24 @@
    "salaryPrevYear": null,
    "mlbamId": 682617,
    "salarySource": "minimum",
-   "war": 0.17,
-   "pa": 61
+   "war": 0.18,
+   "pa": 65
+  },
+  {
+   "name": "Philip Abner",
+   "sheetName": "Abner, Philip",
+   "pos": "lhp",
+   "age": 25,
+   "mls": 0.064,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 691769,
+   "salarySource": "minimum",
+   "war": -0.03,
+   "ip": 8
   },
   {
    "name": "George Lombard Jr.",
@@ -550,8 +601,8 @@
    "salaryPrevYear": 151713,
    "mlbamId": 695684,
    "salarySource": "minimum",
-   "war": 0.2,
-   "ip": 23.9
+   "war": 0.23,
+   "ip": 27.9
   },
   {
    "name": "Brendan Beck",
@@ -566,8 +617,8 @@
    "salaryPrevYear": 255151,
    "mlbamId": 694341,
    "salarySource": "minimum",
-   "war": 0.1,
-   "ip": 19.1
+   "war": 0.11,
+   "ip": 21.1
   },
   {
    "name": "Garrett Martin",
@@ -583,8 +634,8 @@
    "mlbamId": 682003,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.05,
-   "pa": 40
+   "war": 0.02,
+   "pa": 28
   },
   {
    "name": "Carlos Lagrange",
@@ -619,42 +670,6 @@
    "corrected": "Added from RosterResource",
    "war": 0.01,
    "ip": 8
-  },
-  {
-   "name": "Michael Rucker",
-   "sheetName": "Rucker, Michael",
-   "pos": "rhp",
-   "age": 33,
-   "mls": 3.069,
-   "contract": "A1",
-   "status": "arb",
-   "salary": 800000,
-   "taxValue": 800000,
-   "salaryPrevYear": 466311,
-   "arbYear": 1,
-   "cotsEstimate": 850000,
-   "mlbamId": 621074,
-   "salarySource": "mlbtr-arb",
-   "corrected": "RosterResource: moved from SEA",
-   "war": 0.06,
-   "ip": 16
-  },
-  {
-   "name": "Philip Abner",
-   "sheetName": "Abner, Philip",
-   "pos": "lhp",
-   "age": 25,
-   "mls": 0.064,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 691769,
-   "salarySource": "minimum",
-   "corrected": "RosterResource: moved from BAL",
-   "war": -0.03,
-   "ip": 8
   }
  ],
  "deadMoney": [
@@ -666,8 +681,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 5950000,
-   "taxValue": 5950000,
+   "salary": 5100000,
+   "taxValue": 5100000,
    "note": ""
   },
   {
@@ -687,10 +702,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 290808333,
- "sheetTaxPayroll": 328046701,
- "rowsPayroll": 290808333,
- "rowsTaxPayroll": 328046701,
+ "sheetPayroll": 292558333,
+ "sheetTaxPayroll": 329796701,
+ "rowsPayroll": 292558333,
+ "rowsTaxPayroll": 329796701,
  "minors": [
   {
    "mlbamId": 701778,

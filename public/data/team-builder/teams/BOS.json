@@ -49,8 +49,8 @@
    "walkYear": true,
    "mlbamId": 807799,
    "salarySource": "cots",
-   "war": 0.09,
-   "pa": 51
+   "war": 0.23,
+   "pa": 119
   },
   {
    "name": "Willson Contreras",
@@ -83,8 +83,8 @@
    "walkYear": false,
    "mlbamId": 641343,
    "salarySource": "cots",
-   "war": 1.74,
-   "pa": 502
+   "war": 1.78,
+   "pa": 510
   },
   {
    "name": "Ranger Suárez",
@@ -135,8 +135,8 @@
    "cotsEstimate": 10250000,
    "mlbamId": 668939,
    "salarySource": "mlbtr-arb",
-   "war": 3.38,
-   "pa": 464
+   "war": 3.43,
+   "pa": 470
   },
   {
    "name": "Brayan Bello",
@@ -152,8 +152,8 @@
    "walkYear": false,
    "mlbamId": 678394,
    "salarySource": "cots",
-   "war": 1.55,
-   "ip": 149.8
+   "war": 1.54,
+   "ip": 148.8
   },
   {
    "name": "Garrett Whitlock",
@@ -205,8 +205,8 @@
    "cotsEstimate": 4750000,
    "mlbamId": 656557,
    "salarySource": "mlbtr-arb",
-   "war": 1.24,
-   "ip": 102.7
+   "war": 1.14,
+   "ip": 96.7
   },
   {
    "name": "Roman Anthony",
@@ -222,8 +222,8 @@
    "walkYear": false,
    "mlbamId": 701350,
    "salarySource": "cots",
-   "war": 2.8,
-   "pa": 526
+   "war": 2.75,
+   "pa": 528
   },
   {
    "name": "Aaron Civale",
@@ -239,8 +239,8 @@
    "walkYear": false,
    "mlbamId": 650644,
    "salarySource": "cots",
-   "war": 0.72,
-   "ip": 104.3
+   "war": 0.34,
+   "ip": 74.8
   },
   {
    "name": "Ceddanne Rafaela",
@@ -256,8 +256,8 @@
    "walkYear": false,
    "mlbamId": 678882,
    "salarySource": "cots",
-   "war": 2.7,
-   "pa": 517
+   "war": 2.77,
+   "pa": 533
   },
   {
    "name": "Nick Fortes",
@@ -291,8 +291,8 @@
    "walkYear": false,
    "mlbamId": 692225,
    "salarySource": "cots",
-   "war": 0.16,
-   "pa": 64
+   "war": 0.2,
+   "pa": 82
   },
   {
    "name": "Kutter Crawford",
@@ -309,8 +309,8 @@
    "cotsEstimate": 2750000,
    "mlbamId": 676710,
    "salarySource": "mlbtr-arb",
-   "war": 0.37,
-   "ip": 65.6
+   "war": 0.36,
+   "ip": 63.6
   },
   {
    "name": "Andruw Monasterio",
@@ -344,8 +344,8 @@
    "cotsEstimate": 1610000,
    "mlbamId": 671213,
    "salarySource": "mlbtr-arb",
-   "war": 0.1,
-   "pa": 31
+   "war": 0.13,
+   "pa": 41
   },
   {
    "name": "Erik Miller",
@@ -396,8 +396,8 @@
    "walkYear": false,
    "mlbamId": 642201,
    "salarySource": "cots",
-   "war": 0.05,
-   "pa": 34
+   "war": 0.12,
+   "pa": 105
   },
   {
    "name": "Greg Weissert",
@@ -414,8 +414,8 @@
    "cotsEstimate": 1250000,
    "mlbamId": 669711,
    "salarySource": "mlbtr-arb",
-   "war": 0.13,
-   "ip": 50
+   "war": 0.11,
+   "ip": 44
   },
   {
    "name": "Justin Slaten",
@@ -432,8 +432,8 @@
    "cotsEstimate": 1000000,
    "mlbamId": 686580,
    "salarySource": "mlbtr-arb",
-   "war": 0.41,
-   "ip": 52
+   "war": 0.42,
+   "ip": 53
   },
   {
    "name": "Tyron Guerrero",
@@ -450,7 +450,7 @@
    "cotsEstimate": 1000000,
    "mlbamId": 594027,
    "salarySource": "mlbtr-arb",
-   "war": 0.54,
+   "war": 0.53,
    "ip": 56
   },
   {
@@ -467,8 +467,8 @@
    "walkYear": false,
    "mlbamId": 663330,
    "salarySource": "cots",
-   "war": 0.15,
-   "pa": 103
+   "war": 0.18,
+   "pa": 114
   },
   {
    "name": "Jovani Moran",
@@ -531,8 +531,8 @@
    "salaryPrevYear": 507409,
    "mlbamId": 681508,
    "salarySource": "minimum",
-   "war": 0.25,
-   "pa": 86
+   "war": 0.24,
+   "pa": 87
   },
   {
    "name": "Nick Sogard",
@@ -611,8 +611,8 @@
    "salaryPrevYear": 458195,
    "mlbamId": 687941,
    "salarySource": "minimum",
-   "war": 0.26,
-   "ip": 41.5
+   "war": 0.2,
+   "ip": 30.8
   },
   {
    "name": "Tyler Samaniego",
@@ -628,7 +628,7 @@
    "mlbamId": 701719,
    "salarySource": "minimum",
    "war": 0.01,
-   "ip": 22
+   "ip": 18
   },
   {
    "name": "Wyatt Olds",
@@ -644,7 +644,7 @@
    "mlbamId": 681544,
    "salarySource": "minimum",
    "war": 0.01,
-   "ip": 36
+   "ip": 28
   },
   {
    "name": "Jedixson Paez",
@@ -659,8 +659,8 @@
    "salaryPrevYear": 20676,
    "mlbamId": 699151,
    "salarySource": "minimum",
-   "war": 0.33,
-   "ip": 36.3
+   "war": 0.24,
+   "ip": 25.2
   }
  ],
  "deadMoney": [
@@ -731,8 +731,18 @@
    "name": "Henry Godbout",
    "pos": "ss",
    "age": 23,
-   "war": 2.33,
+   "war": 2.34,
    "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 695721,
+   "name": "Gage Ziehl",
+   "pos": "sp",
+   "age": 24,
+   "war": 2.17,
+   "ip": 200,
    "salary": 780000,
    "debuted": false
   },
@@ -851,7 +861,7 @@
    "name": "Tsung-Che Cheng",
    "pos": "ss",
    "age": 25,
-   "war": 0.75,
+   "war": 0.74,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -883,16 +893,6 @@
    "age": 23,
    "war": 0.49,
    "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 695721,
-   "name": "Gage Ziehl",
-   "pos": "rp",
-   "age": 24,
-   "war": 0.46,
-   "ip": 65,
    "salary": 780000,
    "debuted": false
   },
@@ -967,11 +967,21 @@
    "debuted": false
   },
   {
+   "mlbamId": 683093,
+   "name": "Hayden Mullins",
+   "pos": "rp",
+   "age": 26,
+   "war": 0.24,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 813536,
    "name": "Juan Valera",
    "pos": "sp",
    "age": 21,
-   "war": 0.24,
+   "war": 0.23,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -1003,16 +1013,6 @@
    "age": 23,
    "war": 0,
    "pa": 450,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 683093,
-   "name": "Hayden Mullins",
-   "pos": "rp",
-   "age": 26,
-   "war": 0,
-   "ip": 65,
    "salary": 780000,
    "debuted": false
   }

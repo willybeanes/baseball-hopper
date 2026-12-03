@@ -68,8 +68,8 @@
    "walkYear": true,
    "mlbamId": 664126,
    "salarySource": "cots",
-   "war": 0.47,
-   "ip": 52
+   "war": 0.37,
+   "ip": 42
   },
   {
    "name": "Matthew Liberatore",
@@ -86,8 +86,8 @@
    "cotsEstimate": 3260000,
    "mlbamId": 669461,
    "salarySource": "mlbtr-arb",
-   "war": 1.46,
-   "ip": 130.1
+   "war": 1.45,
+   "ip": 129.1
   },
   {
    "name": "Griffin Canning",
@@ -139,7 +139,7 @@
    "cotsEstimate": 3000000,
    "mlbamId": 691026,
    "salarySource": "mlbtr-arb",
-   "war": 2.68,
+   "war": 2.67,
    "pa": 511
   },
   {
@@ -225,7 +225,7 @@
    "mlbamId": 677865,
    "salarySource": "minimum",
    "war": -0.02,
-   "ip": 45
+   "ip": 43
   },
   {
    "name": "George Soriano",
@@ -240,8 +240,8 @@
    "salaryPrevYear": 793350,
    "mlbamId": 666277,
    "salarySource": "minimum",
-   "war": 0.2,
-   "ip": 64
+   "war": 0.19,
+   "ip": 62
   },
   {
    "name": "José Fermín",
@@ -256,8 +256,8 @@
    "salaryPrevYear": 792350,
    "mlbamId": 665877,
    "salarySource": "minimum",
-   "war": 0.75,
-   "pa": 241
+   "war": 0.79,
+   "pa": 252
   },
   {
    "name": "Victor Scott II",
@@ -273,7 +273,7 @@
    "mlbamId": 687363,
    "salarySource": "minimum",
    "war": 0.18,
-   "pa": 194
+   "pa": 196
   },
   {
    "name": "Ryan Fernandez",
@@ -337,7 +337,7 @@
    "mlbamId": 700669,
    "salarySource": "minimum",
    "war": 0.12,
-   "ip": 72
+   "ip": 70
   },
   {
    "name": "Everson Pereira",
@@ -353,7 +353,7 @@
    "mlbamId": 677592,
    "salarySource": "minimum",
    "war": 0.17,
-   "pa": 176
+   "pa": 177
   },
   {
    "name": "Thomas Saggese",
@@ -384,8 +384,8 @@
    "salaryPrevYear": 539228,
    "mlbamId": 694335,
    "salarySource": "minimum",
-   "war": 0.16,
-   "ip": 35
+   "war": 0.14,
+   "ip": 30
   },
   {
    "name": "Nathan Church",
@@ -416,8 +416,8 @@
    "salaryPrevYear": 303601,
    "mlbamId": 690916,
    "salarySource": "minimum",
-   "war": 0.95,
-   "ip": 111.3
+   "war": 0.94,
+   "ip": 110.3
   },
   {
    "name": "Bryan Torres",
@@ -481,7 +481,7 @@
    "mlbamId": 703725,
    "salarySource": "minimum",
    "war": 0.35,
-   "ip": 63
+   "ip": 62
   },
   {
    "name": "Cade Winquest",
@@ -496,8 +496,8 @@
    "salaryPrevYear": 133476,
    "mlbamId": 685464,
    "salarySource": "minimum",
-   "war": 0.21,
-   "ip": 54
+   "war": 0.13,
+   "ip": 33
   },
   {
    "name": "Joshua Báez",
@@ -512,8 +512,8 @@
    "salaryPrevYear": 232165,
    "mlbamId": 695491,
    "salarySource": "minimum",
-   "war": 1.25,
-   "pa": 434
+   "war": 1.24,
+   "pa": 432
   },
   {
    "name": "Quinn Mathews",
@@ -544,8 +544,8 @@
    "salaryPrevYear": null,
    "mlbamId": 700842,
    "salarySource": "minimum",
-   "war": 0.45,
-   "ip": 37.7
+   "war": 0.41,
+   "ip": 33.7
   },
   {
    "name": "Brycen Mautz",
@@ -561,7 +561,7 @@
    "mlbamId": 802408,
    "salarySource": "minimum",
    "war": -0.01,
-   "ip": 25
+   "ip": 23
   },
   {
    "name": "Leo Bernal",
@@ -593,7 +593,7 @@
    "mlbamId": 687309,
    "salarySource": "minimum",
    "war": 0.04,
-   "ip": 22
+   "ip": 20
   },
   {
    "name": "Hancel Rincon",
@@ -641,8 +641,8 @@
    "mlbamId": 800305,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.23,
-   "pa": 91
+   "war": 0.26,
+   "pa": 102
   },
   {
    "name": "Jacob Odle",
@@ -786,6 +786,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 677337,
+   "name": "Pete Hansen",
+   "pos": "sp",
+   "age": 26,
+   "war": 1.45,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 815119,
    "name": "Tanner Franklin",
    "pos": "sp",
@@ -866,16 +876,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 693409,
-   "name": "César Prieto",
-   "pos": "3b",
-   "age": 28,
-   "war": 0.97,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 701481,
    "name": "Ryan Campos",
    "pos": "c",
@@ -894,6 +894,16 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 693409,
+   "name": "César Prieto",
+   "pos": "3b",
+   "age": 28,
+   "war": 0.74,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 801078,
@@ -1006,16 +1016,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 677337,
-   "name": "Pete Hansen",
-   "pos": "rp",
-   "age": 26,
-   "war": 0.22,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 802469,
    "name": "Travis Honeyman",
    "pos": "lf",
@@ -1024,6 +1024,16 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 691008,
+   "name": "Max Rajcic",
+   "pos": "rp",
+   "age": 25,
+   "war": 0.16,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 803679,

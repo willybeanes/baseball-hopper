@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:44:00.914Z",
+  "updatedAt": "2026-12-03T12:24:27.796Z",
   "sheetsCollected": "2026-10-03",
   "targetYear": 2027,
   "taxThreshold": {
@@ -78,19 +78,23 @@
     "label": "Steamer projection for 2027",
     "note": "Minor leaguers use Steamer's full-time version (600 PA, 200 IP as a starter or 65 in relief), because plain Steamer gives most of them almost no big-league time.",
     "url": "https://www.fangraphs.com/projections?type=steamer",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "players": 9335
   },
   "staleTeams": {
     "CIN": [
-      "CIN: payroll rows add up to $98.669M but the sheet says $100.669M"
+      "CIN: payroll rows add up to $99.069M but the sheet says $101.069M"
     ],
     "LAA": [
       "LAA: payroll rows add up to $108.699M but the sheet says $106.199M",
       "LAA: tax payroll rows add up to $127.291M but the sheet says $124.791M"
     ],
     "NYM": [
-      "NYM: tax payroll rows add up to $378.788M but the sheet says $380.788M"
+      "NYM: tax payroll rows add up to $382.288M but the sheet says $384.288M"
+    ],
+    "TB": [
+      "TB: payroll rows add up to $114.055M but the sheet says $112.030M",
+      "TB: tax payroll rows add up to $129.967M but the sheet says $127.942M"
     ]
   },
   "sources": {

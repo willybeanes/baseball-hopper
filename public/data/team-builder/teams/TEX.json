@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 594798,
    "salarySource": "cots",
-   "war": 4.1,
+   "war": 4.09,
    "ip": 178.7
   },
   {
@@ -49,7 +49,7 @@
    "walkYear": true,
    "mlbamId": 543135,
    "salarySource": "cots",
-   "war": 2.57,
+   "war": 2.56,
    "ip": 150.8
   },
   {
@@ -67,7 +67,7 @@
    "mlbamId": 607043,
    "salarySource": "cots",
    "war": 1.85,
-   "pa": 631
+   "pa": 630
   },
   {
    "name": "Shota Imanaga",
@@ -75,9 +75,9 @@
    "pos": "lhp-s",
    "age": 33,
    "mls": 3,
-   "contract": "3 y/$51M (27-29)",
+   "contract": "3 y/$51M (27-29)+30 m opt",
    "status": "signed",
-   "salary": 17000000,
+   "salary": 9000000,
    "taxValue": 17000000,
    "salaryPrevYear": null,
    "walkYear": false,
@@ -211,6 +211,23 @@
    "pa": 313
   },
   {
+   "name": "Luke Raley",
+   "sheetName": "Raley, Luke",
+   "pos": "rf-1b-cf",
+   "age": 32,
+   "mls": 4.106,
+   "contract": "1 y/$3.25M (27)",
+   "status": "signed",
+   "salary": 3250000,
+   "taxValue": 3250000,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 670042,
+   "salarySource": "cots",
+   "war": 0.42,
+   "pa": 292
+  },
+  {
    "name": "Jake Latz",
    "sheetName": "Latz, Jake",
    "pos": "lhp",
@@ -244,22 +261,6 @@
    "salarySource": "cots",
    "war": 0.47,
    "pa": 245
-  },
-  {
-   "name": "Luke Raley",
-   "sheetName": "Raley, Luke",
-   "pos": "rf-1b-cf",
-   "age": 32,
-   "mls": 4.106,
-   "contract": "1 y (27)",
-   "status": "arb",
-   "salary": 3100000,
-   "taxValue": 3100000,
-   "salaryPrevYear": null,
-   "mlbamId": 670042,
-   "salarySource": "mlbtr-arb",
-   "war": 0.42,
-   "pa": 292
   },
   {
    "name": "Evan Carter",
@@ -556,6 +557,22 @@
    "ip": 25
   },
   {
+   "name": "Hayden Harris",
+   "sheetName": "Harris, Hayden",
+   "pos": "lhp",
+   "age": 28,
+   "mls": 0.029,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 802686,
+   "salarySource": "minimum",
+   "war": 0,
+   "ip": 8
+  },
+  {
    "name": "Winston Santos",
    "sheetName": "Santos, Winston",
    "pos": "rhp",
@@ -650,23 +667,6 @@
    "salarySource": "minimum",
    "war": 0,
    "ip": 1
-  },
-  {
-   "name": "Hayden Harris",
-   "sheetName": "",
-   "pos": "lhp",
-   "age": 28,
-   "mls": 0.029,
-   "contract": "Added to the 40-man",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 802686,
-   "salarySource": "minimum",
-   "corrected": "Added from RosterResource",
-   "war": 0,
-   "ip": 8
   }
  ],
  "deadMoney": [
@@ -690,8 +690,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 7650000,
-   "taxValue": 7650000,
+   "salary": 6800000,
+   "taxValue": 6800000,
    "note": ""
   },
   {
@@ -711,10 +711,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 190735000,
- "sheetTaxPayroll": 208651667,
- "rowsPayroll": 190735000,
- "rowsTaxPayroll": 208651667,
+ "sheetPayroll": 185135000,
+ "sheetTaxPayroll": 211051667,
+ "rowsPayroll": 185135000,
+ "rowsTaxPayroll": 211051667,
  "minors": [
   {
    "mlbamId": 806964,
@@ -861,7 +861,7 @@
    "name": "Austin Bergner",
    "pos": "sp",
    "age": 30,
-   "war": 0.46,
+   "war": 0.47,
    "ip": 200,
    "salary": 780000,
    "debuted": false

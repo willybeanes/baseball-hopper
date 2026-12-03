@@ -138,6 +138,40 @@
    "ip": 1
   },
   {
+   "name": "Gleyber Torres",
+   "sheetName": "Torres, Gleyber",
+   "pos": "2b",
+   "age": 30,
+   "mls": 8.162,
+   "contract": "1 y/$12M (27)",
+   "status": "signed",
+   "salary": 12000000,
+   "taxValue": 12000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 650402,
+   "salarySource": "cots",
+   "war": 1.66,
+   "pa": 554
+  },
+  {
+   "name": "Daulton Varsho",
+   "sheetName": "Varsho, Daulton",
+   "pos": "lf-cf",
+   "age": 29,
+   "mls": 6.128,
+   "contract": "1 y/$12M (27)",
+   "status": "signed",
+   "salary": 12000000,
+   "taxValue": 12000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 662139,
+   "salarySource": "cots",
+   "war": 0.93,
+   "pa": 456
+  },
+  {
    "name": "Jhoan Duran",
    "sheetName": "Duran, Jhoan",
    "pos": "rhp-c",
@@ -154,6 +188,23 @@
    "salarySource": "mlbtr-arb",
    "war": 1.47,
    "ip": 66
+  },
+  {
+   "name": "Ramón Laureano",
+   "sheetName": "Laureano, Ramón",
+   "pos": "rf-lf-cf",
+   "age": 32,
+   "mls": 7.159,
+   "contract": "1 y/$10M (27)",
+   "status": "signed",
+   "salary": 10000000,
+   "taxValue": 10000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 657656,
+   "salarySource": "cots",
+   "war": 0.36,
+   "pa": 317
   },
   {
    "name": "Bryson Stott",
@@ -188,8 +239,8 @@
    "cotsEstimate": 7750000,
    "mlbamId": 669016,
    "salarySource": "mlbtr-arb",
-   "war": 1.02,
-   "pa": 471
+   "war": 0.88,
+   "pa": 418
   },
   {
    "name": "Cristopher Sánchez",
@@ -239,8 +290,8 @@
    "walkYear": false,
    "mlbamId": 656537,
    "salarySource": "cots",
-   "war": -0.13,
-   "pa": 211
+   "war": -0.1,
+   "pa": 169
   },
   {
    "name": "Tanner Banks",
@@ -404,8 +455,8 @@
    "salaryPrevYear": 48143,
    "mlbamId": 687515,
    "salarySource": "minimum",
-   "war": -0.07,
-   "pa": 72
+   "war": -0.05,
+   "pa": 52
   },
   {
    "name": "Justin Crawford",
@@ -420,8 +471,8 @@
    "salaryPrevYear": 780000,
    "mlbamId": 702222,
    "salarySource": "minimum",
-   "war": 1.15,
-   "pa": 396
+   "war": 0.97,
+   "pa": 333
   },
   {
    "name": "Shay Whitcomb",
@@ -452,8 +503,8 @@
    "salaryPrevYear": 132310,
    "mlbamId": 670224,
    "salarySource": "minimum",
-   "war": -0.02,
-   "pa": 49
+   "war": -0.01,
+   "pa": 32
   },
   {
    "name": "Andrew Painter",
@@ -484,7 +535,7 @@
    "salaryPrevYear": 505294,
    "mlbamId": 679775,
    "salarySource": "minimum",
-   "war": 0.08,
+   "war": 0.07,
    "ip": 20
   },
   {
@@ -500,8 +551,8 @@
    "salaryPrevYear": 302596,
    "mlbamId": 805249,
    "salarySource": "minimum",
-   "war": 0,
-   "pa": 60
+   "war": 0.03,
+   "pa": 48
   },
   {
    "name": "Felix Reyes",
@@ -516,8 +567,8 @@
    "salaryPrevYear": 170368,
    "mlbamId": 694025,
    "salarySource": "minimum",
-   "war": 0.09,
-   "pa": 142
+   "war": 0.02,
+   "pa": 51
   },
   {
    "name": "Alan Rangel",
@@ -565,7 +616,7 @@
    "mlbamId": 687282,
    "salarySource": "minimum",
    "war": -0.01,
-   "pa": 70
+   "pa": 39
   },
   {
    "name": "Bryan Rincon",
@@ -580,8 +631,8 @@
    "salaryPrevYear": null,
    "mlbamId": 804858,
    "salarySource": "minimum",
-   "war": 0.13,
-   "pa": 59
+   "war": 0.14,
+   "pa": 61
   },
   {
    "name": "Johan Rojas",
@@ -597,8 +648,8 @@
    "mlbamId": 679032,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.02,
-   "pa": 33
+   "war": 0.01,
+   "pa": 23
   }
  ],
  "deadMoney": [
@@ -610,8 +661,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 6800000,
-   "taxValue": 6800000,
+   "salary": 4250000,
+   "taxValue": 4250000,
    "note": ""
   },
   {
@@ -631,10 +682,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 262778618,
- "sheetTaxPayroll": 282887221,
- "rowsPayroll": 262778618,
- "rowsTaxPayroll": 282887221,
+ "sheetPayroll": 294228618,
+ "sheetTaxPayroll": 314337221,
+ "rowsPayroll": 294228618,
+ "rowsTaxPayroll": 314337221,
  "minors": [
   {
    "mlbamId": 691627,
@@ -651,7 +702,7 @@
    "name": "Aidan Miller",
    "pos": "ss",
    "age": 23,
-   "war": 1.83,
+   "war": 1.72,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -671,7 +722,7 @@
    "name": "Cody Bowker",
    "pos": "sp",
    "age": 23,
-   "war": 1.3,
+   "war": 1.29,
    "ip": 200,
    "salary": 780000,
    "debuted": false
@@ -821,7 +872,7 @@
    "name": "Geoff Hartlieb",
    "pos": "rp",
    "age": 33,
-   "war": 0.16,
+   "war": 0.15,
    "ip": 65,
    "salary": 780000,
    "debuted": true

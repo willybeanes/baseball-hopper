@@ -33,7 +33,7 @@
    "mlbamId": 596142,
    "salarySource": "cots",
    "war": 0.53,
-   "pa": 208
+   "pa": 205
   },
   {
    "name": "Otto Lopez",
@@ -54,6 +54,23 @@
    "pa": 610
   },
   {
+   "name": "Randal Grichuk",
+   "sheetName": "Grichuk, Randal",
+   "pos": "rf-lf",
+   "age": 35,
+   "mls": 12.033,
+   "contract": "1 y/$5M (27)",
+   "status": "signed",
+   "salary": 5000000,
+   "taxValue": 5000000,
+   "salaryPrevYear": null,
+   "walkYear": true,
+   "mlbamId": 545341,
+   "salarySource": "cots",
+   "war": 0.21,
+   "pa": 208
+  },
+  {
    "name": "Anthony Bender",
    "sheetName": "Bender, Anthony",
    "pos": "rhp",
@@ -68,8 +85,8 @@
    "cotsEstimate": 3810000,
    "mlbamId": 669622,
    "salarySource": "mlbtr-arb",
-   "war": 0.44,
-   "ip": 54
+   "war": 0.45,
+   "ip": 56
   },
   {
    "name": "Xavier Edwards",
@@ -104,7 +121,7 @@
    "mlbamId": 545121,
    "salarySource": "cots",
    "war": 0.23,
-   "pa": 285
+   "pa": 277
   },
   {
    "name": "Max Meyer",
@@ -175,8 +192,8 @@
    "cotsEstimate": 2404200,
    "mlbamId": 669065,
    "salarySource": "mlbtr-arb",
-   "war": 0.99,
-   "pa": 503
+   "war": 0.98,
+   "pa": 499
   },
   {
    "name": "Javier Sanoja",
@@ -192,8 +209,8 @@
    "walkYear": false,
    "mlbamId": 691594,
    "salarySource": "cots",
-   "war": 1.94,
-   "pa": 468
+   "war": 2,
+   "pa": 466
   },
   {
    "name": "Victor Vodnik",
@@ -210,8 +227,8 @@
    "cotsEstimate": 1100000,
    "mlbamId": 680767,
    "salarySource": "mlbtr-arb",
-   "war": 0.25,
-   "ip": 58
+   "war": 0.27,
+   "ip": 61
   },
   {
    "name": "Esteury Ruiz",
@@ -228,8 +245,8 @@
    "cotsEstimate": 1000000,
    "mlbamId": 665923,
    "salarySource": "mlbtr-arb",
-   "war": 0.16,
-   "pa": 229
+   "war": 0.17,
+   "pa": 226
   },
   {
    "name": "Andrew Nardi",
@@ -261,8 +278,8 @@
    "salaryPrevYear": 809000,
    "mlbamId": 678692,
    "salarySource": "minimum",
-   "war": 0.6,
-   "ip": 60
+   "war": 0.59,
+   "ip": 59
   },
   {
    "name": "Tyler Phillips",
@@ -309,8 +326,8 @@
    "salaryPrevYear": 786000,
    "mlbamId": 665052,
    "salarySource": "minimum",
-   "war": 0.98,
-   "pa": 447
+   "war": 1.01,
+   "pa": 443
   },
   {
    "name": "Heriberto Hernandez",
@@ -325,8 +342,8 @@
    "salaryPrevYear": 759190,
    "mlbamId": 681715,
    "salarySource": "minimum",
-   "war": 1.25,
-   "pa": 485
+   "war": 1.24,
+   "pa": 484
   },
   {
    "name": "Ryan Gusto",
@@ -341,8 +358,8 @@
    "salaryPrevYear": 528617,
    "mlbamId": 687473,
    "salarySource": "minimum",
-   "war": 1.11,
-   "ip": 111.6
+   "war": 1.15,
+   "ip": 117.6
   },
   {
    "name": "Cade Gibson",
@@ -358,7 +375,7 @@
    "mlbamId": 806188,
    "salarySource": "minimum",
    "war": 0.12,
-   "ip": 45
+   "ip": 46
   },
   {
    "name": "Michael Petersen",
@@ -390,7 +407,7 @@
    "mlbamId": 682663,
    "salarySource": "minimum",
    "war": 0.1,
-   "pa": 149
+   "pa": 104
   },
   {
    "name": "Adam Mazur",
@@ -406,7 +423,7 @@
    "mlbamId": 800049,
    "salarySource": "minimum",
    "war": 0.05,
-   "ip": 12
+   "ip": 14
   },
   {
    "name": "Jakob Marsee",
@@ -421,8 +438,8 @@
    "salaryPrevYear": 786000,
    "mlbamId": 805300,
    "salarySource": "minimum",
-   "war": 1.8,
-   "pa": 433
+   "war": 1.79,
+   "pa": 431
   },
   {
    "name": "Owen Caissie",
@@ -437,8 +454,8 @@
    "salaryPrevYear": 781500,
    "mlbamId": 683357,
    "salarySource": "minimum",
-   "war": 0.5,
-   "pa": 330
+   "war": 0.52,
+   "pa": 332
   },
   {
    "name": "Joe Mack",
@@ -534,7 +551,7 @@
    "mlbamId": 691185,
    "salarySource": "minimum",
    "war": -0.03,
-   "pa": 115
+   "pa": 99
   },
   {
    "name": "Deyvison De Los Santos",
@@ -550,7 +567,7 @@
    "mlbamId": 691277,
    "salarySource": "minimum",
    "war": -0.01,
-   "pa": 108
+   "pa": 87
   },
   {
    "name": "Jack Ralston",
@@ -582,7 +599,7 @@
    "mlbamId": 691858,
    "salarySource": "minimum",
    "war": 0.03,
-   "pa": 53
+   "pa": 45
   },
   {
    "name": "Juan Matheus",
@@ -599,7 +616,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.05,
-   "pa": 50
+   "pa": 51
   },
   {
    "name": "Brandon X. White",
@@ -615,8 +632,8 @@
    "mlbamId": 681449,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.05,
-   "ip": 14
+   "war": 0.07,
+   "ip": 22
   },
   {
    "name": "Jace Beck",
@@ -632,8 +649,8 @@
    "mlbamId": 689476,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.28,
-   "ip": 45.7
+   "war": 0.31,
+   "ip": 52.7
   },
   {
    "name": "Eliazar Dishmey",
@@ -650,7 +667,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.12,
-   "ip": 24.5
+   "ip": 26.5
   }
  ],
  "deadMoney": [
@@ -662,8 +679,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 10200000,
-   "taxValue": 10200000,
+   "salary": 9350000,
+   "taxValue": 9350000,
    "note": ""
   },
   {
@@ -683,10 +700,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 81103486,
- "sheetTaxPayroll": 99841581,
- "rowsPayroll": 81103486,
- "rowsTaxPayroll": 99841581,
+ "sheetPayroll": 85253486,
+ "sheetTaxPayroll": 103991581,
+ "rowsPayroll": 85253486,
+ "rowsTaxPayroll": 103991581,
  "minors": [
   {
    "mlbamId": 703448,
@@ -783,18 +800,8 @@
    "name": "Aiva Arquette",
    "pos": "ss",
    "age": 23,
-   "war": 0.85,
+   "war": 0.86,
    "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 703596,
-   "name": "Karson Milbrandt",
-   "pos": "sp",
-   "age": 23,
-   "war": 0.84,
-   "ip": 200,
    "salary": 780000,
    "debuted": false
   },
@@ -803,6 +810,16 @@
    "name": "Dylan MacLean",
    "pos": "sp",
    "age": 24,
+   "war": 0.83,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 703596,
+   "name": "Karson Milbrandt",
+   "pos": "sp",
+   "age": 23,
    "war": 0.83,
    "ip": 200,
    "salary": 780000,
@@ -884,16 +901,6 @@
    "pos": "of",
    "age": 24,
    "war": 0.62,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
-   "mlbamId": 675085,
-   "name": "Jonathon Long",
-   "pos": "1b",
-   "age": 25,
-   "war": 0.6,
    "pa": 600,
    "salary": 780000,
    "debuted": false
@@ -1029,6 +1036,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 675085,
+   "name": "Jonathon Long",
+   "pos": "1b",
+   "age": 25,
+   "war": 0.25,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
    "mlbamId": 800957,
    "name": "Brendan Jones",
    "pos": "cf",
@@ -1039,22 +1056,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 694580,
-   "name": "Kemp Alderman",
-   "pos": "rf",
-   "age": 24,
-   "war": 0.22,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 801737,
    "name": "Liomar Martinez",
    "pos": "sp",
    "age": 22,
-   "war": 0.22,
+   "war": 0.21,
    "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 694580,
+   "name": "Kemp Alderman",
+   "pos": "rf",
+   "age": 24,
+   "war": 0.2,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },

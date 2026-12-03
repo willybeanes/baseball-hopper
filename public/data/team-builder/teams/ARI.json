@@ -121,7 +121,7 @@
    "walkYear": false,
    "mlbamId": 672695,
    "salarySource": "cots",
-   "war": 4.4,
+   "war": 4.39,
    "pa": 620
   },
   {
@@ -157,8 +157,8 @@
    "cotsEstimate": 6400000,
    "mlbamId": 663457,
    "salarySource": "mlbtr-arb",
-   "war": 1.38,
-   "pa": 479
+   "war": 1.37,
+   "pa": 477
   },
   {
    "name": "Brandon Pfaadt",
@@ -227,7 +227,7 @@
    "mlbamId": 678537,
    "salarySource": "cots",
    "war": 0.65,
-   "ip": 90.4
+   "ip": 89.4
   },
   {
    "name": "Johan Oviedo",
@@ -244,8 +244,8 @@
    "cotsEstimate": 1800000,
    "mlbamId": 670912,
    "salarySource": "mlbtr-arb",
-   "war": 0.75,
-   "ip": 76.1
+   "war": 0.73,
+   "ip": 74.1
   },
   {
    "name": "Henry Davis",
@@ -362,23 +362,6 @@
    "ip": 64
   },
   {
-   "name": "Tyler Locklear",
-   "sheetName": "Locklear, Tyler",
-   "pos": "3b-1b",
-   "age": 26,
-   "mls": 1.004,
-   "contract": "",
-   "status": "fa",
-   "salary": null,
-   "taxValue": null,
-   "salaryPrevYear": 447595,
-   "mlbamId": 682988,
-   "salarySource": "none",
-   "corrected": "RosterResource: released",
-   "war": 0.02,
-   "pa": 26
-  },
-  {
    "name": "Tommy Troy",
    "sheetName": "Troy, Tommy",
    "pos": "ss-lf-cf",
@@ -424,7 +407,7 @@
    "mlbamId": 686228,
    "salarySource": "minimum",
    "war": 0.04,
-   "ip": 30
+   "ip": 26
   },
   {
    "name": "Jose Cabrera",
@@ -439,8 +422,8 @@
    "salaryPrevYear": 182506,
    "mlbamId": 703615,
    "salarySource": "minimum",
-   "war": 0.21,
-   "ip": 34
+   "war": 0.2,
+   "ip": 32
   },
   {
    "name": "Jose Fernandez",
@@ -471,8 +454,8 @@
    "salaryPrevYear": 148049,
    "mlbamId": 669704,
    "salarySource": "minimum",
-   "war": -0.02,
-   "ip": 44
+   "war": -0.01,
+   "ip": 32
   },
   {
    "name": "Mitch Bratt",
@@ -487,8 +470,8 @@
    "salaryPrevYear": 235996,
    "mlbamId": 683352,
    "salarySource": "minimum",
-   "war": 0.29,
-   "ip": 39.6
+   "war": 0.28,
+   "ip": 37.6
   },
   {
    "name": "Gerardo Carrillo",
@@ -503,8 +486,8 @@
    "salaryPrevYear": 73377,
    "mlbamId": 672629,
    "salarySource": "minimum",
-   "war": 0.24,
-   "ip": 48
+   "war": 0.22,
+   "ip": 44
   },
   {
    "name": "LuJames Groover",
@@ -536,7 +519,7 @@
    "mlbamId": 684442,
    "salarySource": "minimum",
    "war": 0.04,
-   "ip": 29
+   "ip": 25
   },
   {
    "name": "Dylan Ray",
@@ -552,7 +535,7 @@
    "mlbamId": 691009,
    "salarySource": "minimum",
    "war": 0,
-   "ip": 6
+   "ip": 1
   },
   {
    "name": "Demetrio Crisantes",
@@ -750,6 +733,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 670156,
+   "name": "Miles Mastrobuoni",
+   "pos": "3b-rf-2b-lf",
+   "age": 31,
+   "war": 0.38,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 800569,
    "name": "Alberto Barriga",
    "pos": "c",
@@ -818,6 +811,26 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 641656,
+   "name": "Ian Hamilton",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.09,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
+   "mlbamId": 642546,
+   "name": "Jonathan Hernández",
+   "pos": "rp",
+   "age": 30,
+   "war": 0.08,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 801179,

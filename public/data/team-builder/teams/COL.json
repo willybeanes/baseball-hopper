@@ -117,7 +117,7 @@
    "walkYear": false,
    "mlbamId": 666160,
    "salarySource": "cots",
-   "war": 0.11,
+   "war": 0.1,
    "pa": 452
   },
   {
@@ -136,7 +136,7 @@
    "mlbamId": 696100,
    "salarySource": "mlbtr-arb",
    "war": 1.89,
-   "pa": 536
+   "pa": 537
   },
   {
    "name": "Ryan Feltner",
@@ -153,8 +153,8 @@
    "cotsEstimate": 4250000,
    "mlbamId": 663372,
    "salarySource": "mlbtr-arb",
-   "war": 0.86,
-   "ip": 124.2
+   "war": 0.88,
+   "ip": 128.2
   },
   {
    "name": "Jake McCarthy",
@@ -208,7 +208,7 @@
    "mlbamId": 687597,
    "salarySource": "mlbtr-arb",
    "war": -0.13,
-   "pa": 184
+   "pa": 182
   },
   {
    "name": "Davis Martin",
@@ -271,8 +271,8 @@
    "salaryPrevYear": 717319,
    "mlbamId": 685299,
    "salarySource": "minimum",
-   "war": 0.17,
-   "ip": 43.4
+   "war": 0.18,
+   "ip": 47.4
   },
   {
    "name": "Juan Mejia",
@@ -351,8 +351,8 @@
    "salaryPrevYear": 782000,
    "mlbamId": 687859,
    "salarySource": "minimum",
-   "war": -0.09,
-   "pa": 228
+   "war": -0.1,
+   "pa": 226
   },
   {
    "name": "Kyle Karros",
@@ -399,7 +399,7 @@
    "salaryPrevYear": 517926,
    "mlbamId": 690924,
    "salarySource": "minimum",
-   "war": 0.01,
+   "war": 0.02,
    "pa": 69
   },
   {
@@ -415,7 +415,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 681198,
    "salarySource": "minimum",
-   "war": 1.09,
+   "war": 1.08,
    "pa": 537
   },
   {
@@ -447,8 +447,8 @@
    "salaryPrevYear": 546309,
    "mlbamId": 700327,
    "salarySource": "minimum",
-   "war": 0.05,
-   "ip": 8
+   "war": 0.06,
+   "ip": 9
   },
   {
    "name": "Adael Amador",
@@ -463,7 +463,7 @@
    "salaryPrevYear": 281905,
    "mlbamId": 691182,
    "salarySource": "minimum",
-   "war": 0.38,
+   "war": 0.41,
    "pa": 302
   },
   {
@@ -479,8 +479,8 @@
    "salaryPrevYear": null,
    "mlbamId": 695445,
    "salarySource": "minimum",
-   "war": -0.04,
-   "ip": 32
+   "war": -0.05,
+   "ip": 40
   },
   {
    "name": "Cole Carrigg",
@@ -511,8 +511,8 @@
    "salaryPrevYear": 370082,
    "mlbamId": 687312,
    "salarySource": "minimum",
-   "war": 0.66,
-   "ip": 68.2
+   "war": 0.69,
+   "ip": 72.2
   },
   {
    "name": "Zac Veen",
@@ -591,8 +591,8 @@
    "salaryPrevYear": 141818,
    "mlbamId": 690279,
    "salarySource": "minimum",
-   "war": 1.18,
-   "ip": 108.5
+   "war": 1.2,
+   "ip": 112.5
   },
   {
    "name": "Bryant Betancourt",
@@ -625,8 +625,8 @@
    "mlbamId": 807747,
    "salarySource": "minimum",
    "corrected": "RosterResource: moved from CWS",
-   "war": 0.02,
-   "pa": 34
+   "war": -0.03,
+   "pa": 56
   },
   {
    "name": "Jack Mahoney",
@@ -643,7 +643,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.06,
-   "ip": 15.2
+   "ip": 17.2
   },
   {
    "name": "Jackson Cox",
@@ -781,14 +781,14 @@
    "debuted": false
   },
   {
-   "mlbamId": 809707,
-   "name": "Charlie Condon",
-   "pos": "1b",
-   "age": 24,
-   "war": 0.36,
-   "pa": 600,
+   "mlbamId": 669145,
+   "name": "Bruce Zimmermann",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.4,
+   "ip": 65,
    "salary": 780000,
-   "debuted": false
+   "debuted": true
   },
   {
    "mlbamId": 701783,
@@ -797,6 +797,16 @@
    "age": 24,
    "war": 0.35,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 809707,
+   "name": "Charlie Condon",
+   "pos": "1b",
+   "age": 24,
+   "war": 0.31,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -825,7 +835,7 @@
    "name": "Braylen Wimmer",
    "pos": "ss",
    "age": 26,
-   "war": 0.25,
+   "war": 0.27,
    "pa": 600,
    "salary": 780000,
    "debuted": false
