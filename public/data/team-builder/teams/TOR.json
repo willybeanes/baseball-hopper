@@ -464,6 +464,22 @@
    "pa": 227
   },
   {
+   "name": "Carson Seymour",
+   "sheetName": "Seymour, Carson",
+   "pos": "rhp",
+   "age": 28,
+   "mls": 0.138,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 693313,
+   "salarySource": "minimum",
+   "war": 0.13,
+   "ip": 34
+  },
+  {
    "name": "Jake Bloss",
    "sheetName": "Bloss, Jake",
    "pos": "rhp",
@@ -606,23 +622,6 @@
    "salarySource": "minimum",
    "war": 0.25,
    "ip": 30
-  },
-  {
-   "name": "Carson Seymour",
-   "sheetName": "Seymour, Carson",
-   "pos": "rhp",
-   "age": 28,
-   "mls": 0.138,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 693313,
-   "salarySource": "minimum",
-   "corrected": "RosterResource: moved from SF",
-   "war": 0.13,
-   "ip": 34
   },
   {
    "name": "RJ Schreck",
@@ -825,16 +824,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 623381,
-   "name": "Thomas Pannone",
-   "pos": "sp",
-   "age": 33,
-   "war": 1.02,
-   "ip": 200,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 682620,
    "name": "Richard Gallardo",
    "pos": "sp",
@@ -853,6 +842,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 623381,
+   "name": "Thomas Pannone",
+   "pos": "sp",
+   "age": 33,
+   "war": 0.95,
+   "ip": 200,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 701511,

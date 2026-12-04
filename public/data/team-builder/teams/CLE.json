@@ -212,8 +212,8 @@
    "cotsEstimate": 2510000,
    "mlbamId": 672275,
    "salarySource": "mlbtr-arb",
-   "war": 2.51,
-   "pa": 394
+   "war": 2.54,
+   "pa": 400
   },
   {
    "name": "Colin Holderman",
@@ -475,7 +475,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 800050,
    "salarySource": "minimum",
-   "war": 3.07,
+   "war": 3.08,
    "pa": 512
   },
   {
@@ -491,7 +491,7 @@
    "salaryPrevYear": 638183,
    "mlbamId": 683953,
    "salarySource": "minimum",
-   "war": 2.76,
+   "war": 2.77,
    "pa": 511
   },
   {
@@ -507,7 +507,7 @@
    "salaryPrevYear": 605429,
    "mlbamId": 690984,
    "salarySource": "minimum",
-   "war": 0.51,
+   "war": 0.52,
    "pa": 229
   },
   {

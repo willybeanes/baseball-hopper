@@ -224,7 +224,7 @@
    "walkYear": false,
    "mlbamId": 669242,
    "salarySource": "cots",
-   "war": 1.09,
+   "war": 1.1,
    "pa": 425
   },
   {
@@ -259,7 +259,7 @@
    "cotsEstimate": 5600000,
    "mlbamId": 681624,
    "salarySource": "mlbtr-arb",
-   "war": 3.09,
+   "war": 3.1,
    "pa": 547
   },
   {
@@ -557,7 +557,7 @@
    "salaryPrevYear": 593240,
    "mlbamId": 690976,
    "salarySource": "minimum",
-   "war": 0.35,
+   "war": 0.36,
    "pa": 129
   },
   {
@@ -605,7 +605,7 @@
    "salaryPrevYear": 53452,
    "mlbamId": 800543,
    "salarySource": "minimum",
-   "war": 1.15,
+   "war": 1.16,
    "pa": 366
   },
   {
@@ -891,7 +891,7 @@
    "name": "Patrick Copen",
    "pos": "sp",
    "age": 25,
-   "war": 0.68,
+   "war": 0.67,
    "ip": 200,
    "salary": 780000,
    "debuted": false

@@ -134,7 +134,7 @@
    "walkYear": false,
    "mlbamId": 650333,
    "salarySource": "cots",
-   "war": 2.98,
+   "war": 2.97,
    "pa": 616
   },
   {
@@ -151,7 +151,7 @@
    "walkYear": false,
    "mlbamId": 608331,
    "salarySource": "cots",
-   "war": 3.11,
+   "war": 3.1,
    "ip": 159.4
   },
   {
@@ -169,7 +169,7 @@
    "cotsEstimate": 10250000,
    "mlbamId": 671277,
    "salarySource": "mlbtr-arb",
-   "war": 1.84,
+   "war": 1.85,
    "pa": 415
   },
   {

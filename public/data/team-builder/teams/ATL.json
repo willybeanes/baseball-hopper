@@ -383,6 +383,22 @@
    "ip": 50.6
   },
   {
+   "name": "José Tena",
+   "sheetName": "Tena, José",
+   "pos": "ss-3b-2b-lf",
+   "age": 26,
+   "mls": 2.031,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 677588,
+   "salarySource": "minimum",
+   "war": 0.27,
+   "pa": 128
+  },
+  {
    "name": "Drake Baldwin",
    "sheetName": "Baldwin, Drake",
    "pos": "c",
@@ -623,23 +639,6 @@
    "ip": 10
   },
   {
-   "name": "Jose Tena",
-   "sheetName": "",
-   "pos": "inf-of",
-   "age": 26,
-   "mls": 2.031,
-   "contract": "Added to the 40-man",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 677588,
-   "salarySource": "minimum",
-   "corrected": "Added from RosterResource",
-   "war": 0.27,
-   "pa": 127
-  },
-  {
    "name": "Cedric De Grandpre",
    "sheetName": "",
    "pos": "rhp-s",
@@ -798,7 +797,7 @@
    "name": "Tyler Freeman",
    "pos": "rf-2b",
    "age": 28,
-   "war": 0.82,
+   "war": 0.83,
    "pa": 600,
    "salary": 780000,
    "debuted": true

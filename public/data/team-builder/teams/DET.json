@@ -228,7 +228,7 @@
    "cotsEstimate": 3750000,
    "mlbamId": 681481,
    "salarySource": "mlbtr-arb",
-   "war": 0.84,
+   "war": 0.85,
    "pa": 386
   },
   {
@@ -700,8 +700,8 @@
   },
   {
    "name": "0- to 3-year players",
-   "salary": 3400000,
-   "taxValue": 3400000,
+   "salary": 4250000,
+   "taxValue": 4250000,
    "note": ""
   },
   {
@@ -709,12 +709,6 @@
    "salary": 2800000,
    "taxValue": 2800000,
    "note": ""
-  },
-  {
-   "name": "Davis Schneider",
-   "salary": 1600000,
-   "taxValue": 1600000,
-   "note": "off the 40-man (RosterResource)"
   }
  ],
  "benefits": 18500000,
@@ -727,10 +721,10 @@
   304000000
  ],
  "sheetFirstYear": 2027,
- "sheetPayroll": 184268345,
- "sheetTaxPayroll": 218888571,
- "rowsPayroll": 184268345,
- "rowsTaxPayroll": 218888571,
+ "sheetPayroll": 183518345,
+ "sheetTaxPayroll": 218138571,
+ "rowsPayroll": 183518345,
+ "rowsTaxPayroll": 218138571,
  "minors": [
   {
    "mlbamId": 827640,
@@ -763,16 +757,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 542208,
-   "name": "Carlos Pérez",
-   "pos": "c",
-   "age": 36,
-   "war": 1.36,
-   "pa": 450,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 691789,
    "name": "Izaac Pacheco",
    "pos": "3b",
@@ -781,6 +765,16 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 542208,
+   "name": "Carlos Pérez",
+   "pos": "c",
+   "age": 36,
+   "war": 1.35,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 802219,
@@ -843,6 +837,16 @@
    "debuted": true
   },
   {
+   "mlbamId": 691907,
+   "name": "Tsung-Che Cheng",
+   "pos": "ss",
+   "age": 25,
+   "war": 0.75,
+   "pa": 600,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 811290,
    "name": "Jaden Hamm",
    "pos": "sp",
@@ -851,16 +855,6 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 691907,
-   "name": "Tsung-Che Cheng",
-   "pos": "ss",
-   "age": 25,
-   "war": 0.74,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 702477,
@@ -1113,16 +1107,6 @@
    "debuted": true
   },
   {
-   "mlbamId": 641401,
-   "name": "Connor Brogdon",
-   "pos": "rp",
-   "age": 32,
-   "war": 0.06,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
-  },
-  {
    "mlbamId": 698982,
    "name": "Rayner Castillo",
    "pos": "sp",
@@ -1131,6 +1115,16 @@
    "ip": 200,
    "salary": 780000,
    "debuted": false
+  },
+  {
+   "mlbamId": 641401,
+   "name": "Connor Brogdon",
+   "pos": "rp",
+   "age": 32,
+   "war": 0.05,
+   "ip": 65,
+   "salary": 780000,
+   "debuted": true
   },
   {
    "mlbamId": 687830,

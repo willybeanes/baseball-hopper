@@ -117,7 +117,7 @@
    "walkYear": false,
    "mlbamId": 666160,
    "salarySource": "cots",
-   "war": 0.1,
+   "war": 0.11,
    "pa": 452
   },
   {
@@ -171,7 +171,7 @@
    "cotsEstimate": 3825000,
    "mlbamId": 664983,
    "salarySource": "mlbtr-arb",
-   "war": 1.09,
+   "war": 1.1,
    "pa": 537
   },
   {
@@ -351,7 +351,7 @@
    "salaryPrevYear": 782000,
    "mlbamId": 687859,
    "salarySource": "minimum",
-   "war": -0.1,
+   "war": -0.09,
    "pa": 226
   },
   {
@@ -415,7 +415,7 @@
    "salaryPrevYear": 780000,
    "mlbamId": 681198,
    "salarySource": "minimum",
-   "war": 1.08,
+   "war": 1.09,
    "pa": 537
   },
   {
@@ -595,6 +595,22 @@
    "ip": 112.5
   },
   {
+   "name": "Rikuu Nishida",
+   "sheetName": "Nishida, Rikuu",
+   "pos": "lf-2b-rf",
+   "age": 26,
+   "mls": 0.019,
+   "contract": "",
+   "status": "prearb",
+   "salary": 780000,
+   "taxValue": 780000,
+   "salaryPrevYear": null,
+   "mlbamId": 807747,
+   "salarySource": "minimum",
+   "war": -0.03,
+   "pa": 56
+  },
+  {
    "name": "Bryant Betancourt",
    "sheetName": "",
    "pos": "c",
@@ -610,23 +626,6 @@
    "corrected": "Added from RosterResource",
    "war": 0.14,
    "pa": 62
-  },
-  {
-   "name": "Rikuu Nishida",
-   "sheetName": "Nishida, Rikuu",
-   "pos": "lf-2b-rf",
-   "age": 26,
-   "mls": 0.019,
-   "contract": "",
-   "status": "prearb",
-   "salary": 780000,
-   "taxValue": 780000,
-   "salaryPrevYear": null,
-   "mlbamId": 807747,
-   "salarySource": "minimum",
-   "corrected": "RosterResource: moved from CWS",
-   "war": -0.03,
-   "pa": 56
   },
   {
    "name": "Jack Mahoney",
@@ -715,7 +714,7 @@
    "name": "Edouard Julien",
    "pos": "2b-1b",
    "age": 28,
-   "war": 1.47,
+   "war": 1.48,
    "pa": 600,
    "salary": 780000,
    "debuted": true
@@ -801,22 +800,22 @@
    "debuted": false
   },
   {
-   "mlbamId": 809707,
-   "name": "Charlie Condon",
-   "pos": "1b",
-   "age": 24,
-   "war": 0.31,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 691439,
    "name": "Angel Jimenez",
    "pos": "sp",
    "age": 23,
    "war": 0.28,
    "ip": 200,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 809707,
+   "name": "Charlie Condon",
+   "pos": "1b",
+   "age": 24,
+   "war": 0.28,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },
@@ -909,16 +908,6 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 682769,
-   "name": "Eiberson Castellano",
-   "pos": "rp",
-   "age": 26,
-   "war": 0,
-   "ip": 65,
-   "salary": 780000,
-   "debuted": true
   }
  ]
 }

@@ -49,7 +49,7 @@
    "walkYear": true,
    "mlbamId": 656811,
    "salarySource": "cots",
-   "war": 0.7,
+   "war": 0.71,
    "pa": 466
   },
   {
@@ -650,7 +650,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.01,
-   "pa": 8
+   "pa": 7
   },
   {
    "name": "Mitch Jebb",

@@ -67,7 +67,7 @@
    "cotsEstimate": 15750000,
    "mlbamId": 683002,
    "salarySource": "mlbtr-arb",
-   "war": 4.81,
+   "war": 4.82,
    "pa": 632
   },
   {
@@ -1076,7 +1076,7 @@
    "name": "José Barrero",
    "pos": "ss",
    "age": 29,
-   "war": 0.01,
+   "war": 0.02,
    "pa": 600,
    "salary": 780000,
    "debuted": true

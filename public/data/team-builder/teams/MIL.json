@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 592885,
    "salarySource": "cots",
-   "war": 0.47,
+   "war": 0.48,
    "pa": 455
   },
   {
@@ -171,8 +171,8 @@
    "walkYear": false,
    "mlbamId": 806198,
    "salarySource": "cots",
-   "war": 2.36,
-   "pa": 498
+   "war": 2.35,
+   "pa": 494
   },
   {
    "name": "Garrett Mitchell",
@@ -206,7 +206,7 @@
    "walkYear": false,
    "mlbamId": 687401,
    "salarySource": "cots",
-   "war": 1.37,
+   "war": 1.38,
    "pa": 329
   },
   {
@@ -663,7 +663,7 @@
    "name": "Cameron Wagoner",
    "sheetName": "",
    "pos": "rhp",
-   "age": 25,
+   "age": 26,
    "mls": 0,
    "contract": "Added to the 40-man",
    "status": "prearb",

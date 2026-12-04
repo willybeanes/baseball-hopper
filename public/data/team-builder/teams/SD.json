@@ -404,8 +404,8 @@
    "cotsEstimate": 1500000,
    "mlbamId": 669134,
    "salarySource": "mlbtr-arb",
-   "war": 1.16,
-   "pa": 301
+   "war": 1.19,
+   "pa": 309
   },
   {
    "name": "Jeremiah Estrada",
@@ -616,8 +616,8 @@
    "salaryPrevYear": 427365,
    "mlbamId": 660710,
    "salarySource": "minimum",
-   "war": 0.04,
-   "pa": 19
+   "war": 0.03,
+   "pa": 16
   },
   {
    "name": "Ethan Salas",
@@ -895,7 +895,7 @@
    "name": "Sauryn Lao",
    "pos": "rp",
    "age": 27,
-   "war": 0.09,
+   "war": 0.1,
    "ip": 65,
    "salary": 780000,
    "debuted": true
@@ -905,7 +905,7 @@
    "name": "Carson Montgomery",
    "pos": "sp",
    "age": 24,
-   "war": 0.07,
+   "war": 0.08,
    "ip": 200,
    "salary": 780000,
    "debuted": false
