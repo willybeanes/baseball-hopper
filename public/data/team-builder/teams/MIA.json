@@ -50,7 +50,7 @@
    "cotsEstimate": 5675000,
    "mlbamId": 672640,
    "salarySource": "mlbtr-arb",
-   "war": 3.17,
+   "war": 3.18,
    "pa": 610
   },
   {
@@ -551,7 +551,7 @@
    "mlbamId": 691185,
    "salarySource": "minimum",
    "war": -0.03,
-   "pa": 99
+   "pa": 101
   },
   {
    "name": "Deyvison De Los Santos",

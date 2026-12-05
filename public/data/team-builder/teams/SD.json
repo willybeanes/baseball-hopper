@@ -19,27 +19,6 @@
    "pa": 584
   },
   {
-   "name": "Michael King",
-   "sheetName": "King, Michael",
-   "pos": "rhp-s",
-   "age": 32,
-   "mls": 7.004,
-   "contract": "4 y/$108M (27-30)",
-   "status": "signed",
-   "salary": 27000000,
-   "taxValue": 27000000,
-   "salaryPrevYear": null,
-   "walkYear": false,
-   "mlbamId": 650633,
-   "salarySource": "cots",
-   "playerOption": {
-    "type": "opt-out",
-    "buyout": 5000000
-   },
-   "war": 2.55,
-   "ip": 182.6
-  },
-  {
    "name": "Xander Bogaerts",
    "sheetName": "Bogaerts, Xander",
    "pos": "ss",
@@ -57,21 +36,25 @@
    "pa": 505
   },
   {
-   "name": "Seiya Suzuki",
-   "sheetName": "Suzuki, Seiya",
-   "pos": "rf-dh-lf",
+   "name": "Michael King",
+   "sheetName": "King, Michael",
+   "pos": "rhp-s",
    "age": 32,
-   "mls": 5,
-   "contract": "5 y/$110M (27-31)",
+   "mls": 7.004,
+   "contract": "4 y/$108M (27-30)",
    "status": "signed",
-   "salary": 22000000,
-   "taxValue": 22000000,
+   "salary": 24000000,
+   "taxValue": 27000000,
    "salaryPrevYear": null,
    "walkYear": false,
-   "mlbamId": 673548,
+   "mlbamId": 650633,
    "salarySource": "cots",
-   "war": 2.42,
-   "pa": 595
+   "playerOption": {
+    "type": "opt-out",
+    "buyout": 5000000
+   },
+   "war": 2.55,
+   "ip": 182.6
   },
   {
    "name": "Fernando Tatis Jr.",
@@ -177,6 +160,23 @@
    "pa": 499
   },
   {
+   "name": "Seiya Suzuki",
+   "sheetName": "Suzuki, Seiya",
+   "pos": "rf-dh-lf",
+   "age": 32,
+   "mls": 5,
+   "contract": "5 y/$110M (27-31)*",
+   "status": "signed",
+   "salary": 10000000,
+   "taxValue": 20003284,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 673548,
+   "salarySource": "cots",
+   "war": 2.42,
+   "pa": 595
+  },
+  {
    "name": "Mason Miller",
    "sheetName": "Miller, Mason",
    "pos": "rhp-c",
@@ -256,7 +256,7 @@
    "mls": 8.097,
    "contract": "1 y/$6M (27)+28 m opt",
    "status": "signed",
-   "salary": 5000000,
+   "salary": 6000000,
    "taxValue": 6000000,
    "salaryPrevYear": null,
    "walkYear": false,
@@ -735,10 +735,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 282006898,
- "sheetTaxPayroll": 300145680,
- "rowsPayroll": 282006898,
- "rowsTaxPayroll": 300145680,
+ "sheetPayroll": 268006898,
+ "sheetTaxPayroll": 298148964,
+ "rowsPayroll": 268006898,
+ "rowsTaxPayroll": 298148964,
  "minors": [
   {
    "mlbamId": 685716,
@@ -815,7 +815,7 @@
    "name": "Kala'i Rosario",
    "pos": "rf",
    "age": 24,
-   "war": 0.64,
+   "war": 0.63,
    "pa": 600,
    "salary": 780000,
    "debuted": false

@@ -50,7 +50,7 @@
    "cotsEstimate": 16350000,
    "mlbamId": 669302,
    "salarySource": "mlbtr-arb",
-   "war": 3.63,
+   "war": 3.62,
    "ip": 184.4
   },
   {
@@ -935,6 +935,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 686676,
+   "name": "Korey Lee",
+   "pos": "c",
+   "age": 28,
+   "war": 0.09,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 804577,
    "name": "Reid VanScoter",
    "pos": "rp",
@@ -943,16 +953,6 @@
    "ip": 65,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 686676,
-   "name": "Korey Lee",
-   "pos": "c",
-   "age": 28,
-   "war": 0.08,
-   "pa": 450,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 672642,

@@ -383,7 +383,7 @@
    "salaryPrevYear": 678277,
    "mlbamId": 668952,
    "salarySource": "minimum",
-   "war": 0.41,
+   "war": 0.42,
    "pa": 221
   },
   {
@@ -897,7 +897,7 @@
    "name": "Eduardo Tait",
    "pos": "c",
    "age": 20,
-   "war": 0.22,
+   "war": 0.25,
    "pa": 450,
    "salary": 780000,
    "debuted": false

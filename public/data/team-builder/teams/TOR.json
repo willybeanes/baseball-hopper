@@ -74,23 +74,6 @@
    "pa": 450
   },
   {
-   "name": "Adrian Morejon",
-   "sheetName": "Morejon, Adrian",
-   "pos": "lhp",
-   "age": 28,
-   "mls": 6.14,
-   "contract": "5 y/$115M (27-31)",
-   "status": "signed",
-   "salary": 23000000,
-   "taxValue": 23000000,
-   "salaryPrevYear": null,
-   "walkYear": false,
-   "mlbamId": 670970,
-   "salarySource": "cots",
-   "war": 1.34,
-   "ip": 78
-  },
-  {
    "name": "Jazz Chisholm Jr.",
    "sheetName": "Chisholm Jr., Jazz",
    "pos": "2b-3b",
@@ -189,7 +172,7 @@
    "walkYear": false,
    "mlbamId": 672386,
    "salarySource": "cots",
-   "war": 3.5,
+   "war": 3.51,
    "pa": 451
   },
   {
@@ -208,6 +191,23 @@
    "salarySource": "cots",
    "war": 2.37,
    "ip": 145.6
+  },
+  {
+   "name": "Adrian Morejon",
+   "sheetName": "Morejon, Adrian",
+   "pos": "lhp",
+   "age": 28,
+   "mls": 6.14,
+   "contract": "5 y/$115M (27-31)*",
+   "status": "signed",
+   "salary": 9463193,
+   "taxValue": 22637189,
+   "salaryPrevYear": null,
+   "walkYear": false,
+   "mlbamId": 670970,
+   "salarySource": "cots",
+   "war": 1.34,
+   "ip": 78
   },
   {
    "name": "Ernie Clement",
@@ -460,8 +460,8 @@
    "salaryPrevYear": 748578,
    "mlbamId": 678218,
    "salarySource": "minimum",
-   "war": 1.26,
-   "pa": 227
+   "war": 1.27,
+   "pa": 228
   },
   {
    "name": "Carson Seymour",
@@ -525,7 +525,7 @@
    "mlbamId": 807727,
    "salarySource": "minimum",
    "war": 0.25,
-   "pa": 157
+   "pa": 158
   },
   {
    "name": "Sean Keys",
@@ -718,10 +718,10 @@
  "threshold": null,
  "tiers": null,
  "sheetFirstYear": 2027,
- "sheetPayroll": 287512110,
- "sheetTaxPayroll": 284430916,
- "rowsPayroll": 287512110,
- "rowsTaxPayroll": 284430916,
+ "sheetPayroll": 273975303,
+ "sheetTaxPayroll": 284068105,
+ "rowsPayroll": 273975303,
+ "rowsTaxPayroll": 284068105,
  "minors": [
   {
    "mlbamId": 700795,

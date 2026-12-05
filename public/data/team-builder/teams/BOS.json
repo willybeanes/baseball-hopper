@@ -100,7 +100,7 @@
    "walkYear": false,
    "mlbamId": 624133,
    "salarySource": "cots",
-   "war": 3.12,
+   "war": 3.11,
    "ip": 169
   },
   {
@@ -380,7 +380,7 @@
    "mlbamId": 663853,
    "salarySource": "cots",
    "war": 0.1,
-   "pa": 54
+   "pa": 55
   },
   {
    "name": "Eli White",

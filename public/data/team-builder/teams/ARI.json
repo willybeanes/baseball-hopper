@@ -71,7 +71,7 @@
    "mlbamId": 571448,
    "salarySource": "cots",
    "war": 1.8,
-   "pa": 520
+   "pa": 518
   },
   {
    "name": "Corbin Carroll",
@@ -104,8 +104,8 @@
    "walkYear": false,
    "mlbamId": 606466,
    "salarySource": "cots",
-   "war": 3.89,
-   "pa": 623
+   "war": 3.93,
+   "pa": 630
   },
   {
    "name": "Geraldo Perdomo",
@@ -121,8 +121,8 @@
    "walkYear": false,
    "mlbamId": 672695,
    "salarySource": "cots",
-   "war": 4.4,
-   "pa": 620
+   "war": 4.42,
+   "pa": 623
   },
   {
    "name": "Gabriel Moreno",
@@ -503,7 +503,7 @@
    "mlbamId": 694410,
    "salarySource": "minimum",
    "war": 0.1,
-   "pa": 119
+   "pa": 120
   },
   {
    "name": "Kohl Drake",

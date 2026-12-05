@@ -15,7 +15,7 @@
    "walkYear": false,
    "mlbamId": 607259,
    "salarySource": "cots",
-   "war": 1.64,
+   "war": 1.63,
    "ip": 184.2
   },
   {
@@ -49,8 +49,8 @@
    "walkYear": true,
    "mlbamId": 808959,
    "salarySource": "cots",
-   "war": 2.15,
-   "pa": 550
+   "war": 2.16,
+   "pa": 552
   },
   {
    "name": "Andrew Benintendi",
@@ -412,7 +412,7 @@
    "salaryPrevYear": 798500,
    "mlbamId": 695657,
    "salarySource": "minimum",
-   "war": 2.04,
+   "war": 2.05,
    "pa": 490
   },
   {
@@ -461,7 +461,7 @@
    "mlbamId": 671976,
    "salarySource": "minimum",
    "war": 1.21,
-   "pa": 347
+   "pa": 345
   },
   {
    "name": "Tanner Murray",
@@ -756,16 +756,6 @@
    "debuted": false
   },
   {
-   "mlbamId": 683569,
-   "name": "Jose Colmenares",
-   "pos": "2b",
-   "age": 25,
-   "war": 0.77,
-   "pa": 600,
-   "salary": 780000,
-   "debuted": false
-  },
-  {
    "mlbamId": 681066,
    "name": "Ky Bush",
    "pos": "sp",
@@ -782,6 +772,16 @@
    "age": 28,
    "war": 0.76,
    "pa": 450,
+   "salary": 780000,
+   "debuted": false
+  },
+  {
+   "mlbamId": 683569,
+   "name": "Jose Colmenares",
+   "pos": "2b",
+   "age": 25,
+   "war": 0.75,
+   "pa": 600,
    "salary": 780000,
    "debuted": false
   },

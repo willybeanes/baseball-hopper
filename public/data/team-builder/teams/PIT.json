@@ -441,7 +441,7 @@
    "mlbamId": 695257,
    "salarySource": "minimum",
    "war": -0.01,
-   "pa": 34
+   "pa": 35
   },
   {
    "name": "Ronny Simon",
@@ -456,7 +456,7 @@
    "salaryPrevYear": 151920,
    "mlbamId": 682927,
    "salarySource": "minimum",
-   "war": 0.05,
+   "war": 0.06,
    "pa": 74
   },
   {
@@ -650,7 +650,7 @@
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
    "war": 0.01,
-   "pa": 7
+   "pa": 8
   },
   {
    "name": "Mitch Jebb",

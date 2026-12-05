@@ -234,8 +234,8 @@
    "salaryPrevYear": 782700,
    "mlbamId": 686452,
    "salarySource": "minimum",
-   "war": 0.24,
-   "pa": 69
+   "war": 0.23,
+   "pa": 68
   },
   {
    "name": "Brad Lord",
@@ -743,7 +743,7 @@
    "name": "Seaver King",
    "pos": "ss",
    "age": 24,
-   "war": 1.61,
+   "war": 1.62,
    "pa": 600,
    "salary": 780000,
    "debuted": false

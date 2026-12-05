@@ -15,8 +15,8 @@
    "walkYear": false,
    "mlbamId": 608070,
    "salarySource": "cots",
-   "war": 3.68,
-   "pa": 584
+   "war": 3.72,
+   "pa": 590
   },
   {
    "name": "Kris Bubic",
@@ -380,7 +380,7 @@
    "mlbamId": 700932,
    "salarySource": "minimum",
    "war": 0.5,
-   "pa": 318
+   "pa": 315
   },
   {
    "name": "Erik Sabrowski",
@@ -555,7 +555,7 @@
    "salaryPrevYear": 270475,
    "mlbamId": 694197,
    "salarySource": "minimum",
-   "war": 1.12,
+   "war": 1.13,
    "pa": 231
   },
   {

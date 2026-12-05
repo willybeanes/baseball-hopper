@@ -675,8 +675,8 @@
    "mlbamId": 689931,
    "salarySource": "minimum",
    "corrected": "Added from RosterResource",
-   "war": 0.1,
-   "pa": 54
+   "war": 0.11,
+   "pa": 56
   }
  ],
  "deadMoney": [
@@ -757,6 +757,16 @@
    "debuted": false
   },
   {
+   "mlbamId": 542208,
+   "name": "Carlos Pérez",
+   "pos": "c",
+   "age": 36,
+   "war": 1.36,
+   "pa": 450,
+   "salary": 780000,
+   "debuted": true
+  },
+  {
    "mlbamId": 691789,
    "name": "Izaac Pacheco",
    "pos": "3b",
@@ -765,16 +775,6 @@
    "pa": 600,
    "salary": 780000,
    "debuted": false
-  },
-  {
-   "mlbamId": 542208,
-   "name": "Carlos Pérez",
-   "pos": "c",
-   "age": 36,
-   "war": 1.35,
-   "pa": 450,
-   "salary": 780000,
-   "debuted": true
   },
   {
    "mlbamId": 802219,

@@ -118,8 +118,8 @@
    "walkYear": true,
    "mlbamId": 518692,
    "salarySource": "cots",
-   "war": 2,
-   "pa": 587
+   "war": 2.01,
+   "pa": 589
   },
   {
    "name": "Edwin Díaz",
@@ -951,7 +951,7 @@
    "name": "Frank Rodriguez",
    "pos": "c",
    "age": 25,
-   "war": 0.32,
+   "war": 0.31,
    "pa": 450,
    "salary": 780000,
    "debuted": false

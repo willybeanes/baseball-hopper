@@ -16,7 +16,7 @@
    "mlbamId": 514888,
    "salarySource": "cots",
    "war": 1.8,
-   "pa": 575
+   "pa": 574
   },
   {
    "name": "Carlos Correa",
@@ -139,8 +139,8 @@
    "cotsEstimate": 14975000,
    "mlbamId": 665161,
    "salarySource": "mlbtr-arb",
-   "war": 3.27,
-   "pa": 576
+   "war": 3.28,
+   "pa": 578
   },
   {
    "name": "Isaac Paredes",
@@ -328,8 +328,8 @@
    "salaryPrevYear": 809900,
    "mlbamId": 701358,
    "salarySource": "minimum",
-   "war": 1.97,
-   "pa": 526
+   "war": 1.96,
+   "pa": 523
   },
   {
    "name": "Zach Dezenzo",
@@ -345,7 +345,7 @@
    "mlbamId": 701305,
    "salarySource": "minimum",
    "war": 0.11,
-   "pa": 125
+   "pa": 126
   },
   {
    "name": "Jeff Criswell",
