@@ -204,7 +204,7 @@
    "contract": "7 y/$65M (27-33)",
    "status": "signed",
    "salary": 1714286,
-   "taxValue": 7285714,
+   "taxValue": 9285714,
    "salaryPrevYear": 791500,
    "walkYear": false,
    "mlbamId": 691594,
@@ -701,9 +701,9 @@
  ],
  "sheetFirstYear": 2027,
  "sheetPayroll": 85253486,
- "sheetTaxPayroll": 103991581,
+ "sheetTaxPayroll": 105991581,
  "rowsPayroll": 85253486,
- "rowsTaxPayroll": 103991581,
+ "rowsTaxPayroll": 105991581,
  "minors": [
   {
    "mlbamId": 703448,
