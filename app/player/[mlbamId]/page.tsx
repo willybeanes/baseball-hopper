@@ -12,9 +12,10 @@ import SwingMap from "@/components/hhps/SwingMap";
 import type { SwingProfileData, SwingProfileLeague, SwingProfileRow, SwingProfileVideo } from "@/lib/swing-profile/types";
 import swingProfileVideo from "@/public/data/swing-profile-video.json";
 
-// Statically cached per player, rebuilt at most once a day (each rebuild is a ~800 KB ISR
-// write); season picks happen client-side via ?season=.
-export const revalidate = 86400;
+// Statically cached per player, rebuilt at most once a week in the offseason, once a day during the
+// season (each rebuild is a ~800 KB ISR write); season picks happen client-side via ?season=.
+// Must stay a literal number. See HP_REVALIDATE in lib/hitting-plus/data.ts.
+export const revalidate = 604800; // OFFSEASON: 86400 during the season
 export async function generateStaticParams() {
   return [];
 }

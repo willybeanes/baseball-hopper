@@ -484,7 +484,7 @@ export default function HitterUniverse() {
             <div className="flex items-start justify-between gap-3">
               <div>
                 <h2 className="text-[15px] font-semibold tracking-tight text-[var(--text)]">
-                  <Link href={`/player/${center.mlbam}`} className="hover:underline">{formatName(center.name)}</Link> {center.season}
+                  <Link href={`/player/${center.mlbam}`} prefetch={false} className="hover:underline">{formatName(center.name)}</Link> {center.season}
                 </h2>
                 <p className="mt-0.5 text-[11px] text-[var(--dim)]">Hitting+ {center.hitting ?? "n/a"}{center.bats ? ` · ${BATS_LABEL[center.bats]}` : ""}</p>
               </div>

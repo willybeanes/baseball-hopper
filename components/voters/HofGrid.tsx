@@ -47,7 +47,7 @@ export default function HofGrid({ years, counts, rows }: { years: number[]; coun
             <tr key={r.name}>
               <td>
                 {r.id ? (
-                  <Link href={`/player/${r.id}`} className="hover:underline">
+                  <Link href={`/player/${r.id}`} prefetch={false} className="hover:underline">
                     {r.name}
                   </Link>
                 ) : (

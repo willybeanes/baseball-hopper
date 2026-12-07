@@ -6,10 +6,13 @@ import { parseSwingPlus } from "./merge";
 export const HP_DATA = "https://hitting-plus.vercel.app/data";
 
 /**
- * Refresh the Hitting+ data once a day. The /hitting-plus and /player pages that use it are
- * large (the leaderboard page is ~5 MB), so every refresh is a costly Vercel ISR write.
+ * Refresh the Hitting+ data once a week in the offseason (once a day during the season). The
+ * /hitting-plus and /player pages that use it are large (the leaderboard page is ~5 MB), so every
+ * refresh is a costly Vercel ISR write and origin transfer. A /player page rebuilds as often as its
+ * shortest data refresh, so this and the two other "OFFSEASON" values move together: set all three
+ * back to 86400 on Opening Day.
  */
-export const HP_REVALIDATE = 86400;
+export const HP_REVALIDATE = 604800; // OFFSEASON: 86400 during the season
 
 /**
  * The full Hitting+ dataset with wRC+ merged in. The JSON is ~2.7 MB, over Next's 2 MB
