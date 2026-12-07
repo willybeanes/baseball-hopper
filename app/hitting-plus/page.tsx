@@ -10,8 +10,9 @@ export const metadata: Metadata = {
     "Four graded inputs to a swing, in the order they happen: Decision+, Timing+, Contact+ and Power+, refit into Hitting+.",
 };
 
-// Rebuild once a day; see HP_REVALIDATE. (Segment config has to be a literal.)
-export const revalidate = 86400;
+// Rebuild once a week in the offseason, once a day during the season; see HP_REVALIDATE.
+// (Segment config has to be a literal.)
+export const revalidate = 604800; // OFFSEASON: 86400 during the season (see HP_REVALIDATE in lib/hitting-plus/data.ts)
 
 const FG_PROXY = "https://fg-proxy.vercel.app/api/fangraphs";
 
@@ -23,7 +24,7 @@ async function getRookieIds(season: number): Promise<number[] | null> {
       season: String(season), season1: String(season), month: "0", ind: "2",
       pageitems: "2000000000", pagenum: "1",
     });
-    const res = await fetch(`${FG_PROXY}?${qs}`, { next: { revalidate: 86400 } });
+    const res = await fetch(`${FG_PROXY}?${qs}`, { next: { revalidate: 604800 } } /* OFFSEASON: 86400 */);
     if (!res.ok) return null;
     const json = await res.json();
     const rows: { xMLBAMID?: number }[] = Array.isArray(json) ? json : json.data ?? [];
@@ -51,7 +52,7 @@ const getRookies = unstable_cache(
     return out;
   },
   ["hitting-plus-rookies"],
-  { revalidate: 86400 },
+  { revalidate: 604800 }, // OFFSEASON: 86400 during the season
 );
 
 export default async function HittingPlusPage() {

@@ -6,7 +6,8 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-export const revalidate = 1800;
+// Every 6 hours, like the beehiiv fetches in lib/articles.ts.
+export const revalidate = 21600;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;

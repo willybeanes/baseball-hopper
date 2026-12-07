@@ -1,6 +1,7 @@
 const HP_BASE = "https://hitting-plus.vercel.app/data";
 import Link from "next/link";
 import { getArticles } from "@/lib/articles";
+import { HP_REVALIDATE } from "@/lib/hitting-plus/data";
 import ArticleCard from "@/components/ArticleCard";
 
 const TEAM_NAMES: Record<string, string> = {
@@ -182,8 +183,8 @@ type PlayerInfo = { id: number; team: string; position: string };
 export default async function HomePage() {
   const articles = await getArticles(8);
   const [swingRes, infoRes] = await Promise.all([
-    fetch(`${HP_BASE}/swingplus_latest.json`, { next: { revalidate: 1800 } }),
-    fetch(`${HP_BASE}/player_info.json`, { next: { revalidate: 1800 } }),
+    fetch(`${HP_BASE}/swingplus_latest.json`, { next: { revalidate: HP_REVALIDATE } }),
+    fetch(`${HP_BASE}/player_info.json`, { next: { revalidate: HP_REVALIDATE } }),
   ]);
 
   const swingRaw = swingRes.ok ? await swingRes.text() : "{}";

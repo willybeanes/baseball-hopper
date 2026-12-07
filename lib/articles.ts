@@ -102,7 +102,7 @@ export async function getArticles(limit = 8): Promise<Article[]> {
       `?status=confirmed&order_by=publish_date&direction=desc&limit=${Math.min(limit, 100)}`;
     const res = await fetch(url, {
       headers: { Authorization: `Bearer ${key}` },
-      next: { revalidate: 1800 },
+      next: { revalidate: 21600 }, // 6 hours: a new post appears within that
     });
     if (!res.ok) throw new Error(`beehiiv ${res.status}`);
     const json: { data?: BeehiivPost[] } = await res.json();
@@ -187,7 +187,7 @@ export async function getArticle(slug: string): Promise<FullArticle | null> {
       `?slugs[]=${encodeURIComponent(slug)}&status=confirmed&expand[]=free_web_content`;
     const res = await fetch(url, {
       headers: { Authorization: `Bearer ${key}` },
-      next: { revalidate: 1800 },
+      next: { revalidate: 21600 }, // 6 hours: a new post appears within that
     });
     if (!res.ok) throw new Error(`beehiiv ${res.status}`);
     const json: { data?: BeehiivFullPost[] } = await res.json();
