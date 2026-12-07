@@ -1,0 +1,27 @@
+name: Supabase keep-alive
+
+# Supabase pauses a free-plan project after about a week without requests, which took the site's
+# Supabase-backed stats (CoLev, Hitting+, HHPS leaderboards) down in Dec 2026. In season the nightly
+# jobs keep it awake; this covers the offseason. It reads one row with the public (anon) key the
+# site's pages already use, and fails if the database doesn't answer, so a paused or restricted
+# project shows up as a failed run (GitHub emails you about those).
+
+on:
+  schedule:
+    - cron: '17 15 */3 * *'   # every 3 days, 15:17 UTC
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read one row
+        env:
+          URL: https://moflaqmbamyjlpototzt.supabase.co
+          # The public anon key, the same one in public/scatter-app/index.html. Not a secret.
+          KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1vZmxhcW1iYW15amxwb3RvdHp0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4MTQxNTcsImV4cCI6MjA4ODM5MDE1N30.udZohxyb0UOxTcSKv_IuBZ7S3DEJxvsMeqgLX6asNrk
+        run: |
+          code=$(curl -s -o body.json -w '%{http_code}' --max-time 60 \
+            "$URL/rest/v1/colev?select=season&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY")
+          echo "HTTP $code: $(head -c 200 body.json)"
+          [ "$code" = 200 ]

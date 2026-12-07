@@ -7,7 +7,8 @@ export const metadata: Metadata = {
   description: "Every Balls & Sticks post, readable right here on Baseball Hopper.",
 };
 
-export const revalidate = 1800;
+// Every 6 hours, like the beehiiv fetches in lib/articles.ts (a new post appears within that).
+export const revalidate = 21600;
 
 export default async function BlogIndexPage() {
   const articles = await getArticles(100);

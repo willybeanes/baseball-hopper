@@ -254,9 +254,8 @@ export default function HHPSExplorer({
   const resetCounterRef = useRef(0);
 
   // ── URL sync ───────────────────────────────────────────────────────────────
-  // Only season and games change the leaderboard the server sends; every other control just
-  // rewrites the address bar. A router.replace would re-render the page and re-send the whole
-  // multi-MB leaderboard on each click or slider tick.
+  // Only season and games change the leaderboard (HHPSClientShell loads it for the address bar's
+  // season and games); every other control just rewrites the address bar without a navigation.
   useEffect(() => {
     const needsServer = season !== initialSeason || games !== initialGames;
     const go = (url: string) => {

@@ -2,16 +2,17 @@ name: Team Builder data
 
 # Pulls the 30 Cot's sheets, checks them, matches players to MLBAM ids, applies 40-man moves
 # Cot's hasn't caught up with from FanGraphs' RosterResource, and commits the snapshot to
-# public/data/team-builder on main. That commit redeploys the site, which serves the page this
-# copy (see scripts/vercel-ignore.sh). If any check fails
-# the job fails, nothing is committed, and yesterday's data stays live. A quiet day with no
-# changes on Cot's makes no commit.
+# public/data/team-builder on main. The page reads that commit from GitHub, so it's live within
+# about 5 minutes without a Vercel redeploy (lib/team-builder/data.ts, scripts/vercel-ignore.sh).
+# If any check fails the job fails, nothing is committed, and yesterday's data stays live. A quiet
+# day with no changes on Cot's makes no commit.
 
 on:
-  schedule:
-    # 10:00 UTC = 6am ET. Daily October–March (the offseason), weekly on Mondays otherwise.
-    - cron: '0 10 * 1-3,10-12 *'
-    - cron: '0 10 * 4-9 1'
+  # Paused for the MLB lockout (Dec 2026): transactions are frozen, so there's nothing new to pull.
+  # When the lockout ends, put the schedule back. It was:
+  #   - cron: '0 10 * 1-3,10-12 *'   # 10:00 UTC = 6am ET, daily October–March
+  #   - cron: '0 10 * 4-9 1'         # weekly on Mondays otherwise
+  # "Run workflow" on the Actions tab still refreshes by hand.
   workflow_dispatch:
   # Code changes get tested (and a dry-run refresh) before they're merged; nothing is committed.
   pull_request:

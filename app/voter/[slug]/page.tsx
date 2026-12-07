@@ -43,7 +43,7 @@ const pct = (x: number | null | undefined) => (x == null ? "—" : `${Math.round
 
 function PlayerName({ id, name }: { id: number | null; name: string }) {
   return id ? (
-    <Link href={`/player/${id}`} className="hover:underline">
+    <Link href={`/player/${id}`} prefetch={false} className="hover:underline">
       {name}
     </Link>
   ) : (
