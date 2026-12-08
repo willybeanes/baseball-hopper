@@ -4,7 +4,8 @@
 
 // Where the HHPS files live. NEXT_PUBLIC_HHPS_BASE (a Vercel environment variable) points at the Cloudflare R2
 // copy, which the Swing+ job writes to once its R2 secrets are set (Dec 2026: off Supabase Storage to fit the free
-// plan). Unset, the files load from the Supabase bucket as before. Same folder layout in both.
+// plan; all 17,825 files copied by hhps/copy_to_r2.py in swingplus). Unset, the files load from the Supabase
+// bucket as before. Same folder layout in both.
 const STORAGE_BASE = (supabaseUrl: string) =>
   process.env.NEXT_PUBLIC_HHPS_BASE?.replace(/\/+$/, "") ||
   `${supabaseUrl}/storage/v1/object/public/hhps-players`;
