@@ -14,6 +14,13 @@ if [ -z "$prev" ] || ! git cat-file -e "${prev}^{commit}" 2>/dev/null; then
   exit 1
 fi
 
+# "Redeploy" in the dashboard rebuilds the commit that's already live (prev = HEAD): always build, since that's
+# how a changed environment variable reaches the site.
+if [ "$(git rev-parse "$prev")" = "$(git rev-parse HEAD)" ]; then
+  echo "Redeploy of $prev; building."
+  exit 1
+fi
+
 if git diff --quiet "$prev" HEAD -- . ':(exclude)scripts' ':(exclude)tests' ':(exclude).github' \
     ':(exclude)public/data/team-builder'; then
   echo "Only scripts, tests, workflows or Team Builder data changed since $prev; skipping the build."
