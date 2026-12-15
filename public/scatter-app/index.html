@@ -991,9 +991,15 @@ async function fetchSavantLeaderboard(type, endpoint, season) {
   return parseCSV(text);
 }
 
+// The Min PA / Min IP setting is applied once, by the FanGraphs request that builds the player list.
+// Savant rows are only merged onto those players, so always ask Savant for everyone: its own
+// "qualified" cutoff ('q') would silently drop players who meet the chart's minimum.
+// Must be '1', not '0': the batted-ball leaderboard treats '0' as 'q'.
+const SAVANT_MIN = '1';
+
 // Fetch a Baseball Savant custom leaderboard CSV (specific column selections)
 async function fetchSavantCustom(type, season, selections) {
-  const params = new URLSearchParams({ path: '/leaderboard/custom', type, year: season, filter: '', min: 'q', selections: selections.join(','), csv: 'true' });
+  const params = new URLSearchParams({ path: '/leaderboard/custom', type, year: season, filter: '', min: SAVANT_MIN, selections: selections.join(','), csv: 'true' });
   const resp = await fetch(`${SAVANT_PROXY}?${params}`);
   if (!resp.ok) throw new Error(`Savant custom leaderboard HTTP ${resp.status}`);
   const text = await resp.text();
@@ -1030,7 +1036,7 @@ async function fetchSavantSearch(playerType, groupBy, season, dateRange) {
 async function fetchSavantBatTracking(season, type = 'batter', dateRange = null) {
   const params = new URLSearchParams({
     path: '/leaderboard/bat-tracking',
-    gameType: 'Regular', minSwings: 'q', minGroupSwings: '1',
+    gameType: 'Regular', minSwings: SAVANT_MIN, minGroupSwings: '1',
     seasonStart: season, seasonEnd: season, type,
     team: '', csv: 'true'
   });
@@ -1050,7 +1056,7 @@ async function fetchSavantBatTracking(season, type = 'batter', dateRange = null)
 async function fetchSavantBattedBall(season, type = 'batter', dateRange = null) {
   const params = new URLSearchParams({
     path: '/leaderboard/batted-ball',
-    gameType: 'Regular', minSwings: 'q', minGroupSwings: '1',
+    gameType: 'Regular', minSwings: SAVANT_MIN, minGroupSwings: '1',
     seasonStart: season, seasonEnd: season, type, csv: 'true'
   });
   if (dateRange) {
@@ -1069,7 +1075,7 @@ async function fetchSavantBattedBall(season, type = 'batter', dateRange = null) 
 async function fetchSavantSwingTiming(season, type = 'batter') {
   const params = new URLSearchParams({
     path: '/leaderboard/bat-tracking/swing-timing-miss-distance',
-    type, csv: 'true'
+    type, min: SAVANT_MIN, csv: 'true'
   });
   params.append('season[]', season);
   const resp = await fetch(`${SAVANT_PROXY}?${params}`);
@@ -2185,8 +2191,8 @@ async function generate() {
     // Fetch previous season data when Y = "Prev Year (Same Stat)"
     if (selY.value === '__prev_year__' && !isCombined) {
       const prevSeason = String(parseInt(season) - 1);
-      // Team mode: no qualifier filter (use all teams); player mode: 50 IP / 200 PA
-      const prevQual = isTeam ? '0' : (isHitting ? '200' : '50');
+      // Team mode: no qualifier filter (use all teams); player mode: same Min PA / IP as the chart
+      const prevQual = isTeam ? '0' : selQual.value;
       const prevParams = new URLSearchParams({
         pos: 'all',
         stats: isHitting ? 'bat' : selStats.value,
@@ -2414,8 +2420,8 @@ async function generate() {
       const prevPeriodLabel    = getPrevPeriodLabel(selSplit.value);
       if (prevPeriodFGParams && prevPeriodLabel) {
         currentPrevPeriodLabel = prevPeriodLabel;
-        // Use qual=0 for the prev period — the period is shorter so standard IP/PA
-        // thresholds (50 IP, 200 PA) would exclude almost everyone. Players without
+        // Use qual=0 for the prev period — the period is shorter so the chart's
+        // Min PA / IP would exclude almost everyone. Players without
         // enough prev-period data simply won't appear on the chart (their y value will be null).
         const prevQual = '0';
         const prevParams = new URLSearchParams({
